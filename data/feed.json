@@ -1,106 +1,102 @@
 {
-  "generated_at": "2026-12-27T22:00:00Z",
+  "generated_at": "2026-12-28T07:06:21Z",
   "version": 1,
-  "mode": "mock",
+  "mode": "live",
   "scoring": "rule",
   "window_days": 3,
   "overview": {
     "title": "DNDLab · 睡眠与神经 AI 资讯",
     "date": "2026-12-28",
-    "summary": "过去 3 天共收录 8 条：睡眠与麻醉 4 条，AI + 神经 2 条，交叉 2 条。",
-    "total": 8,
+    "summary": "过去 3 天共收录 4 条：睡眠与麻醉 3 条，AI + 神经 1 条，交叉 0 条。",
+    "total": 4,
     "counts": {
-      "sleep_anesthesia": 4,
-      "ai_neuro": 2,
-      "both": 2
+      "sleep_anesthesia": 3,
+      "ai_neuro": 1,
+      "both": 0
     },
     "top_tags": [
       "脑电/睡眠节律",
-      "钙成像",
-      "麻醉",
+      "脑成像/脑电",
+      "电生理",
+      "脑区",
       "睡眠",
-      "神经数据",
-      "NREM",
-      "丙泊酚",
-      "意识"
+      "神经元",
+      "突触",
+      "解码/编码"
     ],
     "headline_ids": [
-      "i_ff55fd6face979a9",
-      "i_d525755626ba7e44",
-      "i_4442bfa1a78e467e"
+      "i_6b2c44528796f5db",
+      "i_96850e995a8796c5",
+      "i_3183b0573075f0fa"
     ]
   },
   "items": [
     {
-      "id": "i_ff55fd6face979a9",
-      "hash": "ff55fd6face979a9bf8b0e4e731c8c0879e35246",
-      "title": "A foundation model for neural population dynamics enables zero-shot decoding of brain activity",
-      "title_zh": "【离线】AI解码脑电/睡眠节律：钙成像",
-      "url": "https://doi.org/10.1000/neurofm.2026.003",
+      "id": "i_6b2c44528796f5db",
+      "hash": "6b2c44528796f5db912aea3f56004ddaa578ac93",
+      "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+      "title_zh": "【离线】电生理×神经元",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
       "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
+      "fetched_at": "2026-12-28T07:06:21Z",
       "date_inferred": false,
       "source": {
-        "id": "europepmc-neuroai",
-        "name": "Europe PMC · AI+神经关键词",
-        "kind": "europepmc",
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
         "tier": "T1",
-        "homepage": "https://europepmc.org/"
+        "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "期刊：Nature Neuroscience；作者：Chen A, Patel R, Muller K, et al.；日期：2026-12-27。We introduce a self-supervised foundation model trained on large-scale multi-region neural recordings. The model supports zero-shot decoding of movement and neural state from EEG and calcium imaging in mice and generalizes across animals. It is released as an open-source toolkit with a public benchmark of neural population dynamics.",
-      "summary_zh": "来源：Europe PMC · AI+神经关键词，2026-12-27。原标题：A foundation model for neural population dynamics enables zero-shot decoding of brain act…。规则命中：脑电/睡眠节律、钙成像、脑成像/脑电、脑区、神经数据；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
-      "push_title": "【离线】AI解码脑电/睡眠节律…",
-      "push_body": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
-      "category": "both",
-      "item_type": "paper",
-      "score": 9.8,
+      "summary_original": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within s",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-27。原标题：Beyond firing rate: stable and flexible organization of neuronal communities across the m…。规则命中：电生理、神经元、突触、脑区、解码/编码；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "push_title": "【离线】电生理×神经元",
+      "push_body": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 8.0,
       "relevant": true,
       "tags": [
-        "脑电/睡眠节律",
-        "钙成像",
-        "脑成像/脑电",
+        "电生理",
+        "神经元",
+        "突触",
         "脑区",
-        "神经数据"
+        "解码/编码"
       ],
-      "cluster_key": "a-foundation-model-for-neural-population-dynamics-enables",
+      "cluster_key": "beyond-firing-rate-stable-and-flexible-organization-of",
       "drop_reason": "",
       "scoring": "rule",
       "scorer_model": "",
       "matched_terms": [
-        "基础模型",
-        "机器学习",
-        "神经数据",
-        "神经科学",
+        "电生理",
+        "神经元",
+        "突触",
         "脑区",
-        "脑成像/脑电",
-        "脑电/睡眠节律",
-        "解码/编码",
-        "钙成像"
+        "解码/编码"
       ],
       "cluster_size": 1,
       "sources": [
         {
-          "id": "europepmc-neuroai",
-          "name": "Europe PMC · AI+神经关键词",
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "A foundation model for neural population dynamics enables zero-shot decoding of brain activity",
-          "url": "https://doi.org/10.1000/neurofm.2026.003",
+          "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
           "published_at": "2026-12-27T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_ff55fd6face979a9"
+        "i_6b2c44528796f5db"
       ]
     },
     {
-      "id": "i_d525755626ba7e44",
-      "hash": "d525755626ba7e4429e996d056db9618ae0fb3a9",
-      "title": "Propofol reshapes cortical slow oscillations via GABA-A receptors",
-      "title_zh": "【离线】NREM与麻醉",
-      "url": "https://www.biorxiv.org/content/10.1101/2026.12.25.234567v1",
-      "published_at": "2026-12-26T11:30:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
+      "id": "i_96850e995a8796c5",
+      "hash": "96850e995a8796c50bcd209f39e42c2f31f7b8fc",
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "title_zh": "【离线】NREM与脑电/睡眠节律",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
+      "published_at": "2026-12-27T00:00:00Z",
+      "fetched_at": "2026-12-28T07:06:21Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -109,36 +105,30 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "General anesthesia with propofol reorganizes cortical slow oscillations in mice. Whole-cell patch clamp and local field potential recordings link GABA-A receptor-mediated inhibition to the loss and recovery of cortical slow waves. Sleep-wake architecture was tracked with EEG.",
-      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-26。原标题：Propofol reshapes cortical slow oscillations via GABA-A receptors。规则命中：NREM、麻醉、丙泊酚、脑电/睡眠节律、睡眠；未调用大模型，以上为占位摘要。",
+      "summary_original": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density EEG. Sleep macroarchitecture was largely preserved in BP relative to HC. BP showed 15 Hz spindle deficits similar to those in SCZ, along with elevated frontal slow sigma power that was absent in both SCZ and HC. This signature reflected longer frontal 11 Hz spindles with altered waveform morphology,",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-27。原标题：Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice。规则命中：NREM、脑电/睡眠节律、睡眠、脑成像/脑电；未调用大模型，以上为占位摘要。",
       "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "push_title": "【离线】NREM与麻醉",
+      "push_title": "【离线】NREM与脑电/睡眠节律",
       "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
       "category": "sleep_anesthesia",
       "item_type": "preprint",
-      "score": 9.5,
+      "score": 7.8,
       "relevant": true,
       "tags": [
         "NREM",
-        "麻醉",
-        "丙泊酚",
         "脑电/睡眠节律",
-        "睡眠"
+        "睡眠",
+        "脑成像/脑电"
       ],
-      "cluster_key": "propofol-reshapes-cortical-slow-oscillations-via-gaba-a",
+      "cluster_key": "convergent-sleep-spindle-signatures-in-bipolar-disorder-and",
       "drop_reason": "",
       "scoring": "rule",
       "scorer_model": "",
       "matched_terms": [
         "NREM",
-        "丙泊酚",
-        "电生理",
         "睡眠",
-        "突触",
-        "脑区",
         "脑成像/脑电",
-        "脑电/睡眠节律",
-        "麻醉"
+        "脑电/睡眠节律"
       ],
       "cluster_size": 1,
       "sources": [
@@ -146,146 +136,79 @@
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Propofol reshapes cortical slow oscillations via GABA-A receptors",
-          "url": "https://www.biorxiv.org/content/10.1101/2026.12.25.234567v1",
-          "published_at": "2026-12-26T11:30:00Z"
+          "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
+          "published_at": "2026-12-27T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_d525755626ba7e44"
+        "i_96850e995a8796c5"
       ]
     },
     {
-      "id": "i_4442bfa1a78e467e",
-      "hash": "4442bfa1a78e467e39887829c8d0aedf80325479",
-      "title": "Ketamine induces rapid emergence from anesthesia via locus coeruleus activation",
-      "title_zh": "【离线】麻醉与丙泊酚",
-      "url": "https://doi.org/10.1000/ketamine.2026.001",
+      "id": "i_3183b0573075f0fa",
+      "hash": "3183b0573075f0fae4a390692f9b9abafaabb6d5",
+      "title": "Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep",
+      "title_zh": "【离线】意识与脑电/睡眠节律",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
       "published_at": "2026-12-26T00:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
+      "fetched_at": "2026-12-28T07:06:21Z",
       "date_inferred": false,
       "source": {
-        "id": "europepmc-sleep",
-        "name": "Europe PMC · 睡眠/麻醉关键词",
-        "kind": "europepmc",
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
         "tier": "T1",
-        "homepage": "https://europepmc.org/"
+        "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "期刊：Journal of Neuroscience；作者：Zhang Y, Li X, Wang Q, et al.；日期：2026-12-26。In mice, ketamine rapidly reversed propofol-induced anesthesia. Fiber photometry and optogenetic manipulations showed that locus coeruleus noradrenergic neurons drive cortical arousal and behavioral emergence. EEG recordings revealed increased gamma power during emergence from anesthesia.",
-      "summary_zh": "来源：Europe PMC · 睡眠/麻醉关键词，2026-12-26。原标题：Ketamine induces rapid emergence from anesthesia via locus coeruleus activation。规则命中：麻醉、丙泊酚、氯胺酮、意识、脑电/睡眠节律；未调用大模型，以上为占位摘要。",
+      "summary_original": "Olfactory stimulation is a candidate non-pharmacological method to modulate sleep physiology. Only few studies have evaluated the effects of olfactory stimulation on sleep physiology. This study evaluated whether subjectively perceived pleasant and unpleasant relaxing and arousing odour stimuli delivered during sleep could elicit changes in electroencephalographic (EEG) activity or heart-rate variability (HRV). Fourteen healthy adults (7 women; mean age {+/-} SD: 28.7 {+/-} 5.6 years) underwent an overnight polysomnography laboratory recording. Prior to sleep, participants completed an odour personalisation session, rating 6 relaxing and 6 arousing scent blends on visual analogue scales for liking, pleasantness, familiarity, intensity, and arousal. During sleep, five olfactory conditions w",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-26。原标题：Personalised olfactory stimulation during sleep modulates slow-wave activity during non-r…。规则命中：意识、脑电/睡眠节律、睡眠、脑成像/脑电；未调用大模型，以上为占位摘要。",
       "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "push_title": "【离线】麻醉与丙泊酚",
+      "push_title": "【离线】意识与脑电/睡眠节律",
       "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
       "category": "sleep_anesthesia",
-      "item_type": "paper",
-      "score": 9.5,
+      "item_type": "preprint",
+      "score": 7.6,
       "relevant": true,
       "tags": [
-        "麻醉",
-        "丙泊酚",
-        "氯胺酮",
         "意识",
-        "脑电/睡眠节律"
+        "脑电/睡眠节律",
+        "睡眠",
+        "脑成像/脑电"
       ],
-      "cluster_key": "ketamine-induces-rapid-emergence-from-anesthesia-via-locus",
+      "cluster_key": "personalised-olfactory-stimulation-during-sleep-modulates-slow-wave",
       "drop_reason": "",
       "scoring": "rule",
       "scorer_model": "",
       "matched_terms": [
-        "丙泊酚",
         "意识",
-        "氯胺酮",
-        "睡眠环路",
-        "神经元",
-        "神经科学",
-        "脑区",
+        "睡眠",
         "脑成像/脑电",
-        "脑电/睡眠节律",
-        "麻醉"
+        "脑电/睡眠节律"
       ],
       "cluster_size": 1,
       "sources": [
         {
-          "id": "europepmc-sleep",
-          "name": "Europe PMC · 睡眠/麻醉关键词",
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Ketamine induces rapid emergence from anesthesia via locus coeruleus activation",
-          "url": "https://doi.org/10.1000/ketamine.2026.001",
+          "title": "Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
           "published_at": "2026-12-26T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_4442bfa1a78e467e"
+        "i_3183b0573075f0fa"
       ]
     },
     {
-      "id": "i_2e3d76ad4d794924",
-      "hash": "2e3d76ad4d794924e1452712f0867b3a8021e911",
-      "title": "A machine-learning decoder reveals NREM sleep replay with two-photon calcium imaging",
-      "title_zh": "【离线】AI解码NREM：钙成像",
-      "url": "https://news.mit.edu/2026/machine-learning-decoder-nrem-sleep-replay-1227",
-      "published_at": "2026-12-27T16:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
-      "date_inferred": false,
-      "source": {
-        "id": "mit-news-neuroscience",
-        "name": "MIT News · Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://news.mit.edu/topic/neuroscience"
-      },
-      "summary_original": "MIT researchers combined two-photon calcium imaging with a machine-learning decoder to track NREM sleep replay in mouse cortex. The approach recovered sleep spindle dynamics and could help map memory consolidation circuits.",
-      "summary_zh": "来源：MIT News · Neuroscience，2026-12-27。原标题：A machine-learning decoder reveals NREM sleep replay with two-photon calcium imaging。规则命中：NREM、脑电/睡眠节律、睡眠、钙成像、神经环路；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
-      "push_title": "【离线】AI解码NREM：钙成像",
-      "push_body": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
-      "category": "both",
-      "item_type": "news",
-      "score": 9.3,
-      "relevant": true,
-      "tags": [
-        "NREM",
-        "脑电/睡眠节律",
-        "睡眠",
-        "钙成像",
-        "神经环路"
-      ],
-      "cluster_key": "a-machine-learning-decoder-reveals-nrem-sleep-replay",
-      "drop_reason": "",
-      "scoring": "rule",
-      "scorer_model": "",
-      "matched_terms": [
-        "NREM",
-        "睡眠",
-        "神经环路",
-        "脑区",
-        "脑电/睡眠节律",
-        "解码/编码",
-        "钙成像"
-      ],
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "mit-news-neuroscience",
-          "name": "MIT News · Neuroscience",
-          "tier": "T1",
-          "title": "A machine-learning decoder reveals NREM sleep replay with two-photon calcium imaging",
-          "url": "https://news.mit.edu/2026/machine-learning-decoder-nrem-sleep-replay-1227",
-          "published_at": "2026-12-27T16:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_2e3d76ad4d794924"
-      ]
-    },
-    {
-      "id": "i_9119b5c2eef82fba",
-      "hash": "9119b5c2eef82fba8bbf2f55b0a4e27f44dd0025",
-      "title": "Orexin neurons gate REM sleep through a thalamic circuit",
-      "title_zh": "【离线】食欲素与REM睡眠",
-      "url": "https://www.biorxiv.org/content/10.1101/2026.12.26.123456v1",
-      "published_at": "2026-12-27T08:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
+      "id": "i_0c36a91cbe8bd192",
+      "hash": "0c36a91cbe8bd192217d03c84d6ff5617f9d49d0",
+      "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
+      "title_zh": "【离线】脑电/睡眠节律神经机制",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
+      "published_at": "2026-12-26T00:00:00Z",
+      "fetched_at": "2026-12-28T07:06:21Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -294,336 +217,111 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "Orexin neurons in the lateral hypothalamus gate REM sleep through a thalamic circuit. In mice, optogenetic activation and fiber photometry show that orexin release during REM sleep stabilizes thalamic activity. Two-photon calcium imaging and patch-clamp electrophysiology reveal GABAergic inhibition of thalamic relay neurons.",
-      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-27。原标题：Orexin neurons gate REM sleep through a thalamic circuit。规则命中：食欲素、REM睡眠、睡眠、钙成像、电生理；未调用大模型，以上为占位摘要。",
+      "summary_original": "Heartbeat-evoked potentials (HEPs) are increasingly recognized as an electrophysiological marker of the cortical processing of cardiac signals and have become an important measure for characterizing interoception in humans. Although rodent models offer unique opportunities to investigate the neural mechanisms underlying HEPs, methodological guidance for their extraction and analysis remains scarce. To date, only a handful of studies have reported HEPs in rodents, and no detailed processing pipeline has been described. Here, we present a practical processing pipeline for the extraction of HEPs from electroencephalographic (EEG) and electrocardiographic (ECG) recordings in freely behaving mice. We describe and justify each processing step, including filtering, automated rejection of movement",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-26。原标题：Methodological considerations for heartbeat-evoked potential analysis in mice。规则命中：脑电/睡眠节律、电生理、脑成像/脑电、脑区；未调用大模型，以上为占位摘要。",
       "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "push_title": "【离线】食欲素与REM睡眠",
+      "push_title": "【离线】脑电/睡眠节律神经机制",
       "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
       "category": "sleep_anesthesia",
       "item_type": "preprint",
-      "score": 9.2,
+      "score": 7.4,
       "relevant": true,
       "tags": [
-        "食欲素",
-        "REM睡眠",
-        "睡眠",
-        "钙成像",
-        "电生理"
+        "脑电/睡眠节律",
+        "电生理",
+        "脑成像/脑电",
+        "脑区"
       ],
-      "cluster_key": "orexin-neurons-gate-rem-sleep-through-a-thalamic",
+      "cluster_key": "methodological-considerations-for-heartbeat-evoked-potential-analysis-in",
       "drop_reason": "",
       "scoring": "rule",
       "scorer_model": "",
       "matched_terms": [
-        "REM睡眠",
         "电生理",
-        "睡眠",
-        "神经元",
-        "神经环路",
         "脑区",
-        "钙成像",
-        "食欲素"
+        "脑成像/脑电",
+        "脑电/睡眠节律"
       ],
-      "cluster_size": 2,
+      "cluster_size": 1,
       "sources": [
         {
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Orexin neurons gate REM sleep through a thalamic circuit",
-          "url": "https://www.biorxiv.org/content/10.1101/2026.12.26.123456v1",
-          "published_at": "2026-12-27T08:00:00Z"
-        },
-        {
-          "id": "neuroscience-news",
-          "name": "Neuroscience News",
-          "tier": "T2",
-          "title": "Orexin neurons gate REM sleep",
-          "url": "https://neurosciencenews.com/orexin-rem-sleep-thalamus",
-          "published_at": "2026-12-27T14:00:00Z"
+          "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
+          "published_at": "2026-12-26T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_9119b5c2eef82fba",
-        "i_b353ffb3c7d8b9ec"
-      ]
-    },
-    {
-      "id": "i_23b513428846799a",
-      "hash": "23b513428846799af1035604f462201eb9f05c10",
-      "title": "How the brain's arousal system trades off sleep and attention",
-      "title_zh": "【离线】食欲素与麻醉",
-      "url": "https://www.thetransmitter.org/arousal-system-sleep-attention",
-      "published_at": "2026-12-27T01:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
-      "date_inferred": false,
-      "source": {
-        "id": "the-transmitter",
-        "name": "The Transmitter",
-        "kind": "rss",
-        "tier": "T1.5",
-        "homepage": "https://www.thetransmitter.org/"
-      },
-      "summary_original": "A review of locus coeruleus and orexin circuits shows how arousal systems balance sleep pressure and attention. The authors discuss implications for sleep disorders and general anesthesia.",
-      "summary_zh": "来源：The Transmitter，2026-12-27。原标题：How the brain's arousal system trades off sleep and attention。规则命中：食欲素、麻醉、意识、睡眠稳态、睡眠环路；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "push_title": "【离线】食欲素与麻醉",
-      "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "category": "sleep_anesthesia",
-      "item_type": "news",
-      "score": 8.6,
-      "relevant": true,
-      "tags": [
-        "食欲素",
-        "麻醉",
-        "意识",
-        "睡眠稳态",
-        "睡眠环路"
-      ],
-      "cluster_key": "how-the-brain-s-arousal-system-trades-off",
-      "drop_reason": "",
-      "scoring": "rule",
-      "scorer_model": "",
-      "matched_terms": [
-        "意识",
-        "睡眠",
-        "睡眠环路",
-        "睡眠稳态",
-        "神经环路",
-        "脑区",
-        "食欲素",
-        "麻醉"
-      ],
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "the-transmitter",
-          "name": "The Transmitter",
-          "tier": "T1.5",
-          "title": "How the brain's arousal system trades off sleep and attention",
-          "url": "https://www.thetransmitter.org/arousal-system-sleep-attention",
-          "published_at": "2026-12-27T01:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_23b513428846799a"
-      ]
-    },
-    {
-      "id": "i_5b902491c343c300",
-      "hash": "5b902491c343c300eca844b13436d5c6ad2b97cc",
-      "title": "Show HN: NeuroAI foundation model for neural decoding (open source)",
-      "title_zh": "【离线】神经编解码进展",
-      "url": "https://github.com/example/neurofm",
-      "published_at": "2026-12-27T12:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
-      "date_inferred": false,
-      "source": {
-        "id": "hn-neuroai",
-        "name": "Hacker News · Neuro/AI 关键词",
-        "kind": "hn_algolia",
-        "tier": "T2",
-        "homepage": "https://news.ycombinator.com/"
-      },
-      "summary_original": "Hacker News 讨论：180 points，64 comments，作者 neurodev。 We trained a self-supervised model on multi-animal neural recordings. The decoder generalizes across mice and is released as an open-source toolkit with a public benchmark of neural population activity.",
-      "summary_zh": "来源：Hacker News · Neuro/AI 关键词，2026-12-27。原标题：Show HN: NeuroAI foundation model for neural decoding (open source)。规则命中：计算神经科学、神经AI、神经编解码、神经数据、机器学习；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
-      "push_title": "【离线】神经编解码进展",
-      "push_body": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
-      "category": "ai_neuro",
-      "item_type": "community",
-      "score": 8.1,
-      "relevant": true,
-      "tags": [
-        "计算神经科学",
-        "神经AI",
-        "神经编解码",
-        "神经数据",
-        "机器学习"
-      ],
-      "cluster_key": "show-hn-neuroai-foundation-model-for-neural-decoding",
-      "drop_reason": "",
-      "scoring": "rule",
-      "scorer_model": "",
-      "matched_terms": [
-        "基础模型",
-        "机器学习",
-        "神经AI",
-        "神经数据",
-        "神经编解码",
-        "解码/编码",
-        "计算神经科学"
-      ],
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "hn-neuroai",
-          "name": "Hacker News · Neuro/AI 关键词",
-          "tier": "T2",
-          "title": "Show HN: NeuroAI foundation model for neural decoding (open source)",
-          "url": "https://github.com/example/neurofm",
-          "published_at": "2026-12-27T12:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_5b902491c343c300"
-      ]
-    },
-    {
-      "id": "i_0d04f70bf3bb7475",
-      "hash": "0d04f70bf3bb7475574ab74cd11fa06e7856bcbc",
-      "title": "DeepLabCut v3.0.0",
-      "title_zh": "【离线】DeepLabCut 发布新版本",
-      "url": "https://github.com/DeepLabCut/DeepLabCut/releases/tag/v3.0.0",
-      "published_at": "2026-12-27T09:00:00Z",
-      "fetched_at": "2026-12-27T22:00:00Z",
-      "date_inferred": false,
-      "source": {
-        "id": "deeplabcut-releases",
-        "name": "DeepLabCut Releases",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://github.com/DeepLabCut/DeepLabCut"
-      },
-      "summary_original": "DeepLabCut 3.0.0 introduces a redesigned multi-animal pose estimation pipeline with new GPU acceleration, improved identity tracking, and a reorganized project format. It is an open-source toolkit for markerless behavioral video analysis.",
-      "summary_zh": "来源：DeepLabCut Releases，2026-12-27。原标题：DeepLabCut v3.0.0。规则命中：开源神经工具、DeepLabCut、开源工具；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
-      "push_title": "【离线】DeepLabCut…",
-      "push_body": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
-      "category": "ai_neuro",
-      "item_type": "tool",
-      "score": 7.8,
-      "relevant": true,
-      "tags": [
-        "开源神经工具",
-        "DeepLabCut",
-        "开源工具"
-      ],
-      "cluster_key": "deeplabcut-v3-0-0",
-      "drop_reason": "",
-      "scoring": "rule",
-      "scorer_model": "",
-      "matched_terms": [
-        "开源神经工具"
-      ],
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "deeplabcut-releases",
-          "name": "DeepLabCut Releases",
-          "tier": "T1",
-          "title": "DeepLabCut v3.0.0",
-          "url": "https://github.com/DeepLabCut/DeepLabCut/releases/tag/v3.0.0",
-          "published_at": "2026-12-27T09:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_0d04f70bf3bb7475"
+        "i_0c36a91cbe8bd192"
       ]
     }
   ],
   "clusters": [
     {
-      "cluster_key": "a-foundation-model-for-neural-population-dynamics-enables",
-      "representative_id": "i_ff55fd6face979a9",
+      "cluster_key": "beyond-firing-rate-stable-and-flexible-organization-of",
+      "representative_id": "i_6b2c44528796f5db",
       "item_ids": [
-        "i_ff55fd6face979a9"
+        "i_6b2c44528796f5db"
       ],
       "size": 1,
       "source_count": 1,
-      "score": 9.8
+      "score": 8.0
     },
     {
-      "cluster_key": "ketamine-induces-rapid-emergence-from-anesthesia-via-locus",
-      "representative_id": "i_4442bfa1a78e467e",
+      "cluster_key": "convergent-sleep-spindle-signatures-in-bipolar-disorder-and",
+      "representative_id": "i_96850e995a8796c5",
       "item_ids": [
-        "i_4442bfa1a78e467e"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 9.5
-    },
-    {
-      "cluster_key": "propofol-reshapes-cortical-slow-oscillations-via-gaba-a",
-      "representative_id": "i_d525755626ba7e44",
-      "item_ids": [
-        "i_d525755626ba7e44"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 9.5
-    },
-    {
-      "cluster_key": "a-machine-learning-decoder-reveals-nrem-sleep-replay",
-      "representative_id": "i_2e3d76ad4d794924",
-      "item_ids": [
-        "i_2e3d76ad4d794924"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 9.3
-    },
-    {
-      "cluster_key": "orexin-neurons-gate-rem-sleep-through-a-thalamic",
-      "representative_id": "i_9119b5c2eef82fba",
-      "item_ids": [
-        "i_9119b5c2eef82fba",
-        "i_b353ffb3c7d8b9ec"
-      ],
-      "size": 2,
-      "source_count": 2,
-      "score": 9.2
-    },
-    {
-      "cluster_key": "how-the-brain-s-arousal-system-trades-off",
-      "representative_id": "i_23b513428846799a",
-      "item_ids": [
-        "i_23b513428846799a"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.6
-    },
-    {
-      "cluster_key": "show-hn-neuroai-foundation-model-for-neural-decoding",
-      "representative_id": "i_5b902491c343c300",
-      "item_ids": [
-        "i_5b902491c343c300"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.1
-    },
-    {
-      "cluster_key": "deeplabcut-v3-0-0",
-      "representative_id": "i_0d04f70bf3bb7475",
-      "item_ids": [
-        "i_0d04f70bf3bb7475"
+        "i_96850e995a8796c5"
       ],
       "size": 1,
       "source_count": 1,
       "score": 7.8
+    },
+    {
+      "cluster_key": "personalised-olfactory-stimulation-during-sleep-modulates-slow-wave",
+      "representative_id": "i_3183b0573075f0fa",
+      "item_ids": [
+        "i_3183b0573075f0fa"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.6
+    },
+    {
+      "cluster_key": "methodological-considerations-for-heartbeat-evoked-potential-analysis-in",
+      "representative_id": "i_0c36a91cbe8bd192",
+      "item_ids": [
+        "i_0c36a91cbe8bd192"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.4
     }
   ],
   "stats": {
-    "mode": "mock",
+    "mode": "live",
     "sources_configured": 19,
-    "sources_attempted": 0,
-    "sources_ok": 0,
-    "sources_failed": 0,
-    "sources_skipped": 11,
-    "fetched_raw": 18,
-    "normalized": 18,
-    "after_window": 17,
-    "deduped": 16,
-    "removed_duplicates": 1,
-    "new_scored": 16,
-    "selected_new": 9,
-    "dropped_new": 7,
-    "selected_pool": 9,
-    "clusters": 8,
-    "items": 8,
+    "sources_attempted": 19,
+    "sources_ok": 17,
+    "sources_failed": 2,
+    "sources_skipped": 0,
+    "fetched_raw": 225,
+    "normalized": 190,
+    "after_window": 44,
+    "deduped": 44,
+    "removed_duplicates": 0,
+    "new_scored": 44,
+    "selected_new": 4,
+    "dropped_new": 40,
+    "selected_pool": 4,
+    "clusters": 4,
+    "items": 4,
     "scoring": "rule",
-    "errors": []
+    "errors": [
+      "reddit-neuroscience: HTTPError: HTTP Error 404: Not Found",
+      "reddit-bci: HTTPError: HTTP Error 429: Too Many Requests"
+    ]
   }
 }
