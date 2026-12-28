@@ -279,3 +279,6 @@ GitHub Actions (UTC 22:00)
 - 复核 AIHOT：每天 08:00 出日报（每半小时检查补刊），但**没有条数下限**，无入选时出空刊。
 - 本项目新增每日下限：`min_daily_selected=3`、`max_daily_selected=12`；标准入选不足时，从 `relevant=true`、`score>=4.0` 且 `drop_reason=low_score` 的当前批候选中补位，写入 `selection_tier=backfill`；App 显示「补充」徽标。`stats.daily_quota` 记录 standard/backfill/capped/shortfall。
 - 为增加每日候选：Europe PMC 睡眠/麻醉、Europe PMC AI+神经、arXiv q-bio.NC 三个定向源改为 `force_include`；`max_llm_items=72`；workflow timeout 30 分钟。
+- 线上验证（run 10，`reset_state=true`，commit `d30e627`）：`new_scored=44`、`selected_new=7`、`standard_new=7`、`backfill_new=0`、`shortfall=0`，每日下限 3 条满足；7 条全部 `full_text_status=full`、`overview_scoring=llm`。
+- 说明：arXiv RSS 本次返回 0 条（节假日），Europe PMC 返回的 25 条多数超出 3 天窗口；当日入选仍全部来自 bioRxiv。`selection_tier` 目前均为 standard，暂无「补充」项。
+- 最新 Remind 已重新构建并安装到 iPhone，回读 `feed.lastStatus=ok`、`lastItemCount=7`、`lastScoring=llm`；GitHub Pages 已更新到 run 10；归档 Remind 已同步。
