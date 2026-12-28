@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-28T07:18:46Z",
+  "generated_at": "2026-12-28T07:20:55Z",
   "version": 1,
   "mode": "live",
-  "scoring": "mixed",
+  "scoring": "llm",
   "window_days": 3,
   "overview": {
     "title": "DNDLab · 睡眠与神经 AI 资讯",
     "date": "2026-12-28",
-    "summary": "过去 3 天共收录 4 条：睡眠与麻醉 3 条，AI + 神经 1 条，交叉 0 条。",
-    "total": 4,
+    "summary": "过去 3 天共收录 3 条：睡眠与麻醉 1 条，AI + 神经 2 条，交叉 0 条。",
+    "total": 3,
     "counts": {
-      "sleep_anesthesia": 3,
-      "ai_neuro": 1,
+      "sleep_anesthesia": 1,
+      "ai_neuro": 2,
       "both": 0
     },
     "top_tags": [
-      "NREM",
+      "小鼠",
       "睡眠纺锤波",
       "高密度EEG",
       "双相障碍",
       "Akap11",
-      "脑电/睡眠节律",
+      "neuronal communities",
       "电生理",
-      "脑成像/脑电"
+      "分析方法"
     ],
     "headline_ids": [
       "i_96850e995a8796c5",
-      "i_0c36a91cbe8bd192",
-      "i_6b2c44528796f5db"
+      "i_6b2c44528796f5db",
+      "i_0c36a91cbe8bd192"
     ]
   },
   "items": [
@@ -35,10 +35,10 @@
       "id": "i_96850e995a8796c5",
       "hash": "96850e995a8796c50bcd209f39e42c2f31f7b8fc",
       "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
-      "title_zh": "双相障碍与Akap11突变小鼠共享睡眠纺锤波特征",
+      "title_zh": "双相障碍与Akap11小鼠的睡眠纺锤波特征",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
       "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-28T07:18:46Z",
+      "fetched_at": "2026-12-28T07:20:55Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -48,17 +48,16 @@
         "homepage": "https://www.biorxiv.org/"
       },
       "summary_original": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density EEG. Sleep macroarchitecture was largely preserved in BP relative to HC. BP showed 15 Hz spindle deficits similar to those in SCZ, along with elevated frontal slow sigma power that was absent in both SCZ and HC. This signature reflected longer frontal 11 Hz spindles with altered waveform morphology,",
-      "summary_zh": "用整夜高密度EEG比较双相障碍(n=60)、精神分裂症(n=59)与健康对照(n=85)：BP睡眠宏结构基本保留，但出现与SCZ相似的15 Hz纺锤波缺陷，并伴额区slow sigma功率升高（SCZ无此改变）。标题提示Akap11突变小鼠有汇聚的纺锤波表型，摘要仅截取到此处，信息有限。",
-      "why_it_matters": "把NREM纺锤波缺陷指向跨诊断的遗传相关内表型，便于机制研究。",
-      "push_title": "双相障碍的纺锤波缺陷",
-      "push_body": "高密度EEG示BP与SCZ共享15 Hz纺锤波缺陷，Akap11小鼠或复现",
+      "summary_zh": "用整夜高密度EEG比较双相障碍(BP, n=60)、精神分裂症(SCZ, n=59)与健康对照(n=85)的睡眠宏观结构与NREM微结构。BP宏观结构相对保留，但出现与SCZ相似的15 Hz纺锤波缺陷，并伴额区慢sigma功率升高；标题提示Akap11突变小鼠具有汇聚的纺锤波特征。",
+      "why_it_matters": "提示睡眠纺锤波可能是跨诊断的神经生理标志物。",
+      "push_title": "双相障碍的睡眠纺锤波缺陷",
+      "push_body": "高密度EEG示BP与SCZ共享15 Hz纺锤波缺陷",
       "category": "sleep_anesthesia",
       "item_type": "preprint",
       "score": 8.0,
       "relevant": true,
       "tags": [
         "睡眠纺锤波",
-        "NREM",
         "高密度EEG",
         "双相障碍",
         "Akap11"
@@ -89,69 +88,13 @@
       ]
     },
     {
-      "id": "i_0c36a91cbe8bd192",
-      "hash": "0c36a91cbe8bd192217d03c84d6ff5617f9d49d0",
-      "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
-      "title_zh": "【离线】脑电/睡眠节律神经机制",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
-      "published_at": "2026-12-26T00:00:00Z",
-      "fetched_at": "2026-12-28T07:18:46Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Heartbeat-evoked potentials (HEPs) are increasingly recognized as an electrophysiological marker of the cortical processing of cardiac signals and have become an important measure for characterizing interoception in humans. Although rodent models offer unique opportunities to investigate the neural mechanisms underlying HEPs, methodological guidance for their extraction and analysis remains scarce. To date, only a handful of studies have reported HEPs in rodents, and no detailed processing pipeline has been described. Here, we present a practical processing pipeline for the extraction of HEPs from electroencephalographic (EEG) and electrocardiographic (ECG) recordings in freely behaving mice. We describe and justify each processing step, including filtering, automated rejection of movement",
-      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-26。原标题：Methodological considerations for heartbeat-evoked potential analysis in mice。规则命中：脑电/睡眠节律、电生理、脑成像/脑电、脑区；未调用大模型，以上为占位摘要。",
-      "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "push_title": "【离线】脑电/睡眠节律神经机制",
-      "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.4,
-      "relevant": true,
-      "tags": [
-        "脑电/睡眠节律",
-        "电生理",
-        "脑成像/脑电",
-        "脑区"
-      ],
-      "cluster_key": "methodological-considerations-for-heartbeat-evoked-potential-analysis-in",
-      "drop_reason": "",
-      "scoring": "rule",
-      "scorer_model": "",
-      "matched_terms": [
-        "电生理",
-        "脑区",
-        "脑成像/脑电",
-        "脑电/睡眠节律"
-      ],
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
-          "published_at": "2026-12-26T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_0c36a91cbe8bd192"
-      ]
-    },
-    {
       "id": "i_6b2c44528796f5db",
       "hash": "6b2c44528796f5db912aea3f56004ddaa578ac93",
       "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
-      "title_zh": "超越放电率：小鼠脑神经元群落的稳定与灵活组织",
+      "title_zh": "超越放电率：神经元群落跨脑区组织",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
       "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-28T07:18:46Z",
+      "fetched_at": "2026-12-28T07:20:55Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -161,21 +104,21 @@
         "homepage": "https://www.biorxiv.org/"
       },
       "summary_original": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within s",
-      "summary_zh": "提出temporal multiplex tracking方法，在942段电生理记录（主要为小鼠）中追踪与放电率变化相分离的功能性神经元群落。群落与反应调谐不同，受解剖、突触连接与细胞类型塑造但不由其定义，可维持数十分钟后发生漂移，并在奔跑时跨脑区可重复重组。",
-      "why_it_matters": "提供可复用的群体电生理分析框架，刻画放电率之外的群落动态。",
-      "push_title": "神经元群落的时序追踪",
-      "push_body": "新方法从942段电生理记录中分离放电率之外的群落动态",
+      "summary_zh": "提出 temporal multiplex tracking 方法，在942次电生理记录（主要来自小鼠）中独立于放电率变化，追踪功能性神经元群落随时间的演变。群落与响应调谐不同，受解剖、突触连接与细胞类型塑造但不由其定义；可在数十分钟内部分保持并漂移，且随奔跑在各脑区可重复地重组。",
+      "why_it_matters": "提供超越放电率的群体组织分析框架与跨脑区证据。",
+      "push_title": "超越放电率的神经元群落追踪",
+      "push_body": "942次电生理记录示群落随行为可重复重组",
       "category": "ai_neuro",
       "item_type": "preprint",
       "score": 7.0,
       "relevant": true,
       "tags": [
-        "群体电生理",
         "neuronal communities",
-        "数据分析",
-        "小鼠"
+        "电生理",
+        "小鼠",
+        "分析方法"
       ],
-      "cluster_key": "neuronal-community-dynamics",
+      "cluster_key": "neuronal-community-tracking",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
@@ -202,13 +145,13 @@
       ]
     },
     {
-      "id": "i_3183b0573075f0fa",
-      "hash": "3183b0573075f0fae4a390692f9b9abafaabb6d5",
-      "title": "Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep",
-      "title_zh": "睡眠中个性化嗅觉刺激调节NREM慢波活动",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
+      "id": "i_0c36a91cbe8bd192",
+      "hash": "0c36a91cbe8bd192217d03c84d6ff5617f9d49d0",
+      "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
+      "title_zh": "小鼠心跳诱发电位提取分析流程",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
       "published_at": "2026-12-26T00:00:00Z",
-      "fetched_at": "2026-12-28T07:18:46Z",
+      "fetched_at": "2026-12-28T07:20:55Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -217,28 +160,28 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "Olfactory stimulation is a candidate non-pharmacological method to modulate sleep physiology. Only few studies have evaluated the effects of olfactory stimulation on sleep physiology. This study evaluated whether subjectively perceived pleasant and unpleasant relaxing and arousing odour stimuli delivered during sleep could elicit changes in electroencephalographic (EEG) activity or heart-rate variability (HRV). Fourteen healthy adults (7 women; mean age {+/-} SD: 28.7 {+/-} 5.6 years) underwent an overnight polysomnography laboratory recording. Prior to sleep, participants completed an odour personalisation session, rating 6 relaxing and 6 arousing scent blends on visual analogue scales for liking, pleasantness, familiarity, intensity, and arousal. During sleep, five olfactory conditions w",
-      "summary_zh": "14名健康成人（7女，平均28.7±5.6岁）接受整夜多导睡眠监测，睡前对6种放松与6种唤醒香型做个性化评分，睡眠中给予气味刺激并记录EEG与心率变异性。研究评估主观愉悦度与唤醒度不同的气味是否改变NREM慢波活动及HRV。",
-      "why_it_matters": "小样本但为睡眠中嗅觉调控慢波活动提供直接生理学证据。",
-      "push_title": "嗅觉刺激调节睡眠慢波",
-      "push_body": "14人PSG研究：个性化气味刺激改变NREM慢波活动与HRV",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
+      "summary_original": "Heartbeat-evoked potentials (HEPs) are increasingly recognized as an electrophysiological marker of the cortical processing of cardiac signals and have become an important measure for characterizing interoception in humans. Although rodent models offer unique opportunities to investigate the neural mechanisms underlying HEPs, methodological guidance for their extraction and analysis remains scarce. To date, only a handful of studies have reported HEPs in rodents, and no detailed processing pipeline has been described. Here, we present a practical processing pipeline for the extraction of HEPs from electroencephalographic (EEG) and electrocardiographic (ECG) recordings in freely behaving mice. We describe and justify each processing step, including filtering, automated rejection of movement",
+      "summary_zh": "针对啮齿类心跳诱发电位(HEP)研究缺乏处理规范的问题，提出一套从自由活动小鼠 EEG 与 ECG 记录中提取 HEP 的实用处理流程。此前仅有少数研究报告过鼠类 HEP，且无详细流程描述。",
+      "why_it_matters": "为小鼠内感受电生理研究提供可复用的分析方案。",
+      "push_title": "小鼠HEP提取流程",
+      "push_body": "面向自由活动小鼠EEG/ECG的HEP处理流程",
+      "category": "ai_neuro",
+      "item_type": "tool",
       "score": 7.0,
       "relevant": true,
       "tags": [
-        "慢波活动",
-        "NREM",
-        "嗅觉刺激",
-        "HRV"
+        "HEP",
+        "EEG/ECG",
+        "小鼠",
+        "分析流程"
       ],
-      "cluster_key": "olfactory-sleep-slow-wave",
+      "cluster_key": "mouse-hep-pipeline",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
       "matched_terms": [
-        "意识",
-        "睡眠",
+        "电生理",
+        "脑区",
         "脑成像/脑电",
         "脑电/睡眠节律"
       ],
@@ -248,13 +191,13 @@
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
+          "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
           "published_at": "2026-12-26T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_3183b0573075f0fa"
+        "i_0c36a91cbe8bd192"
       ]
     }
   ],
@@ -270,30 +213,20 @@
       "score": 8.0
     },
     {
-      "cluster_key": "methodological-considerations-for-heartbeat-evoked-potential-analysis-in",
+      "cluster_key": "mouse-hep-pipeline",
       "representative_id": "i_0c36a91cbe8bd192",
       "item_ids": [
         "i_0c36a91cbe8bd192"
       ],
       "size": 1,
       "source_count": 1,
-      "score": 7.4
-    },
-    {
-      "cluster_key": "neuronal-community-dynamics",
-      "representative_id": "i_6b2c44528796f5db",
-      "item_ids": [
-        "i_6b2c44528796f5db"
-      ],
-      "size": 1,
-      "source_count": 1,
       "score": 7.0
     },
     {
-      "cluster_key": "olfactory-sleep-slow-wave",
-      "representative_id": "i_3183b0573075f0fa",
+      "cluster_key": "neuronal-community-tracking",
+      "representative_id": "i_6b2c44528796f5db",
       "item_ids": [
-        "i_3183b0573075f0fa"
+        "i_6b2c44528796f5db"
       ],
       "size": 1,
       "source_count": 1,
@@ -307,18 +240,18 @@
     "sources_ok": 17,
     "sources_failed": 2,
     "sources_skipped": 0,
-    "fetched_raw": 235,
-    "normalized": 200,
-    "after_window": 43,
-    "deduped": 43,
+    "fetched_raw": 236,
+    "normalized": 201,
+    "after_window": 44,
+    "deduped": 44,
     "removed_duplicates": 0,
-    "new_scored": 43,
-    "selected_new": 4,
-    "dropped_new": 39,
-    "selected_pool": 4,
-    "clusters": 4,
-    "items": 4,
-    "scoring": "mixed",
+    "new_scored": 44,
+    "selected_new": 3,
+    "dropped_new": 41,
+    "selected_pool": 3,
+    "clusters": 3,
+    "items": 3,
+    "scoring": "llm",
     "errors": [
       "reddit-neuroscience: HTTPError: HTTP Error 404: Not Found",
       "reddit-bci: HTTPError: HTTP Error 429: Too Many Requests"
