@@ -20,6 +20,7 @@ from typing import Any
 from collector import iso, parse_datetime, slugify, tier_rank
 
 LOG = logging.getLogger("aihot.scorer")
+LAST_LLM_ERRORS: list[str] = []
 
 PROMPT_PATH = Path(__file__).resolve().parent / "prompts" / "score_items.md"
 
@@ -557,6 +558,8 @@ def _merge_feed_item(item: dict[str, Any], payload: dict[str, Any]) -> dict[str,
 def score_items(items: list[dict[str, Any]], *, settings: dict[str, Any], now: datetime,
                 force_rule: bool = False, logger: logging.Logger = LOG) -> list[dict[str, Any]]:
     """Return scored feed items (both selected and dropped), same order as input."""
+    global LAST_LLM_ERRORS
+    LAST_LLM_ERRORS = []
     api_key = (os.environ.get("DEEPSEEK_API_KEY") or "").strip()
     use_llm = bool(api_key) and not force_rule
     analyses = [analyze_item(it) for it in items]
@@ -586,6 +589,7 @@ def score_items(items: list[dict[str, Any]], *, settings: dict[str, Any], now: d
                     results[str(it.get("id"))] = _merge_feed_item(it, payload)
             except Exception as exc:
                 logger.warning("LLM batch %d/%d failed, falling back to rules: %s", b + 1, total_batches, exc)
+                LAST_LLM_ERRORS.append(f"batch {b + 1}/{total_batches}: {exc}")
                 for it, an in batch:
                     results[str(it.get("id"))] = _merge_feed_item(it, rule_score(it, an, now, settings))
 

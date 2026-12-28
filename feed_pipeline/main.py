@@ -26,6 +26,7 @@ from collector import (
     utcnow,
 )
 from notifier import Notifier
+import scorer
 from scorer import clip, score_items, split_selected
 
 LOG = logging.getLogger("aihot.main")
@@ -419,6 +420,12 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
         "items": len(reps),
         "scoring": scoring_mode,
         "errors": collect_stats.get("errors", []),
+        "llm": {
+            "configured": bool((os.environ.get("DEEPSEEK_API_KEY") or "").strip()),
+            "model": scorer.llm_model_name(settings),
+            "base_url": scorer.llm_base_url(settings),
+            "errors": list(scorer.LAST_LLM_ERRORS),
+        },
     }
     overview = build_overview(reps, now, window_days)
     feed = {
