@@ -256,3 +256,12 @@ GitHub Actions (UTC 22:00)
   - `-autoTestNotification`：自动发一条测试通知
   - `-autoScheduleFeed`：自动排程高分未读
   - 状态同时写回 UserDefaults（`feed.lastStatus`、`feed.lastItemCount`、`feed.notificationAuth` 等），方便脚本回读。
+
+### 2026-12-28 深夜补充
+
+- 手机实际网络：`fastly.jsdelivr.net` 能连但缓存滞后（拿到旧 3 条）；`cdn.jsdelivr.net` 持续 SSL 错误。
+- 已启用仓库 **GitHub Pages**（main / root），手机最终使用：
+  `https://mydadsostrict.github.io/DND-Notification-Lab/data/feed.json`
+  该地址在手机上已验证 `lastStatus=ok`、4 条、`scoring=llm`。
+- **深度速览**：新增第二写作阶段 `feed_pipeline/prompts/overview_items.md`，对入选条目生成 `overview_zh`（约 200–360 字）、`key_points`、`caveat_zh`；`feed.json` 实际运行结果：4 条全部 `overview_scoring=llm`、`overview.errors=[]`。
+- Remind（iPhone 端）已整合资讯 Tab：详情页展示深度速览 + 要点 + 注意/局限 + 原始摘要；真机已重新安装并验证拉取最新 4 条。归档 Remind 工程已同步，备份见 `project-before-feed-20261228.tar.gz`。

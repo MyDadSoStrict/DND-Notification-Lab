@@ -220,14 +220,18 @@ https://raw.githubusercontent.com/<你的用户名>/DND-Notification-Lab/main/da
 把这段留好，下一步填进 App。
 
 > **中国大陆手机网络提示（本次真机实际踩过）**：`raw.githubusercontent.com` 和 `cdn.jsdelivr.net` 在 iPhone 的蜂窝/普通 Wi-Fi 上可能不可达。
-> 可改用 jsDelivr 的 Fastly 节点：
+> 推荐直接启用 GitHub Pages（仓库 Settings → Pages → Deploy from a branch → main / root），地址为：
+>
+> ```text
+> https://mydadsostrict.github.io/DND-Notification-Lab/data/feed.json
+> ```
+>
+> 也可用 jsDelivr 的 Fastly 节点（可能滞后）：
 >
 > ```text
 > https://fastly.jsdelivr.net/gh/<你的用户名>/<仓库名>@main/data/feed.json
 > ```
 >
-> 本仓库实际可用地址：
-> `https://fastly.jsdelivr.net/gh/MyDadSoStrict/DND-Notification-Lab@main/data/feed.json`
 > 工作流末尾已加入 jsDelivr cache purge，每天更新后会主动清缓存。
 
 常见错误：
@@ -263,7 +267,7 @@ Xcode 打开后，顶部运行目标选一个 iPhone 模拟器（例如 iPhone 1
    如果报 `No Accounts: Add a new account in Accounts settings`：先在 Xcode 菜单 → Settings → Accounts 登录你的 Apple ID，再回到这里选择 Team。
 6. 安装后首次打开应用前，如果提示未受信任：
    - iPhone → 设置 → 通用 → VPN 与设备管理 → 开发者 App → 选择你的 Apple ID → 信任。
-7. 打开 DNDLab → 底部 **资讯** → 右上角齿轮 → 把第 5 步的 Raw URL（国内网络用上面的 `fastly.jsdelivr.net` 地址）粘贴到 `feedURL` → **保存并刷新**。
+7. 打开 DNDLab → 底部 **资讯** → 右上角齿轮 → 把第 5 步的 Raw URL（国内网络推荐用上面的 GitHub Pages 地址）粘贴到 `feedURL` → **保存并刷新**。
 8. 首次会请求通知权限，点“允许”。然后点：
    - **测试推送一条资讯通知**：约 1 秒后收到一条测试通知；
    - **排程高分未读（≥8.0）**：把高分未读条目排成最多 4 条本地通知，间隔约 6 秒。
@@ -312,7 +316,7 @@ Xcode 打开后，顶部运行目标选一个 iPhone 模拟器（例如 iPhone 1
 | 仓库页面只有文件但没有 Actions | `.github/workflows/daily_feed.yml` 没上传；用网页 Create new file 补上 |
 | Actions 变红，push 失败 | Settings → Actions → General → Workflow permissions 改 Read and write |
 | Raw 链接 404 | 仓库还是 Private；或分支不是 main；或用错成 `github.com/.../blob/...` 网页地址 |
-| App 一直显示“内置示例” | 确认在齿轮里点了“保存并刷新”，标题栏显示“远端 feed”而非“内置示例”；检查 Raw URL 浏览器能否打开。国内手机网络请改用 `fastly.jsdelivr.net` 地址 |
+| App 一直显示“内置示例” | 确认在齿轮里点了“保存并刷新”，标题栏显示“远端 feed”而非“内置示例”；检查 Raw URL 浏览器能否打开。国内手机网络请改用 GitHub Pages 地址（或 `fastly.jsdelivr.net`） |
 | 通知没反应 | iPhone 设置 → 通知 → DNDLab → 允许通知；先点“测试推送一条资讯通知”；模拟器里通知也可能被专注模式拦截 |
 | Actions 每天不自动跑 | GitHub schedule 可能延迟；公共仓库 60 天无提交可能自动禁用，去 Actions 点 Enable workflow |
 | 想让标题变正常中文 | 填 `DEEPSEEK_API_KEY`，Run workflow 时勾选 `reset_state`（或删除 `data/state.json` 后重跑） |

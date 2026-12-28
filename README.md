@@ -221,7 +221,7 @@ xcodebuild -project DNDLab.xcodeproj -scheme DNDLab \
 
 ### 使用方式
 
-1. 在 App 的「资讯」Tab 右上角齿轮里填入静态 `feed.json` 地址（`@AppStorage("feedURL")` 保存）；留空或拉取失败时显示内置 `sample_feed.json`。国内手机网络若 `raw.githubusercontent.com` 不可达，可用 `https://fastly.jsdelivr.net/gh/<用户名>/<仓库>@main/data/feed.json`；工作流会在每天提交后自动 purge jsDelivr 缓存。
+1. 在 App 的「资讯」Tab 右上角齿轮里填入静态 `feed.json` 地址（`@AppStorage("feedURL")` 保存）；留空或拉取失败时显示内置 `sample_feed.json`。国内手机网络若 `raw.githubusercontent.com` 不可达，推荐使用 GitHub Pages 地址：`https://mydadsostrict.github.io/DND-Notification-Lab/data/feed.json`；也可以使用 `https://fastly.jsdelivr.net/gh/MyDadSoStrict/DND-Notification-Lab@main/data/feed.json`，但 jsDelivr 缓存可能滞后（工作流会在每天提交后尝试 purge）。
 2. 列表支持「全部 / 睡眠与麻醉 / AI + 神经」筛选，展示中文标题、摘要、推荐理由、评分、标签、来源；点击标题或「原文」跳转。
 3. 设置页可「排程高分未读（≥8.0）」本地通知、发送一条测试通知；点击通知会打开原文并记为已读。仅用普通 `active` 本地通知，不引入 APNs 或 `timeSensitive` entitlement。
 4. 运行 `.github/workflows/daily_feed.yml`（每天 UTC 22:00 / 北京时间 06:00）可自动采集并提交 `data/feed.json`。未配置 `DEEPSEEK_API_KEY` 时自动使用规则打分。
