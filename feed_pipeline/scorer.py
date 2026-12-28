@@ -358,11 +358,14 @@ def _extract_json(content: str) -> Any:
         s = re.sub(r"\s*```$", "", s)
     try:
         return json.loads(s)
-    except json.JSONDecodeError:
+    except json.JSONDecodeError as exc:
         start, end = s.find("{"), s.rfind("}")
         if start >= 0 and end > start:
-            return json.loads(s[start:end + 1])
-        raise
+            try:
+                return json.loads(s[start:end + 1])
+            except json.JSONDecodeError as inner:
+                raise ValueError(f"LLM content is not valid JSON: {s[:200]!r}") from inner
+        raise ValueError(f"LLM content is not JSON: {s[:200]!r}") from exc
 
 
 def _http_post_json(url: str, payload: dict[str, Any], headers: dict[str, str], timeout: float) -> dict[str, Any]:
@@ -402,13 +405,36 @@ def _call_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: st
     try:
         body = _http_post_json(base + "/chat/completions", payload, headers, timeout)
     except urllib.error.HTTPError as exc:
+        try:
+            detail = exc.read().decode("utf-8", "replace")[:300]
+        except Exception:
+            detail = ""
         if exc.code == 400:
             # Some OpenAI-compatible gateways reject response_format; retry once without it.
             payload.pop("response_format", None)
-            body = _http_post_json(base + "/chat/completions", payload, headers, timeout)
+            try:
+                body = _http_post_json(base + "/chat/completions", payload, headers, timeout)
+            except urllib.error.HTTPError as exc2:
+                try:
+                    detail2 = exc2.read().decode("utf-8", "replace")[:300]
+                except Exception:
+                    detail2 = ""
+                raise ValueError(f"LLM HTTP {exc2.code}: {detail2}") from exc2
         else:
-            raise
-    content = (((body.get("choices") or [{}])[0].get("message") or {}).get("content")) or ""
+            raise ValueError(f"LLM HTTP {exc.code}: {detail}") from exc
+    if isinstance(body, dict) and body.get("error"):
+        raise ValueError(f"LLM API error: {str(body.get('error'))[:300]}")
+    choices = body.get("choices") if isinstance(body, dict) else None
+    if not choices:
+        raise ValueError(f"LLM response has no choices: {str(body)[:300]}")
+    message = (choices[0] or {}).get("message") or {}
+    content = message.get("content") or ""
+    if not str(content).strip():
+        raise ValueError(
+            "LLM returned empty content; "
+            f"finish_reason={(choices[0] or {}).get('finish_reason')!r}; "
+            f"message_keys={sorted(message.keys())}"
+        )
     parsed = _extract_json(content)
     if isinstance(parsed, dict):
         items = parsed.get("items")
