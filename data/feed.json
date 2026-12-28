@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:42:10Z",
+  "generated_at": "2026-12-28T13:23:12Z",
   "version": 1,
   "mode": "live",
   "scoring": "llm",
@@ -7,38 +7,38 @@
   "overview": {
     "title": "DNDLab · 睡眠与神经 AI 资讯",
     "date": "2026-12-28",
-    "summary": "过去 3 天共收录 4 条：睡眠与麻醉 1 条，AI + 神经 3 条，交叉 0 条。",
-    "total": 4,
+    "summary": "过去 3 天共收录 7 条：睡眠与麻醉 2 条，AI + 神经 5 条，交叉 0 条。",
+    "total": 7,
     "counts": {
-      "sleep_anesthesia": 1,
-      "ai_neuro": 3,
+      "sleep_anesthesia": 2,
+      "ai_neuro": 5,
       "both": 0
     },
     "top_tags": [
-      "电生理",
-      "神经元群落",
-      "小鼠",
-      "分析方法",
+      "NREM",
+      "K-complex",
+      "high-density EEG",
+      "意识",
       "睡眠纺锤波",
-      "双相障碍",
       "高密度EEG",
+      "双相障碍",
       "Akap11"
     ],
     "headline_ids": [
-      "i_6b2c44528796f5db",
+      "i_3b0b354268449619",
       "i_96850e995a8796c5",
       "i_154095a50c06fe65"
     ]
   },
   "items": [
     {
-      "id": "i_6b2c44528796f5db",
-      "hash": "6b2c44528796f5db912aea3f56004ddaa578ac93",
-      "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
-      "title_zh": "超越放电率：小鼠全脑神经元群落的稳定与灵活组织",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
-      "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-28T12:42:10Z",
+      "id": "i_3b0b354268449619",
+      "hash": "3b0b3542684496199af26c2c5614dc93a4696b8f",
+      "title": "Aperiodic cortical responses associated with auditory-evoked K-complexes predict subjective experience during NREM sleep",
+      "title_zh": "听觉诱发K复合波的非周期性活动预测NREM主观体验",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776132v1?rss=1",
+      "published_at": "2026-12-28T00:00:00Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -47,65 +47,73 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within sessions, neurons that switched communities shifted their responses specifically towards their new community. Neuronal populations thus combine a stable core with a flexible periphery, which may let them stay organized while regrouping with behaviour.",
-      "summary_zh": "提出 temporal multiplex tracking，在 942 个电生理记录 session（主要为小鼠）中追踪与放电率变化分离的功能群落；群落独立于反应调谐，受解剖、突触连接与细胞类型塑造但不被其决定，在数十分钟内部分保持并漂移，且随奔跑可重复重组。",
-      "why_it_matters": "提供跨脑区大规模电生理的群落层面分析框架，超越单神经元调谐视角。",
-      "push_title": "神经元群落的时序多重追踪",
-      "push_body": "942个session追踪放电率之外跨脑区功能群落重组",
-      "category": "ai_neuro",
+      "summary_original": "Sensory stimuli delivered during NREM sleep can trigger complex cortical responses including prominent slow waves known as evoked K-complexes. These responses may reflect the ongoing state of the sleeping brain while also constituting substantial perturbations of cortical activity. However, how these evoked responses and their associated neural dynamics relate to subjective experience during sleep remains unknown. Here, we combined sensory stimulation, high-density EEG, and a serial-awakening paradigm across 100 overnight recordings from 25 healthy adults to investigate how auditory-evoked slow waves and associated changes in aperiodic brain activity relate to subjective experience during N2 sleep. Auditory-evoked slow waves were accompanied by changes in aperiodic activity that varied substantially across trials, with the most consistent effect including a steepening of the high-frequency slope. Compared with awakenings without preceding stimulation, auditory stimulation followed by an evoked slow wave was associated with more perceptual and less thought-like conscious experiences, but not with consistent differences in perceived sleep depth, sleepiness, dream recall, or vividness. Importantly, distinct patterns of aperiodic slope changes were associated with perceived sleep depth and sleepiness, the recallability of conscious content, and the perceptual quality and vividness of experience. Together, these findings demonstrate that the aperiodic cortical responses associated with auditory-evoked slow waves provide information about multiple dimensions of subjective experience during NREM sleep, highlighting the potential of sensory perturbations to probe the neural dynamics underlying sleep consciousness.",
+      "summary_zh": "结合感觉刺激、高密度EEG与串行唤醒范式，分析25名健康成人的100夜记录，考察NREM睡眠中听觉诱发慢波（K复合波）及其伴随的非周期性活动变化与主观体验的关系，提示其可预测睡眠中的主观体验。",
+      "why_it_matters": "将诱发慢波、非周期性EEG与睡眠主观体验联系起来，为睡眠意识研究提供指标",
+      "push_title": "K复合波非周期性活动预测睡眠体验",
+      "push_body": "25人100夜高密度EEG：诱发K复合波关联主观体验",
+      "category": "sleep_anesthesia",
       "item_type": "preprint",
       "score": 8.0,
+      "impact_score": 6.0,
+      "impact_reason": "以100夜高密度EEG与串行唤醒范式将诱发K复合波、非周期性活动与睡眠主观体验挂钩",
       "relevant": true,
       "tags": [
-        "电生理",
-        "神经元群落",
-        "小鼠",
-        "分析方法"
+        "NREM",
+        "K-complex",
+        "high-density EEG",
+        "意识"
       ],
-      "cluster_key": "neuronal-community-tracking",
+      "cluster_key": "k-complex-nrem-experience",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
       "matched_terms": [
-        "电生理",
-        "神经元",
-        "突触",
+        "NREM",
+        "意识",
+        "睡眠",
         "脑区",
-        "解码/编码"
+        "脑成像/脑电",
+        "脑电/睡眠节律"
       ],
-      "overview_zh": "该预印本提出 temporal multiplex tracking，用于在不依赖放电率变化的情况下追踪神经元功能群落随时间的组织方式，分析覆盖 942 个电生理记录 session（主要来自小鼠）。研究发现这些群落与神经元的反应调谐不同，受解剖、突触连接和细胞类型塑造但不由其决定；群落可在数十分钟内部分保持并发生漂移，并在奔跑时跨脑区可重复地重组，且这种重组超出放电率变化。神经元维持伙伴关系的稳定程度存在差异，最稳定的神经元携带最强的行为相关信号；在同一 session 内，转换群落的神经元会把反应特异性地转向新群落。作者据此提出神经元群体由稳定核心与灵活外围组成。",
+      "overview_zh": "研究利用25名健康成人、100个夜间记录（每人4夜）结合听觉刺激、256导高密度EEG与串行唤醒范式，考察N2睡眠中听觉诱发K复合波及其非周期性EEG活动与主观体验的关系。刺激为约40 dB、1000 Hz纯音，在稳定N2期给予，并于刺激后4–6秒唤醒询问体验；无刺激sham作为对照。分析显示，诱发慢波伴随的非周期性活动在试次间差异很大，最一致的变化是高频段频谱斜率变陡。与无前置刺激的唤醒相比，刺激后出现诱发慢波的试次更可能报告知觉性内容、较少思维样体验，但在主观睡眠深度、困倦、梦境回忆或生动性上无一致差异。不同非周期性斜率变化模式分别与主观睡眠深度和困倦、体验可回忆性、知觉质量及生动性相关，提示感觉扰动可提供超出K复合波是否出现的意识相关神经动力学信息。样本限于健康成人，关联性结果尚不能说明因果。",
       "key_points": [
-        "提出 temporal multiplex tracking 追踪功能群落",
-        "分析 942 个电生理 session，主要为小鼠",
-        "群落受解剖与细胞类型塑造但不由其决定",
-        "奔跑诱发跨脑区可重复重组，独立于放电率"
+        "25名健康成人完成4夜实验，共100夜记录",
+        "256导高密度EEG在线采样率500 Hz",
+        "稳定N2期给予1000 Hz纯音，刺激后4–6秒唤醒采样",
+        "诱发K复合波伴随的非周期性斜率在试次间高度可变",
+        "最一致变化为高频频谱斜率变陡，并与多个体验维度相关"
       ],
-      "caveat_zh": "仅为预印本摘要；群落定义与统计细节未呈现，跨物种推广性有限。",
+      "caveat_zh": "预印本未经同行评审，且所提供全文为截断稿，结果统计细节有限。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
       "cluster_size": 1,
       "sources": [
         {
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
-          "published_at": "2026-12-27T00:00:00Z"
+          "title": "Aperiodic cortical responses associated with auditory-evoked K-complexes predict subjective experience during NREM sleep",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776132v1?rss=1",
+          "published_at": "2026-12-28T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_6b2c44528796f5db"
+        "i_3b0b354268449619"
       ]
     },
     {
       "id": "i_96850e995a8796c5",
       "hash": "96850e995a8796c50bcd209f39e42c2f31f7b8fc",
       "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
-      "title_zh": "双相障碍与Akap11突变小鼠共享纺锤波特征",
+      "title_zh": "双相障碍与Akap11突变小鼠的睡眠纺锤波特征",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
       "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-28T12:42:10Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -115,21 +123,23 @@
         "homepage": "https://www.biorxiv.org/"
       },
       "summary_original": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitecture across BP (n = 60), SCZ (n = 59), and healthy controls (HC; n = 85) using overnight high-density EEG. Sleep macroarchitecture was largely preserved in BP relative to HC. BP showed 15 Hz spindle deficits similar to those in SCZ, along with elevated frontal slow sigma power that was absent in both SCZ and HC. This signature reflected longer frontal 11 Hz spindles with altered waveform morphology, as well as an excess of low-amplitude 11 Hz spindles. Strikingly, Akap11 mutant mice, a genetic model of BP and SCZ risk, showed a similar excess of low-amplitude spindles, supporting a genetic contribution and offering a tractable system for dissecting the underlying circuitry. An elastic net classifier driven primarily by slow spindle measures discriminated BP from HC with high accuracy (held-out AUC up to 0.90) but poorly separated BP from SCZ (AUC 0.63-0.67). Fine-tuning a sleep EEG foundation model improved BP and SCZ discrimination (AUC 0.80-0.86). Together, these findings identify a BP-specific 11 Hz spindle biomarker with a cross-species correlate in a genetic risk model, and demonstrate that a foundation model fine-tuned on a small sample can extract diagnostically relevant sleep EEG information in psychiatric disorders.",
-      "summary_zh": "用整夜高密度 EEG 比较双相障碍(n=60)、精神分裂症(n=59)与健康对照(n=85)：双相障碍睡眠宏观结构基本保留，但出现与精神分裂症相似的 15 Hz 纺锤波缺陷及额区慢 sigma 功率升高；Akap11 突变小鼠呈现会聚的纺锤波特征。",
-      "why_it_matters": "跨物种睡眠 EEG 表征为双相障碍遗传模型与睡眠标志物提供对应线索。",
-      "push_title": "双相障碍的纺锤波缺陷",
-      "push_body": "高密度EEG示15Hz纺锤波缺陷，Akap11小鼠再现",
+      "summary_zh": "研究用整夜高密度EEG比较双相障碍(n=60)、精神分裂症(n=59)与健康对照(n=85)的睡眠宏观与非快速眼动微观结构。双相障碍睡眠宏观结构相对保留，但出现与精神分裂症相似的15 Hz纺锤波缺失，并伴额区慢sigma功率升高；Akap11突变小鼠呈现趋同的纺锤波特征。",
+      "why_it_matters": "把双相障碍的睡眠纺锤波缺陷与Akap11小鼠模型对应，为机制研究提供切入点",
+      "push_title": "双相障碍的睡眠纺锤波缺陷",
+      "push_body": "高密度EEG显示双相障碍15Hz纺锤波减少，Akap11突变小鼠重现该表型",
       "category": "sleep_anesthesia",
       "item_type": "preprint",
       "score": 8.0,
+      "impact_score": 6.0,
+      "impact_reason": "将双相障碍的纺锤波缺陷与Akap11突变小鼠对应，为该子领域提供可验证机制线索",
       "relevant": true,
       "tags": [
         "睡眠纺锤波",
-        "双相障碍",
         "高密度EEG",
+        "双相障碍",
         "Akap11"
       ],
-      "cluster_key": "bipolar-spindle-akap11",
+      "cluster_key": "sleep-spindle-bipolar-akap11",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
@@ -141,16 +151,21 @@
         "脑成像/脑电",
         "脑电/睡眠节律"
       ],
-      "overview_zh": "该预印本研究用整夜高密度 EEG 比较双相障碍（BP，n=60）、精神分裂症（SCZ，n=59）与健康对照（HC，n=85）的睡眠宏观结构和 NREM 微观结构。BP 的睡眠宏观结构相对 HC 基本保留，但出现与 SCZ 相似的 15 Hz 纺锤波缺陷，并独有额区慢 sigma 功率升高；该特征对应额区 11 Hz 纺锤波延长、波形形态改变以及低波幅 11 Hz 纺锤波增多。Akap11 突变小鼠（BP/SCZ 遗传风险模型）同样出现低波幅纺锤波增多，提示遗传贡献并提供可操作的环路研究系统。以慢纺锤波指标为主的弹性网分类器区分 BP 与 HC 的留出 AUC 最高 0.90，但区分 BP 与 SCZ 仅 0.63–0.67；微调睡眠 EEG 基础模型后 BP/SCZ 区分提升至 AUC 0.80–0.86。",
+      "overview_zh": "研究用整夜高密度EEG（64导，500 Hz）比较双相障碍（BP，n=60）、精神分裂症（SCZ，n=59）与健康对照（HC，n=85）的睡眠宏观结构和NREM微结构。BP的睡眠宏观结构相对HC基本保留，但出现与SCZ类似的15 Hz纺锤波减少，并伴有SCZ和HC均未见的额区慢sigma功率升高；该特征对应额区11 Hz纺锤波延长、波形形态改变及低幅11 Hz纺锤波过多。Akap11突变小鼠也表现出低幅纺锤波增多的趋同表型，为BP和SCZ共享遗传风险提供了跨物种生理读出。以慢纺锤波指标为主的弹性网分类器区分BP与HC的留出AUC最高0.90，但区分BP与SCZ仅0.63–0.67；微调睡眠EEG基础模型SleepFM后，BP与SCZ区分AUC提升至0.80–0.86。结果提示11 Hz纺锤波可能是BP相关生物标志，并显示小样本微调基础模型可提取诊断相关睡眠信息。",
       "key_points": [
-        "BP 睡眠宏观结构相对 HC 基本保留",
-        "BP 与 SCZ 共享 15 Hz 纺锤波缺陷，BP 另有额区慢 sigma 升高",
-        "Akap11 突变小鼠同样出现低波幅纺锤波增多",
-        "分类器 BP-HC 留出 AUC 达 0.90，BP-SCZ 仅 0.63–0.67"
+        "64导整夜hdEEG比较BP 60例、SCZ 59例与HC 85例",
+        "BP睡眠宏观结构相对保留，但15 Hz纺锤波缺陷与SCZ相似",
+        "BP出现额区慢sigma功率升高及11 Hz纺锤波形态异常",
+        "Akap11突变小鼠重现低幅纺锤波增多的表型",
+        "SleepFM微调使BP与SCZ区分AUC达0.80–0.86"
       ],
-      "caveat_zh": "仅为预印本摘要；样本量中等，分类器需外部验证，小鼠结果仅为表型对应。",
+      "caveat_zh": "预印本未经同行评议，为横断面对照研究，样本量中等，尚需独立队列验证。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
       "cluster_size": 1,
       "sources": [
         {
@@ -170,10 +185,10 @@
       "id": "i_154095a50c06fe65",
       "hash": "154095a50c06fe651c6b51ae09ae3187137c015d",
       "title": "Reliable 3-D Head Pose from Multi-View Keypoint Detections",
-      "title_zh": "多视角关键点实现可靠的3-D头部姿态估计",
+      "title_zh": "多视角关键点检测重建可靠3D头位姿",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776288v1?rss=1",
       "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-28T12:42:10Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -183,20 +198,23 @@
         "homepage": "https://www.biorxiv.org/"
       },
       "summary_original": "Many problems in computer vision require accurate estimates of the 3-D position and orientation (pose) of a rigid body. In neuroscience, one rigid body of particular importance is the animal's head. Keypoint detection frameworks such as DeepLabCut have made it routine to track pixel coordinates of body parts in videos of freely moving animals, but head pose is typically derived by computing angles between pairs of 3-D keypoint detections. This approach is vulnerable to temporal and geometric inconsistencies in keypoint detections, especially under occlusion, and provides no principled measure of uncertainty. We introduce the Ensemble Iterative Multiplicative Extended Kalman Smoother (EiMEKS), which estimates 6-degrees of freedom rigid-body pose directly from multi-view 2-D keypoint detections by explicitly modeling rigid-body dynamics. Applied to head pose on the Rat 7M dataset, EiMEKS matched or exceeded existing pipelines with six cameras, outperformed them as cameras were removed, and an uncertainty metric based on the posterior covariance correctly identified accurate estimates. In separate datasets with two cameras, EiMEKS was also the most accurate method under frequent occlusions, benefited from head-mounted accelerometer measurements, and extended to anatomical keypoints in an unimplanted animal. A Python implementation is provided for integration into existing tracking pipelines.",
-      "summary_zh": "针对 DeepLabCut 等关键点追踪在遮挡下存在时序与几何不一致、且缺乏不确定性度量的问题，提出集成迭代乘性扩展卡尔曼平滑器(EiMEKS)，从多视角关键点检测估计动物头部的 3-D 位置与朝向。",
-      "why_it_matters": "为自由活动动物行为视频提供带不确定性度量的头部姿态分析工具。",
-      "push_title": "EiMEKS：动物头部3-D姿态",
-      "push_body": "多视角关键点融合的卡尔曼平滑，输出姿态与不确定性",
+      "summary_zh": "提出EiMEKS（集成迭代乘性扩展卡尔曼平滑器），从多视角关键点检测估计自由活动动物的3D头部位置与朝向，缓解DeepLabCut等框架在遮挡下关键点的时空与几何不一致，并给出不确定性度量。",
+      "why_it_matters": "为自由活动动物头部朝向追踪提供带不确定性的稳健工具，便于实验室复用",
+      "push_title": "EiMEKS：稳健估计动物3D…",
+      "push_body": "多视角关键点+卡尔曼平滑，输出不确定性度量",
       "category": "ai_neuro",
       "item_type": "tool",
       "score": 7.0,
+      "impact_score": 5.0,
+      "impact_reason": "面向行为神经科学常用追踪流程的实用工具，改善遮挡下的头位姿估计",
       "relevant": true,
       "tags": [
         "DeepLabCut",
-        "姿态估计",
-        "行为分析"
+        "3D头位姿",
+        "行为追踪",
+        "工具"
       ],
-      "cluster_key": "head-pose-eimeks",
+      "cluster_key": "3d-head-pose-tracking",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
@@ -204,16 +222,21 @@
         "开源神经工具",
         "神经科学"
       ],
-      "overview_zh": "EiMEKS（Ensemble Iterative Multiplicative Extended Kalman Smoother）针对 DeepLabCut 等关键点追踪在遮挡下易出现时序与几何不一致、且缺乏不确定性度量的问题，直接从多视角 2D 关键点估计动物头部的 6 自由度刚体位姿，并显式建模刚体动力学。在 Rat 7M 数据集的头部姿态任务上，EiMEKS 在六相机条件下达到或超过现有流程，减少相机数量时优势更明显，基于后验协方差的不确定性指标能识别准确估计。在另两个双相机数据集中，它在频繁遮挡下最准确，并能利用头戴加速度计测量，还扩展到未植入动物解剖关键点。作者提供 Python 实现，可接入现有追踪流程。",
+      "overview_zh": "针对 DeepLabCut 等关键点检测框架在遮挡和少相机条件下难以稳定给出头部 3D 位姿的问题，作者提出 EiMEKS（集成迭代乘性扩展卡尔曼平滑器），直接以多视角 2D 关键点像素坐标为观测，估计 6 自由度刚体位置与朝向，把头部刚体几何写进观测模型，并用后验协方差导出每帧置信度；另有单网络版 iMEKS，两者都可融合头戴加速度计的低通滤波读数。在公开 Rat 7M 数据集（5 只大鼠、7 段记录、6 相机、共 10.6 小时视频，动作捕捉提供真值，DeepLabCut 用 5 个 Resnet-50 网络集成训练）上，除 EKS 外各管线的平均误差接近，只有 mvEKS 和 EiMEKS 显著优于 EKS；EiMEKS 置信度筛帧的 ROC AUC=0.911、PR AUC=0.975（iMEKS 为 0.908/0.939），在方法分歧的帧上 EiMEKS/iMEKS 的位置与姿态误差显著更低。随相机数量减少，EiMEKS 仍有更低的位置与姿态误差；在两相机、频繁遮挡的数据中集成版本最准确，加入加速度计可进一步改善，并在未植入标记、仅用解剖关键点的大鼠上优于 EKS 管线、不差于 Anipose 与 mvEKS。作者提供 Python 实现，便于接入现有追踪流程。",
       "key_points": [
-        "从多视角 2D 关键点直接估计 6 自由度头部位姿",
-        "显式建模刚体动力学，替代关键点两两夹角",
-        "相机减少和频繁遮挡下优于现有流程",
-        "提供后验协方差不确定性度量与 Python 实现"
+        "以多视角 2D 关键点为观测，直接估计 6 自由度头位姿",
+        "刚体几何写入观测模型，可借未遮挡关键点恢复被遮关键点",
+        "Rat 7M：5 只大鼠、6 相机、10.6 小时，mocap 作真值",
+        "置信度评分 ROC AUC=0.911，可用于筛除不可靠帧",
+        "少相机、遮挡时误差低于 Anipose、EKS、mvEKS；开源 Python 实现"
       ],
-      "caveat_zh": "仅为预印本摘要；验证集中在 Rat 7M 与双相机数据集，泛化性待检验。",
+      "caveat_zh": "bioRxiv 预印本，未经同行评审；提供的正文节选在结果部分截断，部分方法与统计细节不全。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
       "cluster_size": 1,
       "sources": [
         {
@@ -230,13 +253,230 @@
       ]
     },
     {
+      "id": "i_ab3325846a6dab42",
+      "hash": "ab3325846a6dab4214d67f8658b3f75ec03963ad",
+      "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
+      "title_zh": "人脑工作记忆呈间歇性表征",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776450v1?rss=1",
+      "published_at": "2026-12-28T00:00:00Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Working memory (WM) is thought to rely on persistent neuronal activity, but recent work in non-human primates suggests that WM information is expressed intermittently. Whether this reflects discrete network states or fluctuations of a persistent code is debated and has not been examined in humans. We analyzed over 2,600 human single neurons from three verbal and visual WM datasets. WM load could be decoded from medial temporal lobe populations during maintenance, but on single trials the read-out alternated between high and low decodability. These fluctuations exceeded those expected from a stationary code and were not accompanied by detectable changes in short-latency coupling. Where this could be tested, the read-out scaled with the number of memorized items, consistent with a graded load signal rather than discrete population states. Intermittent read-out extended to medial frontal neurons. Together, these findings suggest that intermittent WM expression in humans reflects fluctuations of a graded code.",
+      "summary_zh": "分析三个言语与视觉工作记忆数据集共2600余个人类单神经元：内侧颞叶群体在维持期可解码工作记忆负荷，但单试次可解码性在高、低之间交替。该波动超出平稳编码预期，且未见短潜伏期耦合的可检测变化。",
+      "why_it_matters": "在人类神经元层面检验工作记忆是否依赖持续活动，为间歇编码争论补充证据",
+      "push_title": "人类工作记忆呈间歇性编码",
+      "push_body": "2600个单神经元显示维持期可解码性高低交替",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.0,
+      "impact_reason": "在人类单神经元层面显示工作记忆间歇表征，改变对维持期持续活动的解释",
+      "relevant": true,
+      "tags": [
+        "working memory",
+        "人类单神经元",
+        "内侧颞叶"
+      ],
+      "cluster_key": "working-memory-intermittent-neurons",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "神经元",
+        "脑区",
+        "解码/编码"
+      ],
+      "overview_zh": "该预印本检验人类工作记忆维持期是否依赖持续可读的神经表征。作者分析三个言语与视觉工作记忆数据集中的2600余个人类单神经元，其中首个言语数据集来自9名患者、共1298个神经元（海马619、内嗅皮层358、杏仁核321），要求受试者记忆4、6或8个字母并维持3秒。基于内侧颞叶群体活动的线性SVM可在维持期区分低/高负荷（63.60%，置换零分布50.04%），编码期与提取期也分别达到71.03%和61.98%；维持期有13.09%海马、8.66%内嗅皮层和7.79%杏仁核神经元呈负荷调制。跨时间解码仅部分泛化，dPCA显示负荷可分轨迹随时间演化，无监督HMM还提示维持期内部存在时间异质性。关键结果是单试次负荷读出在高、低可解码性之间交替，波动超过平稳编码的预期，且未检测到短潜伏期耦合的相应变化；在可检验的视觉数据集中，读出随记忆项数缩放，更符合分级负荷信号的波动而非离散网络状态切换，并扩展至内侧额叶神经元。",
+      "key_points": [
+        "分析三个言语与视觉工作记忆数据集、2600余个人类单神经元",
+        "首个数据集含9名患者1298个神经元：海马619、内嗅358、杏仁核321",
+        "维持期低/高负荷解码63.60%，高于置换零分布50.04%",
+        "单试次读出高低交替，波动超过平稳编码预期",
+        "未见短潜伏期耦合变化，支持分级编码波动而非离散状态"
+      ],
+      "caveat_zh": "预印本未经同行评审；摘录未覆盖单试次波动和第三数据集的全部统计细节。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776450v1?rss=1",
+          "published_at": "2026-12-28T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_ab3325846a6dab42"
+      ]
+    },
+    {
+      "id": "i_b59b44ba22ecefc6",
+      "hash": "b59b44ba22ecefc6a2ac672a0df352eedb3005db",
+      "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
+      "title_zh": "人工与生物网络共有前馈对齐布线原则",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1?rss=1",
+      "published_at": "2026-12-28T00:00:00Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Connectivity analyses typically explain global neural dynamics rather than how circuits compute or learn. Because multi-stage computation requires coherent signal propagation, circuits must coordinate each neuron's inputs and outputs. Here we show that trained artificial networks and biological connectomes share a common feature, i.e., feedforward alignment, wherein neurons with strong inputs have strong outputs (first-order) and neuron pairs with similar inputs have similar outputs (second-order). In multilayer perceptrons, credit assignment reliably builds this alignment in the neuron basis, where nonlinearities tie performance to neuron-level rather than basis-invariant alignment. Crucially, pre-configuring deep nonlinear networks with pairwise alignment prevents depth-dependent learning slowdowns. Biological connectomes of C. elegans, adult Drosophila, and mouse visual cortex already exhibit such feedforward alignment, presumably shaped by spatial organization and developmental processes. Thus, our findings reveal a connectivity structure shared by both trained artificial networks and static connectomes of biological networks.",
+      "summary_zh": "比较训练后的人工网络与生物连接组，发现二者共享「前馈对齐」特征：输入强的神经元输出也强（一阶），输入相似的神经元对输出也相似（二阶）。在多层感知机中，信用分配可在神经元基下建立该对齐，非线性使性能依赖神经元级对齐。",
+      "why_it_matters": "将连接组数据与网络学习原则联系起来，提示可检验的布线约束",
+      "push_title": "前馈对齐：AI与脑共有布线原则",
+      "push_body": "训练网络与生物连接组均呈前馈对齐，非线性决定性能",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.0,
+      "impact_reason": "把连接组结构与人工网络学习原则对接，可检验布线约束如何支撑多层计算",
+      "relevant": true,
+      "tags": [
+        "连接组",
+        "feedforward alignment",
+        "计算神经科学"
+      ],
+      "cluster_key": "feedforward-alignment-connectome",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "神经元",
+        "神经环路",
+        "脑区",
+        "连接组"
+      ],
+      "overview_zh": "该预印本研究把“前馈对齐”作为人工网络与生物连接组共有的布线特征：一阶对齐指神经元的输入总强度与输出总强度相关，二阶对齐指输入相似的神经元对输出也相似，并分别用输入、输出连接矩阵的 Gram 矩阵对角与非对角元素量化。作者用反向传播训练 784-512-128-10 的 MLP 分类 MNIST，发现隐藏层2的二阶对齐从随机初始化时接近0快速升高，图中单种子示例达到约0.825，一阶对齐约0.900，并以10个随机种子展示总体趋势；对连接做轴突/突触置换或剪枝时，二阶对齐随扰动单调下降，分类准确率在中等扰动下仍较高、超过阈值后骤降。机制上，反向传播的前向与反向通路使用互为转置的连接矩阵，相似输入导致相关输出权重更新、相似输出误差导致相关输入更新，形成自增强回路；随机标签和直接反馈对齐（DFA）被用作信用分配机制的对照。作者还在 C. elegans、成年 Drosophila 脑和小鼠视觉皮层连接组中检测到一、二阶对齐，并报告以成对对齐预配置深层非线性网络可避免随深度增加的学习变慢。其意义在于把连接组结构与可计算、可学习的布线约束联系起来，但生物连接组中的对齐仍主要是相关性证据，其发育、空间组织或可塑性来源有待实验检验。",
+      "key_points": [
+        "提出一阶与二阶前馈对齐，用 Gram 矩阵量化输入-输出相似性",
+        "MNIST MLP 隐藏层2训练后二阶ρ约0.825，图中单种子一阶r约0.900",
+        "连接扰动使ρ单调下降，分类准确率在扰动阈值后骤降",
+        "反向传播的转置结构形成自增强对齐回路，并设随机标签与DFA对照",
+        "C. elegans、成年果蝇脑和小鼠视觉皮层连接组均显示前馈对齐"
+      ],
+      "caveat_zh": "为 bioRxiv 预印本、未经同行评审；生物连接组仅显示相关对齐，因果与功能意义仍待验证。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1?rss=1",
+          "published_at": "2026-12-28T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_b59b44ba22ecefc6"
+      ]
+    },
+    {
+      "id": "i_6b2c44528796f5db",
+      "hash": "6b2c44528796f5db912aea3f56004ddaa578ac93",
+      "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+      "title_zh": "超越放电率：小鼠脑内神经元群落的组织",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
+      "published_at": "2026-12-27T00:00:00Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within sessions, neurons that switched communities shifted their responses specifically towards their new community. Neuronal populations thus combine a stable core with a flexible periphery, which may let them stay organized while regrouping with behaviour.",
+      "summary_zh": "作者提出temporal multiplex tracking方法，在942次电生理记录（主要来自小鼠）中独立于放电率变化追踪功能群落的动态。群落与反应调谐不同，受解剖、突触连接和细胞类型塑造但不被其定义；群落可维持数十分钟并逐渐漂移，随奔跑在各脑区可重复重组。",
+      "why_it_matters": "提供跨脑区、可复用的大规模分析框架，把群落作为放电率之外的组织层次",
+      "push_title": "神经元群落的时空多重追踪",
+      "push_body": "942次电生理记录显示群落独立于放电率变化，随行为可重复重组",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 7.0,
+      "impact_reason": "跨942次记录的新分析框架，将功能群落作为独立于放电率的组织层次，具复用价值",
+      "relevant": true,
+      "tags": [
+        "neuronal communities",
+        "电生理",
+        "小鼠",
+        "方法"
+      ],
+      "cluster_key": "neuronal-community-tracking",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "电生理",
+        "神经元",
+        "突触",
+        "脑区",
+        "解码/编码"
+      ],
+      "overview_zh": "作者提出 temporal multiplex tracking 框架：在每个记录窗口内用 multiplex Leiden 基于神经元配对相关性做社区检测，分离探针几何位置带来的空间相关与放电率变化，并在留出脉冲上验证伙伴关系改变；另用跨小鼠预训练、不输入行为信息的自监督图编码器（learned detector）处理神经元少或记录短的场景。分析覆盖 14 个公开数据集的 942 次电生理记录（以 330 只小鼠为主，另含 2 只猕猴与 21 名人类参与者），发现集为 Allen Visual Behavior Neuropixels 的 52 只头部固定小鼠、99 次记录。功能群落不同于反应调谐：相邻窗口群落一致性（excess AMI 0.33）远高于同窗口反应聚类（0.06），66% 共享反应聚类的神经元对分属不同群落；群落随奔跑的变化约为反应聚类的两倍（2.1% 对 0.9% 每奔跑标准差）。细胞类型与突触连接塑造但不定义群落：同型（如 SST）更常结伴，Pvalb、Sst、Lamp5、Sncg 神经元是群落枢纽，MICrONS 中直接突触连接的对更常同群落（+0.018）；群落随时间漂移（一致度每对数分钟下降 0.063，5 个小鼠数据集中 4 个显著，睡眠数据集不显著），保持伙伴最稳定的神经元携带最强行为相关信号，而更换群落的神经元反应会向新群落靠拢。",
+      "key_points": [
+        "temporal multiplex tracking 用 multiplex Leiden 逐窗口分群并控制探针几何与放电率",
+        "分析 14 个数据集 942 次电生理记录，发现集为 52 只小鼠、99 次记录",
+        "群落一致性（excess AMI 0.33）高于同窗口反应聚类（0.06）；66% 同反应聚类神经元对属不同群落",
+        "群落随奔跑变化约为反应聚类 2 倍（2.1% 对 0.9%/奔跑标准差）",
+        "群落随间隔时间漂移，稳定神经元携带最强行为相关信号"
+      ],
+      "caveat_zh": "bioRxiv 预印本，未经同行评审；发现集以小鼠视觉任务电生理为主，非鼠类与钙成像结果仅来自外部公开数据集。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
+          "published_at": "2026-12-27T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_6b2c44528796f5db"
+      ]
+    },
+    {
       "id": "i_e330710da31b7fda",
       "hash": "e330710da31b7fdae7fa878bf391f7f8773ad20b",
       "title": "A generative neocortical-hippocampal network model of memory replay",
-      "title_zh": "新皮层-海马生成式网络模型解释记忆回放",
+      "title_zh": "新皮层-海马生成式网络模型解释记忆重放",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1?rss=1",
       "published_at": "2026-12-27T00:00:00Z",
-      "fetched_at": "2026-12-28T12:42:10Z",
+      "fetched_at": "2026-12-28T13:23:12Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -246,21 +486,22 @@
         "homepage": "https://www.biorxiv.org/"
       },
       "summary_original": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly transformed into semantic memory during memory consolidation. Recent work indicates that replay in the hippocampus not only recapitulates past experiences, but also generates novel experiences, suggesting the idea that replay is also a generative process. These two forms of replay were implemented in neural networks as \"experience replay'' and \"generative replay''. Whereas replay is thought to originate in CA3, where the memories are supposed to be stored, it is not clear how the sparse, pattern-separated representations in CA3 could support the generation of novel experiences, which would require a degree of generalization. We propose a computational model of the hippocampus, connected to a predictive coding model of the neocortex, to study the origin of memory replay in the hippocampus. We find that the nature of the representations in CA3 is well suited to fast storage, but comes at the cost of not being able to generalize, limiting its ability to generate novel patterns. On the contrary, we observe that CA1 gradually extracts the structure from experiences, much like the neocortex, enabling it to generalize across experiences and thus to generate novel patterns. These findings suggest that complementary learning pathways within the hippocampus support its dual role in memorization and generalization, providing a plausible implementation of experience replay and generative replay in the hippocampus.",
-      "summary_zh": "提出一个生成式新皮层-海马网络模型：海马以稀疏、模式分离的表征快速存储经验，再通过回放把经验传给新皮层，在巩固中逐步转化为语义记忆；模型还纳入近期报道的海马回放可生成新经验这一现象。",
-      "why_it_matters": "把回放的计算功能纳入互补学习系统框架，便于检验记忆巩固假设。",
-      "push_title": "回放的生成式网络模型",
-      "push_body": "新皮层-海马互补学习系统的生成式回放模型",
+      "summary_zh": "构建新皮层-海马互补学习系统的生成式网络模型，刻画海马稀疏模式分离表征的快速存储与新皮层密集重叠表征的慢速泛化，并建模海马重放不仅复现过去经验、也可生成新经验的过程。",
+      "why_it_matters": "用生成式模型说明重放如何连接快速存储与慢速泛化，可供记忆巩固研究检验",
+      "push_title": "生成式网络模型模拟海马重放",
+      "push_body": "建模新皮层-海马互补学习，重放可生成新经验",
       "category": "ai_neuro",
       "item_type": "preprint",
       "score": 7.0,
+      "impact_score": 6.0,
+      "impact_reason": "把重放扩展到生成新经验的计算模型，对互补学习系统理论有推进",
       "relevant": true,
       "tags": [
-        "记忆回放",
-        "海马",
-        "计算模型",
-        "记忆巩固"
+        "memory replay",
+        "hippocampus",
+        "计算模型"
       ],
-      "cluster_key": "memory-replay-generative-model",
+      "cluster_key": "hippocampal-replay-generative-model",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
@@ -268,16 +509,21 @@
         "机器学习",
         "脑区"
       ],
-      "overview_zh": "该预印本构建了一个与预测编码新皮层模型相连的海马计算模型，用于追问记忆回放究竟起源于海马何处。模型区分两类回放：复现过去经验的“经验回放”和生成新经验的“生成式回放”。结果显示，CA3 的稀疏、模式分离表征适合快速存储，但难以泛化，因而限制其生成新模式的能力；相反，CA1 像新皮层一样逐步提取经验中的结构，能够跨经验泛化并生成新模式。作者据此提出海马内部的互补学习通路支持其在记忆编码与泛化中的双重角色。",
+      "overview_zh": "互补学习系统理论一般认为海马 CA3 用稀疏、模式分离的表征快速存储经验，但近年实验显示重放不仅复现过去经历，还能生成未经历的新序列，而 CA3 的稀疏编码如何支持这种泛化并不清楚。作者构建了一个新皮层-海马耦合模型，其中新皮层是包含外侧膝状体、视觉皮层和嗅内皮层三层结构的预测编码网络，海马则被形式化为以嗅内皮层为输入输出、以 CA3 为瓶颈的自编码器：DG 负责编码，CA1 负责解码，并且 CA3 被建模为 Hopfield 二值网络，嗅内皮层到 CA3 的直接通路用于模式补全。模型采用 k-winners-take-all 机制实现稀疏性，各亚区稀疏度按文献设定为 DG 0.01、CA3 0.06、CA1 0.25。结果显示，CA3 的表征适合快速存储，却难以提取跨经验的共同结构，因此无法生成新图样；而 CA1 的表征更接近皮层，能逐渐泛化，因而适合产生新图样。作者由此提出，海马内部的三突触通路支持经验重放，单突触通路支持生成重放，这为海马同时承担记忆与泛化双重角色提供了可能的计算实现。",
       "key_points": [
-        "构建新皮层-海马生成式网络模型研究回放起源",
-        "CA3 稀疏模式分离利于快速存储但难泛化",
-        "CA1 逐步提取经验结构，可泛化并生成新模式",
-        "提出海马内部互补学习通路支持双重角色"
+        "耦合了3层预测编码新皮层与DG-CA3-CA1海马网络",
+        "海马被建模为自编码器：DG编码、CA1解码、CA3瓶颈存储",
+        "各海马亚区稀疏度设定为：DG 0.01、CA3 0.06、CA1 0.25",
+        "CA3适合快速存储但泛化受限，CA1可提取结构并生成新图样",
+        "三突触通路对应经验重放，单突触通路对应生成重放"
       ],
-      "caveat_zh": "仅为预印本摘要且文本截断；模型假设与仿真验证细节无法从材料核实。",
+      "caveat_zh": "预印本未经同行评审，结论来自简化的速率网络模型，未涵盖尖波涟漪等脉冲动力学，需要实验检验。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
       "cluster_size": 1,
       "sources": [
         {
@@ -296,7 +542,17 @@
   ],
   "clusters": [
     {
-      "cluster_key": "bipolar-spindle-akap11",
+      "cluster_key": "k-complex-nrem-experience",
+      "representative_id": "i_3b0b354268449619",
+      "item_ids": [
+        "i_3b0b354268449619"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 8.0
+    },
+    {
+      "cluster_key": "sleep-spindle-bipolar-akap11",
       "representative_id": "i_96850e995a8796c5",
       "item_ids": [
         "i_96850e995a8796c5"
@@ -306,17 +562,7 @@
       "score": 8.0
     },
     {
-      "cluster_key": "neuronal-community-tracking",
-      "representative_id": "i_6b2c44528796f5db",
-      "item_ids": [
-        "i_6b2c44528796f5db"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.0
-    },
-    {
-      "cluster_key": "head-pose-eimeks",
+      "cluster_key": "3d-head-pose-tracking",
       "representative_id": "i_154095a50c06fe65",
       "item_ids": [
         "i_154095a50c06fe65"
@@ -326,10 +572,40 @@
       "score": 7.0
     },
     {
-      "cluster_key": "memory-replay-generative-model",
+      "cluster_key": "feedforward-alignment-connectome",
+      "representative_id": "i_b59b44ba22ecefc6",
+      "item_ids": [
+        "i_b59b44ba22ecefc6"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.0
+    },
+    {
+      "cluster_key": "hippocampal-replay-generative-model",
       "representative_id": "i_e330710da31b7fda",
       "item_ids": [
         "i_e330710da31b7fda"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.0
+    },
+    {
+      "cluster_key": "neuronal-community-tracking",
+      "representative_id": "i_6b2c44528796f5db",
+      "item_ids": [
+        "i_6b2c44528796f5db"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.0
+    },
+    {
+      "cluster_key": "working-memory-intermittent-neurons",
+      "representative_id": "i_ab3325846a6dab42",
+      "item_ids": [
+        "i_ab3325846a6dab42"
       ],
       "size": 1,
       "source_count": 1,
@@ -344,16 +620,16 @@
     "sources_failed": 2,
     "sources_skipped": 0,
     "fetched_raw": 236,
-    "normalized": 201,
-    "after_window": 46,
-    "deduped": 46,
+    "normalized": 199,
+    "after_window": 44,
+    "deduped": 44,
     "removed_duplicates": 0,
-    "new_scored": 46,
-    "selected_new": 4,
-    "dropped_new": 42,
-    "selected_pool": 4,
-    "clusters": 4,
-    "items": 4,
+    "new_scored": 44,
+    "selected_new": 7,
+    "dropped_new": 37,
+    "selected_pool": 7,
+    "clusters": 7,
+    "items": 7,
     "scoring": "llm",
     "errors": [
       "reddit-neuroscience: HTTPError: HTTP Error 404: Not Found",
@@ -366,8 +642,14 @@
       "errors": []
     },
     "overview": {
-      "llm": 4,
+      "llm": 7,
       "rule": 0,
+      "errors": []
+    },
+    "fulltext": {
+      "fetched": 7,
+      "full": 7,
+      "abstract": 0,
       "errors": []
     }
   }
