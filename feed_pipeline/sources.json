@@ -8,7 +8,7 @@
     "max_llm_items": 48,
     "llm_batch_size": 8,
     "llm_temperature": 0.2,
-    "llm_max_tokens": 2600,
+    "llm_max_tokens": 8192,
     "score_select": 7.0,
     "score_push": 9.0,
     "notify_max_per_run": 3,
@@ -29,7 +29,10 @@
       "tier": "T1",
       "item_type": "preprint",
       "default_category": null,
-      "tags": ["神经科学", "预印本"],
+      "tags": [
+        "神经科学",
+        "预印本"
+      ],
       "enabled": true,
       "max_items": 30,
       "fixture": "fixtures/biorxiv-neuroscience.xml"
@@ -43,7 +46,10 @@
       "tier": "T1",
       "item_type": "preprint",
       "default_category": null,
-      "tags": ["计算神经科学", "预印本"],
+      "tags": [
+        "计算神经科学",
+        "预印本"
+      ],
       "enabled": true,
       "max_items": 25
     },
@@ -56,7 +62,10 @@
       "tier": "T1",
       "item_type": "preprint",
       "default_category": null,
-      "tags": ["人工智能", "预印本"],
+      "tags": [
+        "人工智能",
+        "预印本"
+      ],
       "enabled": true,
       "max_items": 25
     },
@@ -70,7 +79,10 @@
       "tier": "T1",
       "item_type": "paper",
       "default_category": "sleep_anesthesia",
-      "tags": ["PubMed", "论文"],
+      "tags": [
+        "PubMed",
+        "论文"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/europepmc-sleep.json"
@@ -85,7 +97,10 @@
       "tier": "T1",
       "item_type": "paper",
       "default_category": "ai_neuro",
-      "tags": ["PubMed", "AI+神经"],
+      "tags": [
+        "PubMed",
+        "AI+神经"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/europepmc-neuroai.json"
@@ -99,7 +114,10 @@
       "tier": "T1.5",
       "item_type": "news",
       "default_category": null,
-      "tags": ["神经科学", "新闻"],
+      "tags": [
+        "神经科学",
+        "新闻"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/the-transmitter.xml"
@@ -113,7 +131,10 @@
       "tier": "T2",
       "item_type": "news",
       "default_category": null,
-      "tags": ["神经科学", "科普新闻"],
+      "tags": [
+        "神经科学",
+        "科普新闻"
+      ],
       "enabled": true,
       "max_items": 20
     },
@@ -127,7 +148,10 @@
       "item_type": "news",
       "default_category": "sleep_anesthesia",
       "force_include": true,
-      "tags": ["睡眠", "科普新闻"],
+      "tags": [
+        "睡眠",
+        "科普新闻"
+      ],
       "enabled": true,
       "max_items": 20
     },
@@ -140,7 +164,10 @@
       "tier": "T2",
       "item_type": "news",
       "default_category": null,
-      "tags": ["神经科学", "新闻"],
+      "tags": [
+        "神经科学",
+        "新闻"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/neuroscience-news.xml"
@@ -154,7 +181,10 @@
       "tier": "T1",
       "item_type": "news",
       "default_category": null,
-      "tags": ["MIT", "研究新闻"],
+      "tags": [
+        "MIT",
+        "研究新闻"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/mit-news-neuroscience.xml"
@@ -168,7 +198,10 @@
       "tier": "T1.5",
       "item_type": "news",
       "default_category": null,
-      "tags": ["Allen Institute", "Bluesky"],
+      "tags": [
+        "Allen Institute",
+        "Bluesky"
+      ],
       "enabled": true,
       "max_items": 20
     },
@@ -182,7 +215,10 @@
       "item_type": "tool",
       "default_category": "ai_neuro",
       "force_include": true,
-      "tags": ["DeepLabCut", "开源工具"],
+      "tags": [
+        "DeepLabCut",
+        "开源工具"
+      ],
       "enabled": true,
       "max_items": 8,
       "fixture": "fixtures/deeplabcut-releases.xml"
@@ -197,7 +233,10 @@
       "item_type": "tool",
       "default_category": "ai_neuro",
       "force_include": true,
-      "tags": ["Suite2p", "开源工具"],
+      "tags": [
+        "Suite2p",
+        "开源工具"
+      ],
       "enabled": true,
       "max_items": 8
     },
@@ -211,7 +250,10 @@
       "item_type": "tool",
       "default_category": "ai_neuro",
       "force_include": true,
-      "tags": ["SLEAP", "开源工具"],
+      "tags": [
+        "SLEAP",
+        "开源工具"
+      ],
       "enabled": true,
       "max_items": 8
     },
@@ -225,7 +267,10 @@
       "item_type": "tool",
       "default_category": "ai_neuro",
       "force_include": true,
-      "tags": ["SpikeInterface", "开源工具"],
+      "tags": [
+        "SpikeInterface",
+        "开源工具"
+      ],
       "enabled": true,
       "max_items": 8
     },
@@ -246,7 +291,10 @@
       "tier": "T2",
       "item_type": "community",
       "default_category": null,
-      "tags": ["Hacker News", "社区讨论"],
+      "tags": [
+        "Hacker News",
+        "社区讨论"
+      ],
       "enabled": true,
       "max_items": 20,
       "fixture": "fixtures/hn-neuroai.json"
@@ -260,7 +308,11 @@
       "tier": "T2",
       "item_type": "community",
       "default_category": null,
-      "tags": ["Neuromatch", "Bluesky", "社区"],
+      "tags": [
+        "Neuromatch",
+        "Bluesky",
+        "社区"
+      ],
       "enabled": true,
       "max_items": 15
     },
@@ -273,7 +325,10 @@
       "tier": "T2",
       "item_type": "community",
       "default_category": null,
-      "tags": ["Reddit", "社区讨论"],
+      "tags": [
+        "Reddit",
+        "社区讨论"
+      ],
       "enabled": true,
       "max_items": 15
     },
@@ -286,7 +341,11 @@
       "tier": "T2",
       "item_type": "community",
       "default_category": "ai_neuro",
-      "tags": ["Reddit", "脑机接口", "社区讨论"],
+      "tags": [
+        "Reddit",
+        "脑机接口",
+        "社区讨论"
+      ],
       "enabled": true,
       "max_items": 15
     }
