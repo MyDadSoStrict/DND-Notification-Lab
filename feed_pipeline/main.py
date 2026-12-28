@@ -348,7 +348,7 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
     data_dir = Path(args.data_dir).resolve()
     state_path = data_dir / "state.json"
     feed_path = data_dir / "feed.json"
-    state = load_state(state_path)
+    state = default_state() if args.reset_state else load_state(state_path)
 
     # Mark previously seen items from this fetch as recently seen.
     for it in deduped:
@@ -481,6 +481,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR), help="output directory for feed.json / state.json")
     parser.add_argument("--no-notify", action="store_true", help="disable Bark/ntfy/Telegram push (even if configured)")
     parser.add_argument("--no-llm", action="store_true", help="force rule-based scoring even if DEEPSEEK_API_KEY exists")
+    parser.add_argument("--reset-state", action="store_true", help="ignore state.json and re-score every item in the current window")
     parser.add_argument("--only-source", action="append", default=[], help="limit to a source id (repeatable)")
     parser.add_argument("--max-sources", type=int, default=None, help="limit number of sources")
     parser.add_argument("--max-items-per-source", type=int, default=None, help="limit items taken from each source")
