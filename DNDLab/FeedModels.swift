@@ -104,6 +104,11 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     let dropReason: String?
     let scoring: String?
     let scorerModel: String?
+    let overviewZh: String?
+    let keyPoints: [String]?
+    let caveatZh: String?
+    let overviewScoring: String?
+    let overviewModel: String?
 
     enum CodingKeys: String, CodingKey {
         case id, hash, title, url, source, category, score, relevant, tags, sources, scoring
@@ -120,6 +125,11 @@ struct FeedItem: Decodable, Identifiable, Hashable {
         case clusterSize = "cluster_size"
         case dropReason = "drop_reason"
         case scorerModel = "scorer_model"
+        case overviewZh = "overview_zh"
+        case keyPoints = "key_points"
+        case caveatZh = "caveat_zh"
+        case overviewScoring = "overview_scoring"
+        case overviewModel = "overview_model"
     }
 
     var displayTitle: String {
@@ -135,6 +145,18 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     }
 
     var displayWhy: String { whyItMatters ?? "" }
+
+    /// Deep overview from the second LLM writing stage; falls back to the short summary.
+    var displayOverview: String {
+        if let value = overviewZh, !value.isEmpty { return value }
+        return displaySummary
+    }
+
+    var displayKeyPoints: [String] { keyPoints ?? [] }
+
+    var displayCaveat: String { caveatZh ?? "" }
+
+    var isLLMOverview: Bool { overviewScoring == "llm" }
 
     var displayPushTitle: String {
         if let value = pushTitle, !value.isEmpty { return value }

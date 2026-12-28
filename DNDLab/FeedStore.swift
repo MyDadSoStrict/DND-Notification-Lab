@@ -141,6 +141,18 @@ final class FeedStore: ObservableObject {
         }
     }
 
+    /// Called when the app returns to foreground. Skips network if a successful
+    /// refresh happened recently; otherwise reloads (daily GitHub Action updates
+    /// are picked up the next time the app is opened).
+    func refreshIfStale(feedURLString: String, maxAge: TimeInterval = 600) async {
+        if !isUsingSample,
+           let lastUpdated,
+           Date().timeIntervalSince(lastUpdated) < maxAge {
+            return
+        }
+        await refresh(feedURLString: feedURLString)
+    }
+
     func refreshPendingState() async {
         let pending = await FeedNotificationScheduler.shared.pendingFeedIdentifiers()
         scheduledCount = pending.count

@@ -388,6 +388,11 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
         LOG.info("no new items to score (all seen already)")
 
     pool = build_pool(state, now, window_days)
+    scorer.enrich_overviews(pool, settings=settings, now=now, force_rule=bool(args.no_llm))
+    for it in pool:
+        entry = state["seen"].get(it.get("hash"))
+        if entry is not None:
+            entry["item"] = it
     reps, clusters = cluster_and_select(pool)
 
     scoring_modes = {str(it.get("scoring") or "") for it in reps}
@@ -425,6 +430,11 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
             "model": scorer.llm_model_name(settings),
             "base_url": scorer.llm_base_url(settings),
             "errors": list(scorer.LAST_LLM_ERRORS),
+        },
+        "overview": {
+            "llm": sum(1 for it in reps if it.get("overview_scoring") == "llm"),
+            "rule": sum(1 for it in reps if it.get("overview_scoring") == "rule"),
+            "errors": list(scorer.LAST_OVERVIEW_ERRORS),
         },
     }
     overview = build_overview(reps, now, window_days)

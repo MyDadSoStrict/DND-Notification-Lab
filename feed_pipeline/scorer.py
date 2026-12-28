@@ -21,8 +21,10 @@ from collector import iso, parse_datetime, slugify, tier_rank
 
 LOG = logging.getLogger("aihot.scorer")
 LAST_LLM_ERRORS: list[str] = []
+LAST_OVERVIEW_ERRORS: list[str] = []
 
 PROMPT_PATH = Path(__file__).resolve().parent / "prompts" / "score_items.md"
+OVERVIEW_PROMPT_PATH = Path(__file__).resolve().parent / "prompts" / "overview_items.md"
 
 ALLOWED_CATEGORIES = {"sleep_anesthesia", "ai_neuro", "both"}
 ALLOWED_ITEM_TYPES = {"paper", "preprint", "tool", "news", "blog", "talk", "community"}
@@ -333,6 +335,7 @@ def rule_score(item: dict[str, Any], analysis: dict[str, Any], now: datetime,
 # ---------------------------------------------------------------------------
 
 PROMPT_CACHE: str | None = None
+OVERVIEW_PROMPT_CACHE: str | None = None
 
 
 def _system_prompt() -> str:
@@ -340,6 +343,13 @@ def _system_prompt() -> str:
     if PROMPT_CACHE is None:
         PROMPT_CACHE = PROMPT_PATH.read_text(encoding="utf-8")
     return PROMPT_CACHE
+
+
+def _overview_system_prompt() -> str:
+    global OVERVIEW_PROMPT_CACHE
+    if OVERVIEW_PROMPT_CACHE is None:
+        OVERVIEW_PROMPT_CACHE = OVERVIEW_PROMPT_PATH.read_text(encoding="utf-8")
+    return OVERVIEW_PROMPT_CACHE
 
 
 def llm_model_name(settings: dict[str, Any]) -> str:
@@ -443,6 +453,75 @@ def _call_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: st
         items = parsed
     if not isinstance(items, list):
         raise ValueError("LLM response has no items array")
+    return [x for x in items if isinstance(x, dict)]
+
+
+def _call_overview_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: str) -> list[dict[str, Any]]:
+    """Second-stage LLM call: only for selected items, producing a deeper overview."""
+    model = llm_model_name(settings)
+    base = llm_base_url(settings)
+    timeout = float(os.environ.get("LLM_TIMEOUT") or settings.get("llm_timeout") or 45)
+    user_items = []
+    for item in batch:
+        user_items.append({
+            "id": item.get("id"),
+            "title": item.get("title"),
+            "title_zh": item.get("title_zh"),
+            "source": (item.get("source") or {}).get("name") or item.get("source_name"),
+            "published_at": item.get("published_at"),
+            "item_type": item.get("item_type"),
+            "summary_original": clip(str(item.get("summary_original") or ""), 1800),
+            "summary_zh": item.get("summary_zh"),
+            "why_it_matters": item.get("why_it_matters"),
+            "tags": item.get("tags") or [],
+        })
+    payload = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": _overview_system_prompt()},
+            {"role": "user", "content": json.dumps({"items": user_items}, ensure_ascii=False)},
+        ],
+        "temperature": float(settings.get("llm_temperature", 0.2)),
+        "max_tokens": int(settings.get("overview_max_tokens") or settings.get("llm_max_tokens") or 8192),
+        "response_format": {"type": "json_object"},
+    }
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    try:
+        body = _http_post_json(base + "/chat/completions", payload, headers, timeout)
+    except urllib.error.HTTPError as exc:
+        try:
+            detail = exc.read().decode("utf-8", "replace")[:300]
+        except Exception:
+            detail = ""
+        if exc.code == 400:
+            payload.pop("response_format", None)
+            try:
+                body = _http_post_json(base + "/chat/completions", payload, headers, timeout)
+            except urllib.error.HTTPError as exc2:
+                try:
+                    detail2 = exc2.read().decode("utf-8", "replace")[:300]
+                except Exception:
+                    detail2 = ""
+                raise ValueError(f"LLM overview HTTP {exc2.code}: {detail2}") from exc2
+        else:
+            raise ValueError(f"LLM overview HTTP {exc.code}: {detail}") from exc
+    if isinstance(body, dict) and body.get("error"):
+        raise ValueError(f"LLM overview API error: {str(body.get('error'))[:300]}")
+    choices = body.get("choices") if isinstance(body, dict) else None
+    if not choices:
+        raise ValueError(f"LLM overview response has no choices: {str(body)[:300]}")
+    message = (choices[0] or {}).get("message") or {}
+    content = message.get("content") or ""
+    if not str(content).strip():
+        raise ValueError(
+            "LLM overview returned empty content; "
+            f"finish_reason={(choices[0] or {}).get('finish_reason')!r}; "
+            f"message_keys={sorted(message.keys())}"
+        )
+    parsed = _extract_json(content)
+    items = parsed.get("items") if isinstance(parsed, dict) else parsed
+    if not isinstance(items, list):
+        raise ValueError("LLM overview response has no items array")
     return [x for x in items if isinstance(x, dict)]
 
 
@@ -552,6 +631,11 @@ def _merge_feed_item(item: dict[str, Any], payload: dict[str, Any]) -> dict[str,
         "scoring": payload.get("scoring") or "rule",
         "scorer_model": payload.get("scorer_model") or "",
         "matched_terms": payload.get("matched_terms") or [],
+        "overview_zh": payload.get("overview_zh") or "",
+        "key_points": payload.get("key_points") or [],
+        "caveat_zh": payload.get("caveat_zh") or "",
+        "overview_scoring": payload.get("overview_scoring") or "",
+        "overview_model": payload.get("overview_model") or "",
     }
 
 
@@ -627,3 +711,109 @@ def split_selected(items: list[dict[str, Any]], settings: dict[str, Any]) -> tup
         else:
             dropped.append(it)
     return selected, dropped
+
+
+def _fallback_overview(item: dict[str, Any]) -> dict[str, Any]:
+    summary = str(item.get("summary_zh") or "").strip()
+    why = str(item.get("why_it_matters") or "").strip()
+    points = [clip(why, 48)] if why else []
+    caveat = (
+        "离线模式仅做摘要提取，未调用大模型生成深度速览。"
+        if item.get("scoring") == "rule"
+        else "深度速览暂不可用，请以原文为准。"
+    )
+    if not summary:
+        summary = "暂无详细速览，请以原文为准。"
+    return {
+        "overview_zh": summary,
+        "key_points": points,
+        "caveat_zh": caveat,
+        "overview_scoring": "rule",
+        "overview_model": "",
+    }
+
+
+def normalize_overview_result(raw: dict[str, Any], item: dict[str, Any],
+                              settings: dict[str, Any]) -> dict[str, Any]:
+    fallback = _fallback_overview(item)
+    overview = clip(str(raw.get("overview_zh") or ""), 500)
+    if not overview:
+        return fallback
+    points_raw = raw.get("key_points")
+    if isinstance(points_raw, list):
+        points = [clip(str(x), 60) for x in points_raw if str(x).strip()][:4]
+    elif isinstance(points_raw, str):
+        points = [clip(x, 60) for x in re.split(r"[,，、;；\n]", points_raw) if x.strip()][:4]
+    else:
+        points = []
+    if not points:
+        points = fallback["key_points"]
+    return {
+        "overview_zh": overview,
+        "key_points": points,
+        "caveat_zh": clip(str(raw.get("caveat_zh") or ""), 80),
+        "overview_scoring": "llm",
+        "overview_model": llm_model_name(settings),
+    }
+
+
+def enrich_overviews(items: list[dict[str, Any]], *, settings: dict[str, Any], now: datetime,
+                     force_rule: bool = False, logger: logging.Logger = LOG) -> None:
+    """Second-stage writing for selected items only; mutates items in place.
+
+    Items already enriched by the LLM are skipped. If the API key is absent or
+    the call fails, a rule-based fallback from summary_zh keeps the app usable.
+    """
+    global LAST_OVERVIEW_ERRORS
+    LAST_OVERVIEW_ERRORS = []
+    api_key = (os.environ.get("DEEPSEEK_API_KEY") or "").strip()
+    use_llm = bool(api_key) and not force_rule
+    targets: list[dict[str, Any]] = []
+    for item in items:
+        has_overview = bool(str(item.get("overview_zh") or "").strip())
+        is_llm = item.get("overview_scoring") == "llm" and has_overview
+        if is_llm:
+            continue
+        if use_llm:
+            targets.append(item)
+        elif not has_overview:
+            item.update(_fallback_overview(item))
+
+    if use_llm and targets:
+        max_items = int(settings.get("overview_max_items") or 20)
+        targets = targets[: max(0, max_items)]
+        batch_size = max(1, int(settings.get("overview_batch_size") or 5))
+        total_batches = (len(targets) + batch_size - 1) // batch_size
+        for b in range(total_batches):
+            batch = targets[b * batch_size:(b + 1) * batch_size]
+            try:
+                raw_items = _call_overview_llm(batch, settings, api_key)
+                by_id = {str(x.get("id")): x for x in raw_items}
+                missing = [it for it in batch if str(it.get("id")) not in by_id]
+                if 0 < len(missing) < len(batch):
+                    logger.info("Overview LLM omitted %d/%d item(s) in batch %d/%d; retrying them once",
+                                len(missing), len(batch), b + 1, total_batches)
+                    try:
+                        extra = _call_overview_llm(missing, settings, api_key)
+                        for x in extra:
+                            by_id.setdefault(str(x.get("id")), x)
+                    except Exception as exc_retry:
+                        logger.warning("overview retry for omitted items failed: %s", exc_retry)
+                        LAST_OVERVIEW_ERRORS.append(f"overview omitted retry {b + 1}/{total_batches}: {exc_retry}")
+                logger.info("Overview LLM batch %d/%d: %d items -> %d results",
+                            b + 1, total_batches, len(batch), len(by_id))
+                for item in batch:
+                    raw = by_id.get(str(item.get("id")))
+                    if raw is None:
+                        item.update(_fallback_overview(item))
+                    else:
+                        item.update(normalize_overview_result(raw, item, settings))
+            except Exception as exc:
+                logger.warning("Overview LLM batch %d/%d failed, falling back: %s", b + 1, total_batches, exc)
+                LAST_OVERVIEW_ERRORS.append(f"overview batch {b + 1}/{total_batches}: {exc}")
+                for item in batch:
+                    item.update(_fallback_overview(item))
+
+    for item in items:
+        if not str(item.get("overview_zh") or "").strip():
+            item.update(_fallback_overview(item))

@@ -249,6 +249,39 @@ class ScorerAndNotifierUnitTests(unittest.TestCase):
         self.assertFalse(out["relevant"])
         self.assertTrue(out["drop_reason"])
 
+    def test_overview_fallback_without_api_key(self):
+        item = {
+            "id": "i_overview_test",
+            "summary_zh": "一句简短摘要。",
+            "why_it_matters": "推荐理由。",
+            "scoring": "llm",
+        }
+        items = [item]
+        with mock.patch.dict(os.environ, {"DEEPSEEK_API_KEY": ""}):
+            scorer.enrich_overviews(items, settings=self.settings, now=MOCK_NOW)
+        self.assertEqual(item["overview_zh"], "一句简短摘要。")
+        self.assertEqual(item["overview_scoring"], "rule")
+        self.assertTrue(item["caveat_zh"])
+        self.assertTrue(item["key_points"])
+
+    def test_overview_result_is_normalized(self):
+        item = {
+            "id": "i_overview_test",
+            "summary_zh": "一句简短摘要。",
+            "why_it_matters": "推荐理由。",
+            "scoring": "llm",
+        }
+        raw = {
+            "overview_zh": "很长的深度速览。" * 100,
+            "key_points": ["要点一", "要点二", "要点三", "要点四", "要点五", "要点六"],
+            "caveat_zh": "这只是一个很长的局限说明。" * 20,
+        }
+        out = scorer.normalize_overview_result(raw, item, self.settings)
+        self.assertEqual(out["overview_scoring"], "llm")
+        self.assertLessEqual(len(out["overview_zh"]), 500)
+        self.assertLessEqual(len(out["key_points"]), 4)
+        self.assertLessEqual(len(out["caveat_zh"]), 80)
+
     def test_noise_and_no_domain_are_dropped_by_rules(self):
         noise_item = dict(self.raw_item, title="Sleep hygiene tips for better rest", summary="Keep a cool bedroom.", force_include=False)
         out = scorer.rule_score(noise_item, scorer.analyze_item(noise_item), MOCK_NOW, self.settings)

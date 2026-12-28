@@ -78,6 +78,13 @@
         "解码/编码",
         "钙成像"
       ],
+      "overview_zh": "来源：Europe PMC · AI+神经关键词，2026-12-27。原标题：A foundation model for neural population dynamics enables zero-shot decoding of brain act…。规则命中：脑电/睡眠节律、钙成像、脑成像/脑电、脑区、神经数据；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -140,6 +147,13 @@
         "脑电/睡眠节律",
         "麻醉"
       ],
+      "overview_zh": "来源：bioRxiv Neuroscience，2026-12-26。原标题：Propofol reshapes cortical slow oscillations via GABA-A receptors。规则命中：NREM、麻醉、丙泊酚、脑电/睡眠节律、睡眠；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -203,6 +217,13 @@
         "脑电/睡眠节律",
         "麻醉"
       ],
+      "overview_zh": "来源：Europe PMC · 睡眠/麻醉关键词，2026-12-26。原标题：Ketamine induces rapid emergence from anesthesia via locus coeruleus activation。规则命中：麻醉、丙泊酚、氯胺酮、意识、脑电/睡眠节律；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -263,6 +284,13 @@
         "解码/编码",
         "钙成像"
       ],
+      "overview_zh": "来源：MIT News · Neuroscience，2026-12-27。原标题：A machine-learning decoder reveals NREM sleep replay with two-photon calcium imaging。规则命中：NREM、脑电/睡眠节律、睡眠、钙成像、神经环路；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -324,6 +352,13 @@
         "钙成像",
         "食欲素"
       ],
+      "overview_zh": "来源：bioRxiv Neuroscience，2026-12-27。原标题：Orexin neurons gate REM sleep through a thalamic circuit。规则命中：食欲素、REM睡眠、睡眠、钙成像、电生理；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 2,
       "sources": [
         {
@@ -394,6 +429,13 @@
         "食欲素",
         "麻醉"
       ],
+      "overview_zh": "来源：The Transmitter，2026-12-27。原标题：How the brain's arousal system trades off sleep and attention。规则命中：食欲素、麻醉、意识、睡眠稳态、睡眠环路；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -454,6 +496,13 @@
         "解码/编码",
         "计算神经科学"
       ],
+      "overview_zh": "来源：Hacker News · Neuro/AI 关键词，2026-12-27。原标题：Show HN: NeuroAI foundation model for neural decoding (open source)。规则命中：计算神经科学、神经AI、神经编解码、神经数据、机器学习；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -506,6 +555,13 @@
       "matched_terms": [
         "开源神经工具"
       ],
+      "overview_zh": "来源：DeepLabCut Releases，2026-12-27。原标题：DeepLabCut v3.0.0。规则命中：开源神经工具、DeepLabCut、开源工具；未调用大模型，以上为占位摘要。",
+      "key_points": [
+        "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。"
+      ],
+      "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
+      "overview_scoring": "rule",
+      "overview_model": "",
       "cluster_size": 1,
       "sources": [
         {
@@ -624,6 +680,17 @@
     "clusters": 8,
     "items": 8,
     "scoring": "rule",
-    "errors": []
+    "errors": [],
+    "llm": {
+      "configured": false,
+      "model": "deepseek-flash",
+      "base_url": "https://api.deepseek.com/v1",
+      "errors": []
+    },
+    "overview": {
+      "llm": 0,
+      "rule": 8,
+      "errors": []
+    }
   }
 }

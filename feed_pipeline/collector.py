@@ -23,7 +23,7 @@ from typing import Any
 
 LOG = logging.getLogger("aihot.collector")
 
-MAX_SNIPPET = 800
+MAX_SNIPPET = 2000
 TRACKING_PARAMS = {
     "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
     "utm_id", "fbclid", "gclid", "dclid", "mc_cid", "mc_eid", "igshid",

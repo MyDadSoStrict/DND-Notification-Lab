@@ -13,7 +13,7 @@ struct FeedView: View {
     @AppStorage(FeedStorageKeys.feedURL) private var feedURL: String = ""
     @StateObject private var store = FeedStore()
     @State private var showSettings = false
-    @Environment(\.openURL) private var openURL
+    @State private var selectedItem: FeedItem?
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
@@ -42,12 +42,12 @@ struct FeedView: View {
                         .listRowBackground(Color.clear)
                     } else {
                         ForEach(store.filteredItems) { item in
-                            FeedCard(item: item, isRead: store.isRead(item)) {
-                                store.markRead(item)
-                                if let url = item.linkURL {
-                                    openURL(url)
+                            FeedCard(item: item, isRead: store.isRead(item))
+                                .contentShape(Rectangle())
+                                .onTapGesture {
+                                    store.markRead(item)
+                                    selectedItem = item
                                 }
-                            }
                         }
                     }
                 } header: {
@@ -90,18 +90,26 @@ struct FeedView: View {
             .onChange(of: scenePhase) { _, phase in
                 guard phase == .active else { return }
                 store.reloadReadIDs()
-                Task { await store.refreshPendingState() }
+                Task {
+                    await store.refreshIfStale(feedURLString: feedURL)
+                    await store.refreshAuthorizationStatus()
+                    await store.refreshPendingState()
+                }
             }
             .sheet(isPresented: $showSettings) {
                 FeedSettingsView(store: store, feedURL: $feedURL)
             }
+            .sheet(item: $selectedItem) { item in
+                FeedDetailView(item: item, store: store)
+            }
+            .preferredColorScheme(.dark)
         }
     }
 
     private var overviewCard: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(store.overview?.title ?? "DNDLab · 睡眠与神经 AI 资讯")
+                Text("睡眠与神经 AI 资讯")
                     .font(.headline)
                 Spacer()
                 Text(store.isUsingSample ? "内置示例" : "远端 feed")
@@ -150,7 +158,6 @@ struct FeedView: View {
 private struct FeedCard: View {
     let item: FeedItem
     let isRead: Bool
-    let onOpen: () -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -184,15 +191,15 @@ private struct FeedCard: View {
                 }
             }
 
-            Button(action: onOpen) {
-                Text(item.displayTitle)
-                    .font(.headline)
-                    .foregroundStyle(isRead ? .secondary : .primary)
-                    .multilineTextAlignment(.leading)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-            }
-            .buttonStyle(.plain)
+            Text(item.displayTitle)
+                .font(.headline)
+                .foregroundStyle(isRead ? .secondary : .primary)
+                .multilineTextAlignment(.leading)
+                .frame(maxWidth: .infinity, alignment: .leading)
 
+            Text(item.scoring == "llm" ? "LLM 速览" : "速览")
+                .font(.caption2.weight(.semibold))
+                .foregroundStyle(.secondary)
             Text(item.displaySummary)
                 .font(.subheadline)
                 .foregroundStyle(isRead ? .tertiary : .secondary)
@@ -233,11 +240,9 @@ private struct FeedCard: View {
                         .foregroundStyle(.tertiary)
                 }
                 Spacer()
-                Button(action: onOpen) {
-                    Label("原文", systemImage: "arrow.up.right.square")
-                        .font(.caption2)
-                }
-                .buttonStyle(.borderless)
+                Label("查看速览", systemImage: "chevron.right")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
             }
         }
         .padding(.vertical, 4)
@@ -256,6 +261,188 @@ private struct FeedCard: View {
         case "ai_neuro": return .teal
         case "both": return .purple
         default: return .secondary
+        }
+    }
+}
+
+private struct FeedDetailView: View {
+    let item: FeedItem
+    @ObservedObject var store: FeedStore
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    HStack(spacing: 6) {
+                        Text(String(format: "%.1f", item.score))
+                            .font(.caption.weight(.bold).monospacedDigit())
+                            .padding(.horizontal, 7)
+                            .padding(.vertical, 3)
+                            .foregroundStyle(.orange)
+                            .background(.orange.opacity(0.14), in: Capsule())
+                        Text(item.categoryLabel)
+                            .font(.caption2.weight(.medium))
+                            .padding(.horizontal, 7)
+                            .padding(.vertical, 3)
+                            .foregroundStyle(.blue)
+                            .background(.blue.opacity(0.12), in: Capsule())
+                        Text(item.itemTypeLabel)
+                            .font(.caption2)
+                            .foregroundStyle(.tertiary)
+                        Spacer()
+                        if let count = item.clusterSize, count > 1 {
+                            Text("\(count) 个来源")
+                                .font(.caption2)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+
+                    Text(item.displayTitle)
+                        .font(.title2.weight(.bold))
+                        .fixedSize(horizontal: false, vertical: true)
+
+                    HStack(spacing: 6) {
+                        Text(item.sourceName)
+                        if let published = item.publishedDate {
+                            Text("· " + FeedDate.relative(published))
+                        }
+                    }
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label(
+                            item.isLLMOverview ? "LLM 深度速览" : "离线速览",
+                            systemImage: item.isLLMOverview ? "sparkles" : "text.magnifyingglass"
+                        )
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                        Text(item.displayOverview)
+                            .font(.body)
+                            .lineSpacing(4)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if !item.displayKeyPoints.isEmpty {
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text("要点")
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundStyle(.secondary)
+                                ForEach(Array(item.displayKeyPoints.enumerated()), id: \.offset) { entry in
+                                    HStack(alignment: .top, spacing: 6) {
+                                        Text("•")
+                                            .foregroundStyle(.secondary)
+                                        Text(entry.element)
+                                            .font(.subheadline)
+                                            .foregroundStyle(.secondary)
+                                            .fixedSize(horizontal: false, vertical: true)
+                                    }
+                                }
+                            }
+                            .padding(.top, 2)
+                        }
+                        if !item.displayCaveat.isEmpty {
+                            HStack(alignment: .top, spacing: 6) {
+                                Image(systemName: "exclamationmark.triangle")
+                                    .font(.caption)
+                                    .foregroundStyle(.orange)
+                                Text("注意：" + item.displayCaveat)
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            .padding(.top, 2)
+                        }
+                        Text(item.isLLMOverview
+                             ? "深度速览由模型根据标题与摘要生成，请以原文为准。"
+                             : "离线模式仅做摘要提取，未生成深度速览。")
+                            .font(.caption2)
+                            .foregroundStyle(.tertiary)
+                    }
+                    .padding(14)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(.secondary.opacity(0.10), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+
+                    if !item.displayWhy.isEmpty {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Label("为什么值得看", systemImage: "lightbulb.fill")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.yellow)
+                            Text(item.displayWhy)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+
+                    if let tags = item.tags, !tags.isEmpty {
+                        ScrollView(.horizontal, showsIndicators: false) {
+                            HStack(spacing: 6) {
+                                ForEach(Array(tags.enumerated()), id: \.offset) { entry in
+                                    Text(entry.element)
+                                        .font(.caption)
+                                        .padding(.horizontal, 8)
+                                        .padding(.vertical, 4)
+                                        .background(.secondary.opacity(0.12), in: Capsule())
+                                }
+                            }
+                        }
+                    }
+
+                    if let sources = item.sources, sources.count > 1 {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Label("同事件报道", systemImage: "link")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.secondary)
+                            ForEach(sources, id: \.stableID) { source in
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(source.name ?? "来源")
+                                        .font(.caption.weight(.semibold))
+                                    Text(source.title ?? "")
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                        .lineLimit(2)
+                                }
+                            }
+                        }
+                    }
+
+                    if let original = item.summaryOriginal, !original.isEmpty {
+                        DisclosureGroup("原始摘要 / 来源文本") {
+                            Text(original)
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .lineSpacing(3)
+                                .padding(.top, 6)
+                        }
+                        .font(.subheadline)
+                    }
+
+                    if let url = item.linkURL {
+                        Button {
+                            store.markRead(item)
+                            openURL(url)
+                        } label: {
+                            Label("打开原文", systemImage: "arrow.up.right.square")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.large)
+                        .padding(.top, 4)
+                    }
+                }
+                .padding(20)
+            }
+            .navigationTitle("资讯速览")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("关闭") { dismiss() }
+                }
+            }
+        }
+        .preferredColorScheme(.dark)
+        .onAppear {
+            store.markRead(item)
         }
     }
 }
