@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T07:09:39Z",
+  "updated_at": "2026-12-28T07:13:07Z",
   "seen": {
     "d8e0f5e52cee44a51668fc830efad31ceeca9eaf": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "d8e0f5e52cee44a51668fc830efad31ceeca9eaf",
       "url": "https://referry.io/ai-connector",
       "title": "Show HN: Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs",
@@ -11,12 +11,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "bdee205e5eb3b0b546a24043d8572acd8b29fdf8": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "bdee205e5eb3b0b546a24043d8572acd8b29fdf8",
       "url": "https://www.righto.com/2013/06/teardown-and-exploration-of-magsafe.html",
       "title": "Teardown and exploration of Apple's MagSafe connector (2013)",
@@ -24,12 +24,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "c32f2225fc4debe3599d710b5e8deb8822d4c260": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "c32f2225fc4debe3599d710b5e8deb8822d4c260",
       "url": "https://echo.ls/smb1-ace",
       "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
@@ -37,12 +37,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "c3c4d6815dc4c7c58cacde31ce2bafe462c39158": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "c3c4d6815dc4c7c58cacde31ce2bafe462c39158",
       "url": "https://kylemcdonald.github.io/neural-clouds",
       "title": "Neural Cloud Shader",
@@ -50,12 +50,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "48c5de9143908e657bb8de6c4354747393660b6d": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "48c5de9143908e657bb8de6c4354747393660b6d",
       "url": "https://github.com/rebalhassan/hamnava",
       "title": "Show HN: An open-source alternative to heyclicky",
@@ -63,12 +63,12 @@
       "category": "ai_neuro",
       "score": 5.2,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "714b14c8ec584aaa732c63edfc7e544936c143de": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "714b14c8ec584aaa732c63edfc7e544936c143de",
       "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
       "title": "ShardStow: Offline neural eBook vault in Rust (integer-only, no MMAP)",
@@ -76,12 +76,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "247b63952ebb2194846e65909696aa0d9ff9bc10": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "247b63952ebb2194846e65909696aa0d9ff9bc10",
       "url": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
       "title": "Show HN: Verified SectorLISP",
@@ -89,12 +89,12 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "6e0f1df33b7510d9630546065662f699f4a8b8cf": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "6e0f1df33b7510d9630546065662f699f4a8b8cf",
       "url": "https://zrt.wtf/neurips-26",
       "title": "Some humble observations in NeurIPS 2026",
@@ -102,12 +102,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "575dae7545d7532545cc281a0a093b1cf93cde13": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "575dae7545d7532545cc281a0a093b1cf93cde13",
       "url": "https://trinkle23897.github.io/beating-neural-nets",
       "title": "Beating Neural Nets with Code",
@@ -115,12 +115,12 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "85adabc87153c01e986727ad9241cdd8497b95df": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "85adabc87153c01e986727ad9241cdd8497b95df",
       "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
       "title": "Autism’s many genetic causes may share a surprising biological connection",
@@ -128,12 +128,12 @@
       "category": "ai_neuro",
       "score": 4.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "f197829b75f0d904d83c97a6592d9afe42095171": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "f197829b75f0d904d83c97a6592d9afe42095171",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775914v1?rss=1",
       "title": "Bottom-up input robustly drives cortical burst firing",
@@ -141,12 +141,12 @@
       "category": "ai_neuro",
       "score": 6.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "e330710da31b7fdae7fa878bf391f7f8773ad20b": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "e330710da31b7fdae7fa878bf391f7f8773ad20b",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1?rss=1",
       "title": "A generative neocortical-hippocampal network model of memory replay",
@@ -154,12 +154,12 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "d08f295200be49040e86a9ed7fa3600b4b5f0b3e": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "d08f295200be49040e86a9ed7fa3600b4b5f0b3e",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1?rss=1",
       "title": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons",
@@ -167,12 +167,12 @@
       "category": "ai_neuro",
       "score": 6.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "ca821c29f0221c460884421998127f7bdc253917": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "ca821c29f0221c460884421998127f7bdc253917",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1?rss=1",
       "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
@@ -180,12 +180,12 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "9b952e053cdfd85d8edc20a537b6022efc688148": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "9b952e053cdfd85d8edc20a537b6022efc688148",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775802v1?rss=1",
       "title": "A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons",
@@ -193,12 +193,12 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "96850e995a8796c50bcd209f39e42c2f31f7b8fc": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "96850e995a8796c50bcd209f39e42c2f31f7b8fc",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
       "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
@@ -206,7 +206,7 @@
       "category": "sleep_anesthesia",
       "score": 7.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -216,7 +216,7 @@
         "title_zh": "【离线】NREM与脑电/睡眠节律",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1",
         "published_at": "2026-12-27T00:00:00Z",
-        "fetched_at": "2026-12-28T07:06:21Z",
+        "fetched_at": "2026-12-28T07:13:07Z",
         "date_inferred": false,
         "source": {
           "id": "biorxiv-neuroscience",
@@ -253,7 +253,7 @@
       }
     },
     "6b2c44528796f5db912aea3f56004ddaa578ac93": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "6b2c44528796f5db912aea3f56004ddaa578ac93",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
       "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
@@ -261,7 +261,7 @@
       "category": "ai_neuro",
       "score": 8.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -271,7 +271,7 @@
         "title_zh": "【离线】电生理×神经元",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1",
         "published_at": "2026-12-27T00:00:00Z",
-        "fetched_at": "2026-12-28T07:06:21Z",
+        "fetched_at": "2026-12-28T07:13:07Z",
         "date_inferred": false,
         "source": {
           "id": "biorxiv-neuroscience",
@@ -310,7 +310,7 @@
       }
     },
     "4c65d4d8762f96afdd983fee516ca1d065e8a5a7": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "4c65d4d8762f96afdd983fee516ca1d065e8a5a7",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1?rss=1",
       "title": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
@@ -318,12 +318,12 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "334f0b4c09a64c0ba38d662e998a57a32b68eb88": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "334f0b4c09a64c0ba38d662e998a57a32b68eb88",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1?rss=1",
       "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
@@ -331,12 +331,12 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "21afc6ff0da179638f3c841329cd6d71d0e5851a": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "21afc6ff0da179638f3c841329cd6d71d0e5851a",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1?rss=1",
       "title": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster",
@@ -344,12 +344,12 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "3b6f95af6a35912c139f4a50e1bcb5287ce9a38f": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "3b6f95af6a35912c139f4a50e1bcb5287ce9a38f",
       "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
       "title": "Neural nets, fluids and splats on a 1988 console [video]",
@@ -357,12 +357,12 @@
       "category": "ai_neuro",
       "score": 3.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "cd1a71b057473c1de10d28581cbbb7fe61df3034": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "cd1a71b057473c1de10d28581cbbb7fe61df3034",
       "url": "https://insidebci.com/market/2026-12-26-ipwatchdog-top-patent-2026-optical-brain-computer-interface-cas-zebrafish",
       "title": "A Chinese brain-computer interface patent tops IPWatchdog's 2026 list",
@@ -370,25 +370,12 @@
       "category": "ai_neuro",
       "score": 5.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "low_score"
     },
-    "daaff27a4b64e48135aeb3756a316ce1db0ab4f1": {
-      "first_seen": "2026-12-28T07:06:21Z",
-      "hash": "daaff27a4b64e48135aeb3756a316ce1db0ab4f1",
-      "url": "https://github.com/paoloanzn/ane-native/pull/26",
-      "title": "Undocumented ANEBinaryPoint on the Apple Neural Engine",
-      "published_at": "2026-12-26T10:05:23Z",
-      "category": "ai_neuro",
-      "score": 3.8,
-      "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
-      "status": "dropped",
-      "drop_reason": "no_domain_match"
-    },
     "aa5ec48de36c92f4090ec90bb22e26df4e9cc2b5": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "aa5ec48de36c92f4090ec90bb22e26df4e9cc2b5",
       "url": "https://github.com/MyOwnClone/nr_pong",
       "title": "NrPong – an arcade game as a neural network",
@@ -396,12 +383,12 @@
       "category": "ai_neuro",
       "score": 4.4,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "94fc6e433711bbd949eaa8af66027913229fe0ba": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "94fc6e433711bbd949eaa8af66027913229fe0ba",
       "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441",
       "title": "I taught a fly to detect vishing emails",
@@ -409,25 +396,25 @@
       "category": "ai_neuro",
       "score": 3.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
-    "2380f59ed84c02c0db202f2a87258a8c31949bd9": {
-      "first_seen": "2026-12-28T07:06:21Z",
-      "hash": "2380f59ed84c02c0db202f2a87258a8c31949bd9",
-      "url": "https://filingpulse.neuramance.com/",
-      "title": "Show HN: FilingPulse – Brier-calibrated SEC 8-K/FINRA MCP server in Rust",
-      "published_at": "2026-12-26T01:57:42Z",
+    "324d29ff2f86e8c31dae7174aa79e33a1484bff7": {
+      "first_seen": "2026-12-28T07:13:07Z",
+      "hash": "324d29ff2f86e8c31dae7174aa79e33a1484bff7",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "title": "Hardening Neural Networks for Space",
+      "published_at": "2026-12-26T00:19:57Z",
       "category": "ai_neuro",
-      "score": 3.6,
+      "score": 4.2,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:09:39Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "fd758c4461f149600a6830f11ad559bfe457fc70": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "fd758c4461f149600a6830f11ad559bfe457fc70",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1?rss=1",
       "title": "A causal spatiotemporal atlas of speech production",
@@ -435,12 +422,12 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "f02e8821f4c590b7317373ff4b709112a9499233": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "f02e8821f4c590b7317373ff4b709112a9499233",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776744v1?rss=1",
       "title": "Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis",
@@ -448,12 +435,12 @@
       "category": "ai_neuro",
       "score": 4.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "e998cfa3571aa7d22c98092ad9690440ca93fb1a": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "e998cfa3571aa7d22c98092ad9690440ca93fb1a",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775255v1?rss=1",
       "title": "TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration",
@@ -461,12 +448,12 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "e08ac5f22c6d37534e2764a7174af076b9d40eca": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "e08ac5f22c6d37534e2764a7174af076b9d40eca",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1?rss=1",
       "title": "Distinct cardiac influences on visual and somatosensory detection in humans",
@@ -474,12 +461,12 @@
       "category": "sleep_anesthesia",
       "score": 6.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "low_score"
     },
     "d38a626164ce771087dc19b4b2d3b517c77d6e34": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "d38a626164ce771087dc19b4b2d3b517c77d6e34",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775911v1?rss=1",
       "title": "A 3D transcriptomic atlas of the queen and worker bumble bee brain",
@@ -487,12 +474,12 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "b95202ba102169e8b62b9f024e4d7164822e554c": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "b95202ba102169e8b62b9f024e4d7164822e554c",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776047v1?rss=1",
       "title": "Decision criterion coding in rat medial frontal cortex links reward and punishment history to perceptual choice",
@@ -500,12 +487,12 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "b020de90eeac6116b13cbe4076fbfd5e5a14605b": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "b020de90eeac6116b13cbe4076fbfd5e5a14605b",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774241v1?rss=1",
       "title": "Self in Apathy: Loss of Agency Reduces Effort-Based Motivation by Lowering the Value of Actions",
@@ -513,12 +500,12 @@
       "category": "ai_neuro",
       "score": 4.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "a4120d1937df91a9af1348457eb720076253d3a6": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "a4120d1937df91a9af1348457eb720076253d3a6",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774225v1?rss=1",
       "title": "Normative Modeling of Neuroimaging Summary Scores in Individuals at Clinical High Risk for Psychosis",
@@ -526,12 +513,12 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "7a574b531659eaaf6641e2fe71c7dba9ec7e26c5": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "7a574b531659eaaf6641e2fe71c7dba9ec7e26c5",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775989v1?rss=1",
       "title": "The cortical column as a tuned receiver: a network mechanism for temporal-interference stimulation",
@@ -539,12 +526,12 @@
       "category": "ai_neuro",
       "score": 6.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "74186de9f53aac2739782e50b76d9e50c024499e": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "74186de9f53aac2739782e50b76d9e50c024499e",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775877v1?rss=1",
       "title": "Multi-scale subtyping of autism heterogeneity: Integration of genes, brain networks, and behavior",
@@ -552,12 +539,12 @@
       "category": "ai_neuro",
       "score": 6.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "6201884734678d3c6c505e2c0376c764b7c37f11": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "6201884734678d3c6c505e2c0376c764b7c37f11",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774449v1?rss=1",
       "title": "Visual degradation shapes the temporal dynamics of audiovisual word matching: An ERP and decoding study",
@@ -565,12 +552,12 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "60fda0cd65540662b164437e8043b0e2ac12d937": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "60fda0cd65540662b164437e8043b0e2ac12d937",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1?rss=1",
       "title": "MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward",
@@ -578,12 +565,12 @@
       "category": "ai_neuro",
       "score": 6.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "low_score"
     },
     "573acaf460d4c617b5de062117f27c80c33d2c97": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "573acaf460d4c617b5de062117f27c80c33d2c97",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775465v1?rss=1",
       "title": "Astrocytic aconitase 1 (ACO1) expression declines with the progression of Alzheimer's disease neuropathology across ten regions of the human cerebral cortex",
@@ -591,12 +578,12 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "low_score"
     },
     "3183b0573075f0fae4a390692f9b9abafaabb6d5": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "3183b0573075f0fae4a390692f9b9abafaabb6d5",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
       "title": "Personalised olfactory stimulation during sleep modulates slow-wave activity during non-rapid eye movement sleep",
@@ -604,7 +591,7 @@
       "category": "sleep_anesthesia",
       "score": 7.6,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -614,7 +601,7 @@
         "title_zh": "【离线】意识与脑电/睡眠节律",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774875v1?rss=1",
         "published_at": "2026-12-26T00:00:00Z",
-        "fetched_at": "2026-12-28T07:06:21Z",
+        "fetched_at": "2026-12-28T07:13:07Z",
         "date_inferred": false,
         "source": {
           "id": "biorxiv-neuroscience",
@@ -651,7 +638,7 @@
       }
     },
     "1fc0cc5d1b29720b6744063a78b543a0ab9c534c": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "1fc0cc5d1b29720b6744063a78b543a0ab9c534c",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775719v1?rss=1",
       "title": "Futile courtship experience recalibrates female mating decisions in Drosophila",
@@ -659,12 +646,12 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "1f2dbb8e0e967b939b6ceeb6f92456009a20329a": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "1f2dbb8e0e967b939b6ceeb6f92456009a20329a",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775028v1?rss=1",
       "title": "Lower brain pH is linked to neural hyperexcitation in alcohol use disorder",
@@ -672,12 +659,12 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
     "0c36a91cbe8bd192217d03c84d6ff5617f9d49d0": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "0c36a91cbe8bd192217d03c84d6ff5617f9d49d0",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
       "title": "Methodological considerations for heartbeat-evoked potential analysis in mice",
@@ -685,7 +672,7 @@
       "category": "sleep_anesthesia",
       "score": 7.4,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -695,7 +682,7 @@
         "title_zh": "【离线】脑电/睡眠节律神经机制",
         "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776048v1?rss=1",
         "published_at": "2026-12-26T00:00:00Z",
-        "fetched_at": "2026-12-28T07:06:21Z",
+        "fetched_at": "2026-12-28T07:13:07Z",
         "date_inferred": false,
         "source": {
           "id": "biorxiv-neuroscience",
@@ -732,7 +719,7 @@
       }
     },
     "07dcec68b8c1aeff8ab752528a72e9192baf6146": {
-      "first_seen": "2026-12-28T07:06:21Z",
+      "first_seen": "2026-12-28T07:13:07Z",
       "hash": "07dcec68b8c1aeff8ab752528a72e9192baf6146",
       "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774876v1?rss=1",
       "title": "Sex-Biased Development of Postsynaptic Scaffolds and Receptors in Human Visual Cortex",
@@ -740,7 +727,7 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T07:06:21Z",
+      "last_seen": "2026-12-28T07:13:07Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     }
