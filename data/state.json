@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:23:12Z",
+  "updated_at": "2026-12-28T13:32:22Z",
   "seen": {
     "fa8f2b08e2ef696d2158327dbb4baa851b0e6c9f": {
       "first_seen": "2026-12-28T13:23:12Z",
@@ -11,7 +11,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -24,7 +24,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -37,7 +37,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -50,7 +50,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -63,7 +63,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -76,7 +76,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -89,7 +89,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "off_topic"
     },
@@ -102,7 +102,7 @@
       "category": "ai_neuro",
       "score": 6.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -115,7 +115,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -186,7 +186,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -256,7 +256,7 @@
       "category": "ai_neuro",
       "score": 7.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -269,7 +269,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "off_topic"
     },
@@ -282,7 +282,7 @@
       "category": "ai_neuro",
       "score": 5.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -295,7 +295,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "off_topic"
     },
@@ -308,7 +308,7 @@
       "category": "sleep_anesthesia",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -382,7 +382,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -452,7 +452,7 @@
       "category": "ai_neuro",
       "score": 7.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -465,7 +465,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -478,7 +478,7 @@
       "category": "ai_neuro",
       "score": 5.2,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -491,7 +491,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -504,7 +504,7 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -517,7 +517,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -530,7 +530,7 @@
       "category": "ai_neuro",
       "score": 3.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -543,7 +543,7 @@
       "category": "ai_neuro",
       "score": 4.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -556,7 +556,7 @@
       "category": "ai_neuro",
       "score": 6.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -569,7 +569,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -638,7 +638,7 @@
       "category": "ai_neuro",
       "score": 6.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -651,7 +651,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -664,7 +664,7 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -677,7 +677,7 @@
       "category": "sleep_anesthesia",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -751,7 +751,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "selected",
       "drop_reason": "",
       "item": {
@@ -824,7 +824,7 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -837,7 +837,7 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -850,7 +850,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -863,7 +863,7 @@
       "category": "ai_neuro",
       "score": 3.8,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -876,7 +876,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_substance"
     },
@@ -889,7 +889,7 @@
       "category": "ai_neuro",
       "score": 3.6,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -902,7 +902,7 @@
       "category": "ai_neuro",
       "score": 6.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -915,7 +915,7 @@
       "category": "ai_neuro",
       "score": 4.9,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -928,7 +928,7 @@
       "category": "ai_neuro",
       "score": 6.1,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -941,7 +941,7 @@
       "category": "ai_neuro",
       "score": 6.7,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -954,7 +954,7 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     },
@@ -967,7 +967,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "off_topic"
     },
@@ -980,7 +980,7 @@
       "category": "ai_neuro",
       "score": 5.5,
       "scoring": "rule",
-      "last_seen": "2026-12-28T13:23:12Z",
+      "last_seen": "2026-12-28T13:32:22Z",
       "status": "dropped",
       "drop_reason": "no_domain_match"
     }

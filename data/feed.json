@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:23:12Z",
+  "generated_at": "2026-12-28T13:32:22Z",
   "version": 1,
   "mode": "live",
   "scoring": "llm",
@@ -619,14 +619,22 @@
     "sources_ok": 17,
     "sources_failed": 2,
     "sources_skipped": 0,
-    "fetched_raw": 236,
-    "normalized": 199,
+    "fetched_raw": 246,
+    "normalized": 209,
     "after_window": 44,
     "deduped": 44,
     "removed_duplicates": 0,
-    "new_scored": 44,
-    "selected_new": 7,
-    "dropped_new": 37,
+    "new_scored": 0,
+    "selected_new": 0,
+    "daily_quota": {
+      "minimum": 3,
+      "maximum": 12,
+      "standard_new": 0,
+      "backfill_new": 0,
+      "capped": 0,
+      "shortfall": 3
+    },
+    "dropped_new": 0,
     "selected_pool": 7,
     "clusters": 7,
     "items": 7,
@@ -647,8 +655,8 @@
       "errors": []
     },
     "fulltext": {
-      "fetched": 7,
-      "full": 7,
+      "fetched": 0,
+      "full": 0,
       "abstract": 0,
       "errors": []
     }
