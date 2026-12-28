@@ -578,6 +578,17 @@ def score_items(items: list[dict[str, Any]], *, settings: dict[str, Any], now: d
             try:
                 raw_items = _call_llm(batch_items, settings, api_key)
                 by_id = {str(x.get("id")): x for x in raw_items}
+                missing = [(it, an) for it, an in batch if str(it.get("id")) not in by_id]
+                if 0 < len(missing) < len(batch_items):
+                    logger.info("LLM omitted %d/%d item(s) in batch %d/%d; retrying them once",
+                                len(missing), len(batch_items), b + 1, total_batches)
+                    try:
+                        extra_items = _call_llm([x[0] for x in missing], settings, api_key)
+                        for extra in extra_items:
+                            by_id.setdefault(str(extra.get("id")), extra)
+                    except Exception as exc_retry:
+                        logger.warning("retry for omitted items failed: %s", exc_retry)
+                        LAST_LLM_ERRORS.append(f"omitted retry {b + 1}/{total_batches}: {exc_retry}")
                 logger.info("LLM batch %d/%d: %d items -> %d results", b + 1, total_batches,
                             len(batch_items), len(by_id))
                 for it, an in batch:
