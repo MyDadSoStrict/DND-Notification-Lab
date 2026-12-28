@@ -8,6 +8,9 @@
 > 该目录不是 git 仓库且当前沙箱不可写。因此把工程复制到当前工作区后增量开发；**归档原件保持未改动**。  
 > 因不是 git 仓库，没有创建 `feat/aihot-feed` 分支，也没有 init/commit/push。
 
+> **2026-12-28 下午进展**：已在实际 GitHub 仓库完成建仓、推送、Actions 权限与 Secrets 检查，并成功跑通
+> `live + LLM` 工作流；模拟器已验证能从 GitHub Raw URL 读取远端 feed。真机安装因 Xcode 未登录 Apple 账号停在签名阶段（需要用户登录 Apple ID）。详见文末「2026-12-28 上线记录」。
+
 ---
 
 ## 1. 从开源 AIHOT 实际学到的设计点与取舍
@@ -201,3 +204,27 @@ GitHub Actions (UTC 22:00)
 1. **填 Secret**：GitHub 仓库 → Settings → Secrets and variables → Actions → New repository secret，添加 `DEEPSEEK_API_KEY`（可选；不填会自动用规则打分）。如需外部推送，再按需添加 `BARK_URL` / `NTFY_TOPIC` / `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`。
 2. **推送仓库并启用 Actions**：把当前 `DND-Notification-Lab` 目录推送到 GitHub（如果还没有远端仓库，先新建；本机副本不是 git 仓库，没有替你 init/commit/push）。仓库 Settings → Actions → General 允许 Workflow 写入权限，然后在 Actions 里手动跑一次 `Daily AIHOT feed`，确认 `data/feed.json` 生成并提交。若使用 `feat/aihot-feed` 分支，记得目标分支与 raw URL 对齐。
 3. **连手机重签安装并填 URL**：用现有 `Tools/renew.sh` / Xcode 重新签名安装后，打开 App →「资讯」Tab → 右上角齿轮 → 填入 `https://raw.githubusercontent.com/<你的账号>/<仓库>/<分支>/data/feed.json` → 保存并刷新；授予通知权限后点「测试推送一条资讯通知」验证本地通知链路。
+
+---
+
+## 7. 2026-12-28 下午：实际上线记录
+
+- 远程仓库：`https://github.com/MyDadSoStrict/DND-Notification-Lab`（Public），`main` 已推送，最新提交包含全部源码、`feed_pipeline`、`data/feed.json`、`.github/workflows/daily_feed.yml`、`GITHUB_SETUP_GUIDE.md`。
+- Actions：Settings → Actions → General 的允许策略与 Read/write permissions 已保存；`DEEPSEEK_API_KEY` Secret 已存在（无需重复添加）。
+- 首次真实运行（run 1）成功但 LLM 回退规则；排查发现仓库 secret 有效，但 `deepseek-flash` 是带 reasoning 的模型：
+  `finish_reason='length'`、`content` 为空、`reasoning_content` 吃完了 `max_tokens=2600`。
+- 已修复并推送：
+  1. `llm_max_tokens` 从 2600 提升到 8192；
+  2. LLM 批量返回遗漏条目时自动补调一次；
+  3. `feed.json.stats.llm` 记录是否配置、模型、base URL 与错误；
+  4. 新增 `--reset-state` 以及 workflow_dispatch 的 `reset_state` 开关，便于改 Prompt/模型后强制重打分；
+  5. LLM 失败时的异常信息细化（不打印 Key）。
+- 最终手动运行 `live + reset_state=true`（run 6，success）结果：`scoring="llm"`、3 条入库、`stats.llm.errors=[]`，均为 `deepseek-flash` 生成的中文标题/摘要/推荐理由。
+- Raw URL（已验证 HTTP 200 且为最新 JSON）：
+  `https://raw.githubusercontent.com/MyDadSoStrict/DND-Notification-Lab/main/data/feed.json`
+- iOS Simulator：通过 `simctl` 写入 `feedURL` 并启动后，资讯页显示「远端 feed」，3 条 LLM 卡片的概览与筛选正常。截图保存在 `/tmp/DNDLab-remote-feed3.png`（不在仓库内）。
+- iOS 真机：`devicectl` 能发现已配对的 iPhone 16 Pro（UDID `00008140-001834D60C08801C`），但 `xcodebuild` 报
+  `No Accounts: Add a new account in Accounts settings` 与
+  `No profiles for 'com.dsh.lab.DNDLab' were found`；现有 Provisioning Profiles 中没有 DNDLab 的描述文件。
+  这需要你在 Xcode → Settings → Accounts 登录 Apple ID 后重新选择 Personal Team；属账号登录步骤，未代为操作。
+- 仍需你手动：Xcode 登录 Apple ID → 连接并解锁 iPhone → 选 DNDLab 运行/信任证书 → 在 App 齿轮里填上面的 Raw URL → 允许通知并测试推送。

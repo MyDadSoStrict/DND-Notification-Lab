@@ -189,6 +189,7 @@ OVERNIGHT_REPORT.md
 3. 点右侧 **Run workflow** 下拉：
    - Branch：`main`
    - mode：`live`
+   - `reset_state`（可选）：首次运行，或希望忽略旧 state、强制重新打分时勾选；日常不用勾
    - 点绿色 **Run workflow**
 4. 等 1–3 分钟，点进来状态变绿色 ✅；点开 `update-feed` job 可看日志。
 5. 成功后，回到仓库 Code 页面，`data/feed.json` 的提交信息会变成类似 `chore(feed): update daily AIHOT feed [skip ci]`。
@@ -248,6 +249,7 @@ Xcode 打开后，顶部运行目标选一个 iPhone 模拟器（例如 iPhone 1
    - iPhone → 设置 → 隐私与安全性 → 开发者模式 → 打开 → 重启手机。  
    （这一步只在首次需要）
 5. 如果提示签名团队缺失：Xcode 左侧点项目 `DNDLab` → target `DNDLab` → Signing & Capabilities → Team 选你的 Personal Team（`AZSDL737X8` 对应的 Apple ID）。原工程的自动签名配置已经保留。
+   如果报 `No Accounts: Add a new account in Accounts settings`：先在 Xcode 菜单 → Settings → Accounts 登录你的 Apple ID，再回到这里选择 Team。
 6. 安装后首次打开应用前，如果提示未受信任：
    - iPhone → 设置 → 通用 → VPN 与设备管理 → 开发者 App → 选择你的 Apple ID → 信任。
 7. 打开 DNDLab → 底部 **资讯** → 右上角齿轮 → 把第 5 步的 Raw URL 粘贴到 `feedURL` → **保存并刷新**。
@@ -302,5 +304,5 @@ Xcode 打开后，顶部运行目标选一个 iPhone 模拟器（例如 iPhone 1
 | App 一直显示“内置示例” | 确认在齿轮里点了“保存并刷新”，标题栏显示“远端 feed”而非“内置示例”；检查 Raw URL 浏览器能否打开 |
 | 通知没反应 | iPhone 设置 → 通知 → DNDLab → 允许通知；先点“测试推送一条资讯通知”；模拟器里通知也可能被专注模式拦截 |
 | Actions 每天不自动跑 | GitHub schedule 可能延迟；公共仓库 60 天无提交可能自动禁用，去 Actions 点 Enable workflow |
-| 想让标题变正常中文 | 填 `DEEPSEEK_API_KEY`，删除 `data/state.json` 后重新 Run workflow |
+| 想让标题变正常中文 | 填 `DEEPSEEK_API_KEY`，Run workflow 时勾选 `reset_state`（或删除 `data/state.json` 后重跑） |
 | 手机上的「提醒」App 没变化 | 正常：新功能在 DNDLab，不在 Remind；需要重装 DNDLab 才能看到「资讯」 |
