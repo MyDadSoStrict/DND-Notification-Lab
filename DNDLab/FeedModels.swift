@@ -10,6 +10,19 @@ import Foundation
 enum FeedStorageKeys {
     static let readIDs = "feed.readIDs"
     static let feedURL = "feedURL"
+    static let lastRequestedURL = "feed.lastRequestedURL"
+    static let lastStatus = "feed.lastStatus"
+    static let lastScoring = "feed.lastScoring"
+    static let lastItemCount = "feed.lastItemCount"
+    static let lastSource = "feed.lastSource"
+    static let lastUpdatedAt = "feed.lastUpdatedAt"
+    static let lastError = "feed.lastError"
+    static let lastTestResult = "feed.lastTestResult"
+    static let lastScheduleResult = "feed.lastScheduleResult"
+    static let lastScheduledCount = "feed.lastScheduledCount"
+    static let pendingCount = "feed.pendingCount"
+    static let notificationAuth = "feed.notificationAuth"
+    static let launchAutomation = "feed.launchAutomation"
 }
 
 struct FeedDocument: Decodable {

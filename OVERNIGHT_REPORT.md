@@ -227,4 +227,32 @@ GitHub Actions (UTC 22:00)
   `No Accounts: Add a new account in Accounts settings` 与
   `No profiles for 'com.dsh.lab.DNDLab' were found`；现有 Provisioning Profiles 中没有 DNDLab 的描述文件。
   这需要你在 Xcode → Settings → Accounts 登录 Apple ID 后重新选择 Personal Team；属账号登录步骤，未代为操作。
-- 仍需你手动：Xcode 登录 Apple ID → 连接并解锁 iPhone → 选 DNDLab 运行/信任证书 → 在 App 齿轮里填上面的 Raw URL → 允许通知并测试推送。
+- 真机安装与通知验证已在当天晚间补齐，见下方「8. 2026-12-28 晚间：真机上线记录」。
+
+---
+
+## 8. 2026-12-28 晚间：真机上线记录
+
+- 真机安装：
+  - 命令行 `xcodebuild` 仍报 `No Accounts`，但 Xcode 图形界面（已登录「李无同 2434911054@qq.com」、Personal Team）可以正常构建并运行。
+  - 免费开发者 App 名额已满（提醒、Kazumi、WebDriverAgentRunner 共 3 个）。经用户确认后，通过 `devicectl` 卸载了 `com.sussurro.WDATest20261028.xctrunner`（WebDriverAgentRunner），随后 Xcode 成功在 iPhone 16 Pro 安装并启动 DNDLab（`com.dsh.lab.DNDLab`）。
+- 真机实际网络结论：
+  - `raw.githubusercontent.com`：`The Internet connection appears to be offline.`（不可达）
+  - `cdn.jsdelivr.net`：SSL error（不可达）
+  - `fastly.jsdelivr.net`：**成功**，返回 3 条 `scoring=llm` 数据
+  - 日常国内手机使用下面的 jsDelivr 地址：
+    `https://fastly.jsdelivr.net/gh/MyDadSoStrict/DND-Notification-Lab@main/data/feed.json`
+  - 工作流已新增 `Purge jsDelivr cache` 步骤，每天提交后清理 jsDelivr 缓存。
+- 真机 App 数据容器回读（`Library/Preferences/com.dsh.lab.DNDLab.plist`）：
+  - `feedURL = https://fastly.jsdelivr.net/gh/MyDadSoStrict/DND-Notification-Lab@main/data/feed.json`
+  - `feed.lastStatus = ok`、`feed.lastSource = remote`、`feed.lastItemCount = 3`、`feed.lastScoring = llm`、`feed.lastError = ""`
+  - `feed.notificationAuth = authorized`
+  - `feed.lastTestResult = 1 秒后会收到一条资讯测试通知`
+  - `feed.lastScheduleResult = 没有评分 ≥ 8.0 的未读资讯可排程`：因为唯一的 8.0 条目已被测试通知点开并写入 `feed.readIDs`，属于正确行为；之前在内置示例上已验证过可排程 4 条。
+- 为真机无界面验证新增的调试钩子（正常启动不触发，仅带启动参数时生效）：
+  - `-open-feed`：直接进入资讯 Tab
+  - `-feedURL <url>`：写入 `@AppStorage("feedURL")` 并作为本次刷新地址
+  - `-requestNotifications`：请求通知权限
+  - `-autoTestNotification`：自动发一条测试通知
+  - `-autoScheduleFeed`：自动排程高分未读
+  - 状态同时写回 UserDefaults（`feed.lastStatus`、`feed.lastItemCount`、`feed.notificationAuth` 等），方便脚本回读。

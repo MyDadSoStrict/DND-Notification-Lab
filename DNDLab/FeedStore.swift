@@ -23,9 +23,17 @@ final class FeedStore: ObservableObject {
     @Published private(set) var scheduledCount = 0
 
     private let readIDsKey = FeedStorageKeys.readIDs
+    let launchFeedURL: String?
+    private var didUseLaunchFeedURL = false
+    private var didRunLaunchAutomation = false
 
     init() {
+        launchFeedURL = Self.launchArgument("-feedURL")?
+            .trimmingCharacters(in: .whitespacesAndNewlines)
         loadReadIDs()
+        if let value = launchFeedURL, !value.isEmpty {
+            UserDefaults.standard.set(value, forKey: FeedStorageKeys.feedURL)
+        }
         loadSample(reason: "当前显示内置示例")
     }
 
@@ -63,7 +71,12 @@ final class FeedStore: ObservableObject {
     }
 
     func refresh(feedURLString: String) async {
-        let trimmed = feedURLString.trimmingCharacters(in: .whitespacesAndNewlines)
+        var requested = feedURLString
+        if !didUseLaunchFeedURL, let launch = launchFeedURL, !launch.isEmpty {
+            requested = launch
+            didUseLaunchFeedURL = true
+        }
+        let trimmed = requested.trimmingCharacters(in: .whitespacesAndNewlines)
         if trimmed.isEmpty {
             if items.isEmpty {
                 loadSample(reason: "未配置 feedURL，显示内置示例")
@@ -72,6 +85,7 @@ final class FeedStore: ObservableObject {
             } else {
                 statusMessage = "未配置 feedURL，保留当前内容"
             }
+            persistStatus("sample", source: isUsingSample ? "sample" : "remote", error: "")
             await refreshPendingState()
             return
         }
@@ -79,6 +93,7 @@ final class FeedStore: ObservableObject {
               let scheme = url.scheme?.lowercased(),
               scheme == "http" || scheme == "https" else {
             statusMessage = "feedURL 格式无效，需以 http(s):// 开头"
+            persistStatus("error", source: isUsingSample ? "sample" : "remote", error: "invalid feedURL", requestedURL: trimmed)
             return
         }
         guard !isLoading else { return }
@@ -101,6 +116,14 @@ final class FeedStore: ObservableObject {
             isUsingSample = false
             lastUpdated = Date()
             statusMessage = "已更新 \(document.items.count) 条（\(scoringText(document.scoring))）"
+            persistStatus(
+                "ok",
+                source: "remote",
+                error: "",
+                scoring: document.scoring ?? "",
+                count: document.items.count,
+                requestedURL: trimmed
+            )
             loadReadIDs()
             await refreshPendingState()
         } catch {
@@ -109,12 +132,19 @@ final class FeedStore: ObservableObject {
             } else {
                 statusMessage = "刷新失败，保留当前内容：\(error.localizedDescription)"
             }
+            persistStatus(
+                "error",
+                source: items.isEmpty || isUsingSample ? "sample" : "remote",
+                error: error.localizedDescription,
+                requestedURL: trimmed
+            )
         }
     }
 
     func refreshPendingState() async {
         let pending = await FeedNotificationScheduler.shared.pendingFeedIdentifiers()
         scheduledCount = pending.count
+        UserDefaults.standard.set(pending.count, forKey: FeedStorageKeys.pendingCount)
     }
 
     @discardableResult
@@ -124,6 +154,8 @@ final class FeedStore: ObservableObject {
         }
         let result = await FeedNotificationScheduler.shared.scheduleHighScoreUnread(items: candidates)
         statusMessage = result.message
+        UserDefaults.standard.set(result.message, forKey: FeedStorageKeys.lastScheduleResult)
+        UserDefaults.standard.set(result.scheduled, forKey: FeedStorageKeys.lastScheduledCount)
         await refreshPendingState()
         return result.scheduled
     }
@@ -134,6 +166,36 @@ final class FeedStore: ObservableObject {
             return
         }
         statusMessage = await FeedNotificationScheduler.shared.sendTest(item: item)
+        UserDefaults.standard.set(statusMessage, forKey: FeedStorageKeys.lastTestResult)
+    }
+
+    func refreshAuthorizationStatus() async {
+        let name = await FeedNotificationScheduler.shared.authorizationStatusName()
+        UserDefaults.standard.set(name, forKey: FeedStorageKeys.notificationAuth)
+    }
+
+    func requestNotificationAuthorization() async {
+        _ = await FeedNotificationScheduler.shared.ensureAuthorization()
+        await refreshAuthorizationStatus()
+    }
+
+    /// Debug-only launch automation; normal launches have none of these arguments.
+    func runLaunchAutomationIfNeeded() async {
+        guard !didRunLaunchAutomation else { return }
+        didRunLaunchAutomation = true
+        let args = ProcessInfo.processInfo.arguments
+        await refreshAuthorizationStatus()
+        if args.contains("-requestNotifications") {
+            await requestNotificationAuthorization()
+        }
+        if args.contains("-autoTestNotification") {
+            await sendTestNotification()
+        }
+        if args.contains("-autoScheduleFeed") {
+            _ = await scheduleHighScoreUnread()
+        }
+        await refreshAuthorizationStatus()
+        UserDefaults.standard.set("done", forKey: FeedStorageKeys.launchAutomation)
     }
 
     // MARK: - Private
@@ -150,6 +212,7 @@ final class FeedStore: ObservableObject {
         isUsingSample = true
         lastUpdated = nil
         statusMessage = reason
+        persistStatus("sample", source: "sample", error: "", scoring: document.scoring ?? "", count: document.items.count)
     }
 
     private func loadReadIDs() {
@@ -168,5 +231,31 @@ final class FeedStore: ObservableObject {
         case "mixed": return "混合模式"
         default: return "未知模式"
         }
+    }
+
+    private func persistStatus(
+        _ status: String,
+        source: String,
+        error: String,
+        scoring: String? = nil,
+        count: Int? = nil,
+        requestedURL: String? = nil
+    ) {
+        let defaults = UserDefaults.standard
+        defaults.set(status, forKey: FeedStorageKeys.lastStatus)
+        defaults.set(source, forKey: FeedStorageKeys.lastSource)
+        defaults.set(error, forKey: FeedStorageKeys.lastError)
+        defaults.set(Date().timeIntervalSince1970, forKey: FeedStorageKeys.lastUpdatedAt)
+        if let scoring { defaults.set(scoring, forKey: FeedStorageKeys.lastScoring) }
+        if let count { defaults.set(count, forKey: FeedStorageKeys.lastItemCount) }
+        if let requestedURL { defaults.set(requestedURL, forKey: FeedStorageKeys.lastRequestedURL) }
+    }
+
+    private static func launchArgument(_ flag: String) -> String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let index = args.firstIndex(of: flag), args.indices.contains(index + 1) else {
+            return nil
+        }
+        return args[index + 1]
     }
 }

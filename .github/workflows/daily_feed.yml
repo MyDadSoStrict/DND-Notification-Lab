@@ -79,3 +79,12 @@ jobs:
           git add data/feed.json data/state.json
           git commit -m "chore(feed): update daily AIHOT feed [skip ci]"
           git push
+
+      - name: Purge jsDelivr cache
+        if: ${{ github.event.inputs.mode != 'mock' }}
+        run: |
+          # China-accessible mirror used by the iPhone app:
+          # https://fastly.jsdelivr.net/gh/<owner>/<repo>@main/data/feed.json
+          curl -fsS --max-time 20 \
+            "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/feed.json" \
+            || echo "jsDelivr purge failed (non-fatal)"

@@ -84,6 +84,8 @@ struct FeedView: View {
             }
             .task {
                 await store.refresh(feedURLString: feedURL)
+                await store.refreshAuthorizationStatus()
+                await store.runLaunchAutomationIfNeeded()
             }
             .onChange(of: scenePhase) { _, phase in
                 guard phase == .active else { return }
@@ -343,4 +345,3 @@ private struct FeedSettingsView: View {
         }
     }
 }
-

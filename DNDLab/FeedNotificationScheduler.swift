@@ -58,6 +58,18 @@ final class FeedNotificationScheduler {
         }
     }
 
+    func authorizationStatusName() async -> String {
+        let settings = await center.notificationSettings()
+        switch settings.authorizationStatus {
+        case .notDetermined: return "notDetermined"
+        case .denied: return "denied"
+        case .authorized: return "authorized"
+        case .provisional: return "provisional"
+        case .ephemeral: return "ephemeral"
+        @unknown default: return "unknown"
+        }
+    }
+
     func scheduleHighScoreUnread(items: [FeedItem]) async -> ScheduleResult {
         let eligible = items
             .filter { $0.score >= Self.highScoreThreshold }
