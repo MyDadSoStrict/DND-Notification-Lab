@@ -314,6 +314,71 @@ def build_overview(reps: list[dict[str, Any]], now: datetime, window_days: int) 
     }
 
 
+def apply_daily_quota(scored: list[dict[str, Any]], settings: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    """Select items with a minimum daily volume.
+
+    Primary selection uses the normal score threshold. If fewer than
+    min_daily_selected items are selected, relevant candidates that merely
+    missed the threshold (drop_reason low_score) can be promoted as clearly
+    marked backfill items. max_daily_selected caps a single run's selection.
+    """
+    selected, dropped = split_selected(scored, settings)
+    selected_ids = {str(it.get("id")) for it in selected}
+    for it in selected:
+        it["selection_tier"] = "standard"
+    min_daily = max(0, int(settings.get("min_daily_selected") or 5))
+    backfill_min = float(settings.get("backfill_min_score") or 4.0)
+
+    def rank(it: dict[str, Any]) -> tuple[Any, ...]:
+        return (
+            -float(it.get("score") or 0),
+            -float(it.get("impact_score") or 0),
+            str(it.get("published_at") or ""),
+        )
+
+    need = max(0, min_daily - len(selected))
+    backfilled: list[dict[str, Any]] = []
+    if need:
+        candidates = sorted([
+            it for it in dropped
+            if str(it.get("id")) not in selected_ids
+            and it.get("relevant")
+            and float(it.get("score") or 0) >= backfill_min
+            and (it.get("drop_reason") or "") in ("", "low_score")
+        ], key=rank)
+        for it in candidates[:need]:
+            it["drop_reason"] = ""
+            it["selection_tier"] = "backfill"
+            selected.append(it)
+            selected_ids.add(str(it.get("id")))
+            backfilled.append(it)
+        if backfilled:
+            dropped = [it for it in dropped if str(it.get("id")) not in selected_ids]
+
+    max_daily = int(settings.get("max_daily_selected") or 0)
+    capped = 0
+    if max_daily > 0 and len(selected) > max_daily:
+        selected.sort(key=rank)
+        rest = selected[max_daily:]
+        selected = selected[:max_daily]
+        for it in rest:
+            it["selection_tier"] = ""
+            it["drop_reason"] = it.get("drop_reason") or "daily_cap"
+        dropped.extend(rest)
+        dropped.sort(key=rank)
+        capped = len(rest)
+
+    meta = {
+        "minimum": min_daily,
+        "maximum": max_daily,
+        "standard_new": sum(1 for it in selected if it.get("selection_tier") == "standard"),
+        "backfill_new": sum(1 for it in selected if it.get("selection_tier") == "backfill"),
+        "capped": capped,
+        "shortfall": max(0, min_daily - len(selected)),
+    }
+    return selected, dropped, meta
+
+
 def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
     sources_path = Path(args.sources).resolve()
     config = load_sources(sources_path)
@@ -363,11 +428,12 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
              collect_stats.get("fetched_raw", 0), len(items), len(deduped), removed_duplicates, len(new_items))
 
     scored = score_items(new_items, settings=settings, now=now, force_rule=bool(args.no_llm))
-    selected_new, dropped_new = split_selected(scored, settings)
+    selected_new, dropped_new, quota = apply_daily_quota(scored, settings)
+    selected_ids = {str(it.get("id")) for it in selected_new}
 
     for it in scored:
         entry = state["seen"].setdefault(it["hash"], {"first_seen": iso(now)})
-        selected = bool(it.get("relevant")) and float(it.get("score") or 0) >= float(settings.get("score_select", 7.0))
+        selected = str(it.get("id")) in selected_ids
         entry.update({
             "hash": it["hash"],
             "url": it["url"],
@@ -379,6 +445,7 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
             "last_seen": iso(now),
             "status": "selected" if selected else "dropped",
             "drop_reason": it.get("drop_reason") or "",
+            "selection_tier": it.get("selection_tier") or "",
         })
         if selected:
             entry["item"] = it
@@ -441,6 +508,7 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
         "removed_duplicates": removed_duplicates,
         "new_scored": len(scored),
         "selected_new": len(selected_new),
+        "daily_quota": quota,
         "dropped_new": len(dropped_new),
         "selected_pool": len(pool),
         "clusters": len(clusters),

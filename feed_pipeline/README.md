@@ -103,6 +103,8 @@ LLM 只用于通过粗筛且未在 `state.json` 出现过的候选，单条只�
 - `impact_score = 0–10`：单独的「学术震动」轴；9–10 范式级、7–8 子领域重要推进、5–6 扎实但较窄、3–4 增量、0–2 无影响。
 - `score_push = 9.0`：可选外部推送只推 ≥9 且未推过的条目，每轮最多 3 条。
 - iOS 端对「未读且 ≥8.0」的条目排程序列本地通知，每轮最多 4 条。
+- **每日下限**：`min_daily_selected = 3`。标准入选不足 3 条时，从 `relevant=true`、`score >= backfill_min_score(4.0)` 且 `drop_reason=low_score` 的当前批候选中按分数补足，补位项标记 `selection_tier=backfill`（App 显示「补充」徽标）；单轮最多 `max_daily_selected = 12` 条。`stats.daily_quota` 记录 standard/backfill/capped/shortfall。
+- **扩大每日候选**：Europe PMC 睡眠/麻醉、Europe PMC AI+神经、arXiv q-bio.NC 设为 `force_include`（这些定向查询本身就是目标领域，交给 LLM 做噪声过滤）；`max_llm_items = 72`。
 
 ## GitHub Actions
 

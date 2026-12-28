@@ -260,6 +260,26 @@ class ScorerAndNotifierUnitTests(unittest.TestCase):
         self.assertEqual(out["score"], 8.0)
         self.assertEqual(out["impact_score"], 6.0)
 
+    def test_daily_quota_backfills_to_three(self):
+        items = []
+        for i, score in enumerate([8.0, 7.5, 6.5, 5.5, 4.5, 3.0]):
+            items.append({
+                "id": f"i_quota_{i}", "relevant": True, "score": score,
+                "impact_score": 5.0, "published_at": "2026-12-28T00:00:00Z",
+                "drop_reason": "" if score >= 7.0 else "low_score",
+                "title": f"item {i}",
+            })
+        settings = dict(self.settings)
+        settings.update({"min_daily_selected": 3, "max_daily_selected": 12, "backfill_min_score": 4.0})
+        selected, dropped, meta = pipeline_main.apply_daily_quota(items, settings)
+        self.assertEqual(len(selected), 3)
+        self.assertEqual(meta["standard_new"], 2)
+        self.assertEqual(meta["backfill_new"], 1)
+        self.assertEqual(meta["shortfall"], 0)
+        self.assertEqual({it["selection_tier"] for it in selected}, {"standard", "backfill"})
+        self.assertTrue(any(it["id"] == "i_quota_2" for it in selected))
+        self.assertEqual(len(dropped), 3)
+
     def test_fulltext_url_derivation_and_html_extraction(self):
         self.assertEqual(fulltext._arxiv_id("https://arxiv.org/abs/2412.12345v1"), "2412.12345")
         pdf = fulltext._biorxiv_pdf_url("https://www.biorxiv.org/content/10.1101/2026.01.01.123456v1?rss=1")

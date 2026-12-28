@@ -5,14 +5,14 @@
     "window_days": 3,
     "max_items_per_source": 20,
     "timeout_seconds": 15,
-    "max_llm_items": 48,
+    "max_llm_items": 72,
     "llm_batch_size": 8,
     "llm_temperature": 0.2,
     "llm_max_tokens": 8192,
-    "overview_max_items": 10,
+    "overview_max_items": 12,
     "overview_batch_size": 1,
     "overview_max_tokens": 8192,
-    "fulltext_max_items": 10,
+    "fulltext_max_items": 12,
     "fulltext_max_chars": 18000,
     "fulltext_timeout": 20,
     "score_select": 7.0,
@@ -23,7 +23,10 @@
     "llm_base_url": "https://api.deepseek.com/v1",
     "llm_model": "deepseek-flash",
     "europepmc_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-    "hn_algolia_url": "https://hn.algolia.com/api/v1/search_by_date"
+    "hn_algolia_url": "https://hn.algolia.com/api/v1/search_by_date",
+    "min_daily_selected": 3,
+    "max_daily_selected": 12,
+    "backfill_min_score": 4.0
   },
   "sources": [
     {
@@ -51,13 +54,14 @@
       "homepage": "https://arxiv.org/list/q-bio.NC/recent",
       "tier": "T1",
       "item_type": "preprint",
-      "default_category": null,
+      "default_category": "ai_neuro",
       "tags": [
         "计算神经科学",
         "预印本"
       ],
       "enabled": true,
-      "max_items": 25
+      "max_items": 25,
+      "force_include": true
     },
     {
       "id": "arxiv-cs-ai",
@@ -90,8 +94,9 @@
         "论文"
       ],
       "enabled": true,
-      "max_items": 20,
-      "fixture": "fixtures/europepmc-sleep.json"
+      "max_items": 25,
+      "fixture": "fixtures/europepmc-sleep.json",
+      "force_include": true
     },
     {
       "id": "europepmc-neuroai",
@@ -108,8 +113,9 @@
         "AI+神经"
       ],
       "enabled": true,
-      "max_items": 20,
-      "fixture": "fixtures/europepmc-neuroai.json"
+      "max_items": 25,
+      "fixture": "fixtures/europepmc-neuroai.json",
+      "force_include": true
     },
     {
       "id": "the-transmitter",

@@ -113,6 +113,7 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     let impactReason: String?
     let fullTextStatus: String?
     let fullTextSource: String?
+    let selectionTier: String?
 
     enum CodingKeys: String, CodingKey {
         case id, hash, title, url, source, category, score, relevant, tags, sources, scoring
@@ -138,6 +139,7 @@ struct FeedItem: Decodable, Identifiable, Hashable {
         case impactReason = "impact_reason"
         case fullTextStatus = "full_text_status"
         case fullTextSource = "full_text_source"
+        case selectionTier = "selection_tier"
     }
 
     var displayTitle: String {
@@ -169,6 +171,8 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     var hasFullText: Bool { fullTextStatus == "full" }
 
     var evidenceLabel: String { hasFullText ? "基于全文" : "基于摘要" }
+
+    var isBackfill: Bool { selectionTier == "backfill" }
 
     var displayPushTitle: String {
         if let value = pushTitle, !value.isEmpty { return value }

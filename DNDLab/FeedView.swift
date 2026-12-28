@@ -185,6 +185,14 @@ private struct FeedCard: View {
                 Text(item.itemTypeLabel)
                     .font(.caption2)
                     .foregroundStyle(.tertiary)
+                if item.isBackfill {
+                    Text("补充")
+                        .font(.caption2.weight(.medium))
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 3)
+                        .foregroundStyle(.orange)
+                        .background(.orange.opacity(0.12), in: Capsule())
+                }
                 Spacer()
                 if !isRead {
                     Circle()
@@ -307,6 +315,14 @@ private struct FeedDetailView: View {
                         Text(item.itemTypeLabel)
                             .font(.caption2)
                             .foregroundStyle(.tertiary)
+                        if item.isBackfill {
+                            Text("补充")
+                                .font(.caption2.weight(.medium))
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 3)
+                                .foregroundStyle(.orange)
+                                .background(.orange.opacity(0.12), in: Capsule())
+                        }
                         Spacer()
                         if let count = item.clusterSize, count > 1 {
                             Text("\(count) 个来源")

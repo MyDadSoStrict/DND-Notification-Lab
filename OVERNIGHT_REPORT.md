@@ -273,3 +273,9 @@ GitHub Actions (UTC 22:00)
 - 深度速览升级为基于全文：Prompt `prompts/overview_items.md` 要求 4–6 句、约 300–500 字 + 3–5 条要点 + 局限说明；无全文时退回摘要。
 - 线上实际运行（run 8，success）：7 条全部 `full_text_status=full`（7/7 bioRxiv PDF）、`overview_scoring=llm`、`overview.errors=[]`、`fulltext.errors=[]`；深度速览 354–592 字，`impact_score` 5–7。
 - Remind 详情页新增「学界震动 X/10 + 影响理由」、卡片震动徽标、以及「基于全文/基于摘要」标识；最新 Remind 已重新构建、安装到 iPhone 并验证 Pages feed（7 条）。
+
+### 2026-12-28 21:3x 每日下限
+
+- 复核 AIHOT：每天 08:00 出日报（每半小时检查补刊），但**没有条数下限**，无入选时出空刊。
+- 本项目新增每日下限：`min_daily_selected=3`、`max_daily_selected=12`；标准入选不足时，从 `relevant=true`、`score>=4.0` 且 `drop_reason=low_score` 的当前批候选中补位，写入 `selection_tier=backfill`；App 显示「补充」徽标。`stats.daily_quota` 记录 standard/backfill/capped/shortfall。
+- 为增加每日候选：Europe PMC 睡眠/麻醉、Europe PMC AI+神经、arXiv q-bio.NC 三个定向源改为 `force_include`；`max_llm_items=72`；workflow timeout 30 分钟。
