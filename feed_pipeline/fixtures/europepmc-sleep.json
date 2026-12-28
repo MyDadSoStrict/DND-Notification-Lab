@@ -1,0 +1,31 @@
+{
+  "hitCount": 2,
+  "resultList": {
+    "result": [
+      {
+        "id": "39000001",
+        "source": "MED",
+        "pmid": "39000001",
+        "doi": "10.1000/ketamine.2026.001",
+        "title": "Ketamine induces rapid emergence from anesthesia via locus coeruleus activation",
+        "authorString": "Zhang Y, Li X, Wang Q, et al.",
+        "journalTitle": "Journal of Neuroscience",
+        "firstPublicationDate": "2026-12-26",
+        "abstractText": "In mice, ketamine rapidly reversed propofol-induced anesthesia. Fiber photometry and optogenetic manipulations showed that locus coeruleus noradrenergic neurons drive cortical arousal and behavioral emergence. EEG recordings revealed increased gamma power during emergence from anesthesia.",
+        "pubType": "journal article"
+      },
+      {
+        "id": "39000002",
+        "source": "MED",
+        "pmid": "39000002",
+        "doi": "10.1000/nursing.2026.002",
+        "title": "Clinical nursing protocol for postoperative sleep management in the ICU",
+        "authorString": "Doe J, Smith A.",
+        "journalTitle": "Critical Care Nursing Quarterly",
+        "firstPublicationDate": "2026-12-25",
+        "abstractText": "This protocol describes nursing assessments and patient education for sleep promotion after surgery. It summarizes checklists and care routines, without molecular or circuit mechanisms.",
+        "pubType": "journal article"
+      }
+    ]
+  }
+}

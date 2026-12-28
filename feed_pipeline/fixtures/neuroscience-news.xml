@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Neuroscience News (fixture)</title>
+    <link>https://neurosciencenews.com/</link>
+    <description>Offline sample feed; includes a same-event report and two noise items.</description>
+    <item>
+      <title>Orexin neurons gate REM sleep</title>
+      <link>https://neurosciencenews.com/orexin-rem-sleep-thalamus/</link>
+      <guid>https://neurosciencenews.com/orexin-rem-sleep-thalamus/</guid>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[<p>A new study in mice shows that orexin neurons control REM sleep through a thalamic circuit. The finding may clarify how sleep disorders arise and suggests new targets for treatment.</p>]]></description>
+    </item>
+    <item>
+      <title>Sleep hygiene tips for better rest</title>
+      <link>https://neurosciencenews.com/sleep-hygiene-tips/</link>
+      <guid>https://neurosciencenews.com/sleep-hygiene-tips/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Experts share simple habits: keep a cool bedroom, avoid caffeine in the evening, and stick to a regular sleep schedule.</p>]]></description>
+    </item>
+    <item>
+      <title>AI tool claims to improve sleep with a smartphone app</title>
+      <link>https://neurosciencenews.com/ai-sleep-app/</link>
+      <guid>https://neurosciencenews.com/ai-sleep-app/</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
+      <description><![CDATA[<p>A startup says its AI sleep app can personalize bedtime recommendations. No clinical data, neural mechanism, or peer-reviewed evaluation is described.</p>]]></description>
+    </item>
+  </channel>
+</rss>

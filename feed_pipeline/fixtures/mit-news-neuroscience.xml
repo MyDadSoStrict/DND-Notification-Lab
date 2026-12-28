@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>MIT News · Neuroscience (fixture)</title>
+    <link>https://news.mit.edu/topic/neuroscience</link>
+    <description>Offline sample feed.</description>
+    <item>
+      <title>A machine-learning decoder reveals NREM sleep replay with two-photon calcium imaging</title>
+      <link>https://news.mit.edu/2026/machine-learning-decoder-nrem-sleep-replay-1227</link>
+      <guid>https://news.mit.edu/2026/machine-learning-decoder-nrem-sleep-replay-1227</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[<p>MIT researchers combined two-photon calcium imaging with a machine-learning decoder to track NREM sleep replay in mouse cortex. The approach recovered sleep spindle dynamics and could help map memory consolidation circuits.</p>]]></description>
+    </item>
+    <item>
+      <title>How the brain filters distractions during routine tasks</title>
+      <link>https://news.mit.edu/2026/brain-filters-distractions-1226</link>
+      <guid>https://news.mit.edu/2026/brain-filters-distractions-1226</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <description><![CDATA[<p>A general neuroscience story about attention and cortical circuits, outside the two beats tracked here.</p>]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The Transmitter (fixture)</title>
+    <link>https://www.thetransmitter.org/</link>
+    <description>Offline sample feed.</description>
+    <item>
+      <title>How the brain's arousal system trades off sleep and attention</title>
+      <link>https://www.thetransmitter.org/arousal-system-sleep-attention/</link>
+      <guid>https://www.thetransmitter.org/arousal-system-sleep-attention/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <description><![CDATA[<p>A review of locus coeruleus and orexin circuits shows how arousal systems balance sleep pressure and attention. The authors discuss implications for sleep disorders and general anesthesia.</p>]]></description>
+    </item>
+  </channel>
+</rss>

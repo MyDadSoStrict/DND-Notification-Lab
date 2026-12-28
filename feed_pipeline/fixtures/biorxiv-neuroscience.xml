@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>bioRxiv Neuroscience (fixture)</title>
+    <link>https://www.biorxiv.org/</link>
+    <description>Offline sample feed for the DNDLab AIHOT prototype.</description>
+    <item>
+      <title>Orexin neurons gate REM sleep through a thalamic circuit</title>
+      <link>https://www.biorxiv.org/content/10.1101/2026.12.26.123456v1</link>
+      <guid>https://www.biorxiv.org/content/10.1101/2026.12.26.123456v1</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Orexin neurons in the lateral hypothalamus gate REM sleep through a thalamic circuit. In mice, optogenetic activation and fiber photometry show that orexin release during REM sleep stabilizes thalamic activity. Two-photon calcium imaging and patch-clamp electrophysiology reveal GABAergic inhibition of thalamic relay neurons.</p>]]></description>
+    </item>
+    <item>
+      <title>Propofol reshapes cortical slow oscillations via GABA-A receptors</title>
+      <link>https://www.biorxiv.org/content/10.1101/2026.12.25.234567v1</link>
+      <guid>https://www.biorxiv.org/content/10.1101/2026.12.25.234567v1</guid>
+      <pubDate>Sat, 26 Dec 2026 11:30:00 GMT</pubDate>
+      <description><![CDATA[<p>General anesthesia with propofol reorganizes cortical slow oscillations in mice. Whole-cell patch clamp and local field potential recordings link GABA-A receptor-mediated inhibition to the loss and recovery of cortical slow waves. Sleep-wake architecture was tracked with EEG.</p>]]></description>
+    </item>
+    <item>
+      <title>Single-cell transcriptomics of the mouse hypothalamus</title>
+      <link>https://www.biorxiv.org/content/10.1101/2026.12.27.345678v1</link>
+      <guid>https://www.biorxiv.org/content/10.1101/2026.12.27.345678v1</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 GMT</pubDate>
+      <description><![CDATA[<p>A census of hypothalamic cell types based on single-cell RNA sequencing in mice. The authors describe marker genes and regional diversity.</p>]]></description>
+    </item>
+    <item>
+      <title>Sleep deprivation impairs hippocampal synaptic plasticity in mice</title>
+      <link>https://www.biorxiv.org/content/10.1101/2026.12.10.456789v1</link>
+      <guid>https://www.biorxiv.org/content/10.1101/2026.12.10.456789v1</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[<p>An old preprint outside the three-day window, included to test time filtering.</p>]]></description>
+    </item>
+  </channel>
+</rss>

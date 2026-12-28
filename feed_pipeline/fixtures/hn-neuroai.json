@@ -1,0 +1,44 @@
+{
+  "hits": [
+    {
+      "objectID": "9001",
+      "title": "Show HN: NeuroAI foundation model for neural decoding (open source)",
+      "url": "https://github.com/example/neurofm",
+      "created_at": "2026-12-27T12:00:00Z",
+      "points": 180,
+      "num_comments": 64,
+      "author": "neurodev",
+      "story_text": "We trained a self-supervised model on multi-animal neural recordings. The decoder generalizes across mice and is released as an open-source toolkit with a public benchmark of neural population activity."
+    },
+    {
+      "objectID": "9002",
+      "title": "Ask HN: Is anyone using machine learning for electrophysiology analysis?",
+      "url": "",
+      "created_at": "2026-12-26T18:00:00Z",
+      "points": 42,
+      "num_comments": 31,
+      "author": "spikecollector",
+      "story_text": "We record single-unit activity from mouse cortex and are curious what tools people use for spike sorting and clustering."
+    },
+    {
+      "objectID": "9003",
+      "title": "AI startup raises $50M to automate meeting notes",
+      "url": "https://example.com/meeting-ai",
+      "created_at": "2026-12-27T08:00:00Z",
+      "points": 90,
+      "num_comments": 54,
+      "author": "technews",
+      "story_text": "A startup announces a large language model for meeting summaries and calendar automation."
+    },
+    {
+      "objectID": "9004",
+      "title": "Orexin neurons gate REM sleep through a thalamic circuit",
+      "url": "https://www.biorxiv.org/content/10.1101/2026.12.26.123456v1",
+      "created_at": "2026-12-27T13:00:00Z",
+      "points": 75,
+      "num_comments": 12,
+      "author": "sleepreader",
+      "story_text": "Interesting new preprint on orexin neurons and REM sleep."
+    }
+  ]
+}

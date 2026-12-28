@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>DeepLabCut Releases (fixture)</title>
+  <link href="https://github.com/DeepLabCut/DeepLabCut"/>
+  <updated>2026-12-27T09:00:00Z</updated>
+  <entry>
+    <title>DeepLabCut v3.0.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/DeepLabCut/DeepLabCut/releases/tag/v3.0.0"/>
+    <id>tag:github.com,2008:Repository/115289589/v3.0.0</id>
+    <published>2026-12-27T09:00:00Z</published>
+    <updated>2026-12-27T09:00:00Z</updated>
+    <content type="html"><![CDATA[<p>DeepLabCut 3.0.0 introduces a redesigned multi-animal pose estimation pipeline with new GPU acceleration, improved identity tracking, and a reorganized project format. It is an open-source toolkit for markerless behavioral video analysis.</p>]]></content>
+  </entry>
+</feed>
