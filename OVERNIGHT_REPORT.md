@@ -265,3 +265,11 @@ GitHub Actions (UTC 22:00)
   该地址在手机上已验证 `lastStatus=ok`、4 条、`scoring=llm`。
 - **深度速览**：新增第二写作阶段 `feed_pipeline/prompts/overview_items.md`，对入选条目生成 `overview_zh`（约 200–360 字）、`key_points`、`caveat_zh`；`feed.json` 实际运行结果：4 条全部 `overview_scoring=llm`、`overview.errors=[]`。
 - Remind（iPhone 端）已整合资讯 Tab：详情页展示深度速览 + 要点 + 注意/局限 + 原始摘要；真机已重新安装并验证拉取最新 4 条。归档 Remind 工程已同步，备份见 `project-before-feed-20261228.tar.gz`。
+
+### 2026-12-28 21:2x 再补充：全文与学术震动
+
+- 新增全文抓取 `feed_pipeline/fulltext.py`：bioRxiv/medRxiv PDF（pypdf）、arXiv HTML、Europe PMC OA 全文、通用网页正文；只有入选条目会抓，失败退回摘要。
+- 新增「学术震动」评分轴：`impact_score` 0–10 + `impact_reason`；总分 9–10 要求 `impact_score >= 8`。Prompt：`prompts/score_items.md`。
+- 深度速览升级为基于全文：Prompt `prompts/overview_items.md` 要求 4–6 句、约 300–500 字 + 3–5 条要点 + 局限说明；无全文时退回摘要。
+- 线上实际运行（run 8，success）：7 条全部 `full_text_status=full`（7/7 bioRxiv PDF）、`overview_scoring=llm`、`overview.errors=[]`、`fulltext.errors=[]`；深度速览 354–592 字，`impact_score` 5–7。
+- Remind 详情页新增「学界震动 X/10 + 影响理由」、卡片震动徽标、以及「基于全文/基于摘要」标识；最新 Remind 已重新构建、安装到 iPhone 并验证 Pages feed（7 条）。

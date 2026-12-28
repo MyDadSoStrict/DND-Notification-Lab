@@ -1,13 +1,15 @@
 # feed_pipeline — 轻量 AIHOT 风格资讯流水线
 
-为 DNDLab 的「资讯」Tab 生成静态 `data/feed.json`。只用 Python 标准库，不依赖 Docker、PostgreSQL 或常驻服务。
+为「提醒」/DNDLab 的「资讯」Tab 生成静态 `data/feed.json`。以 Python 标准库为主，仅额外使用 `pypdf` 提取 bioRxiv/medRxiv 的 PDF 全文；不依赖 Docker、PostgreSQL 或常驻服务。
 
 设计来源与取舍见 [AIHOT_NOTES.md](AIHOT_NOTES.md)。核心漏斗：
 
 ```
 sources.json → collector（RSS/Atom/Europe PMC/HN，失败隔离）
-→ URL/标题去重 → 时间窗口 → 正则粗筛 → LLM 或本地规则打分
-→ cluster_key + 标题相似度聚类 → data/feed.json + data/state.json → 可选推送
+→ URL/标题去重 → 时间窗口 → 正则粗筛 → LLM 或本地规则打分（含学术震动 impact_score）
+→ 仅对入选条目抓全文（bioRxiv PDF / arXiv HTML / Europe PMC / 网页正文）
+→ LLM 深度速览（基于全文，失败降级摘要） → cluster_key + 标题相似度聚类
+→ data/feed.json + data/state.json → 可选推送
 ```
 
 ## 目录
@@ -17,7 +19,9 @@ sources.json → collector（RSS/Atom/Europe PMC/HN，失败隔离）
 | `sources.json` | 19 个公开信源与运行参数（窗口、阈值、模型、推送上限） |
 | `collector.py` | 采集 RSS/Atom/RDF、Europe PMC 关键词 API、HN Algolia；URL/标题规范化与去重 |
 | `scorer.py` | 领域/噪声关键词规则、本地规则打分、OpenAI 兼容 LLM 打分与降级 |
+| `fulltext.py` | 入选条目全文抓取：bioRxiv/medRxiv PDF（pypdf）、arXiv HTML、Europe PMC OA XML、通用网页正文 |
 | `prompts/score_items.md` | LLM 筛选/打分/中文卡片 Prompt（可独立审阅） |
+| `prompts/overview_items.md` | LLM 深度速览 Prompt（基于全文，生成 overview/key_points/caveat） |
 | `main.py` | 状态合并、聚类、输出 `feed.json` / `state.json`、调用推送 |
 | `notifier.py` | 可选 Bark / ntfy / Telegram；未配置时只打印 dry-run 预览 |
 | `fixtures/` | 离线样本：同事件多来源、重复 URL、噪声、过期条目 |
@@ -86,13 +90,17 @@ LLM 只用于通过粗筛且未在 `state.json` 出现过的候选，单条只�
 
 - 顶层：`generated_at`、`version`、`mode`、`scoring`、`window_days`、`overview`、`items`、`clusters`、`stats`
 - `overview`：`title`、`date`、`summary`、`total`、`counts`（`sleep_anesthesia` / `ai_neuro` / `both`）、`top_tags`、`headline_ids`
-- 条目：`id`、`hash`、`title`、`title_zh`、`url`、`published_at`、`source`、`summary_original`、`summary_zh`、`why_it_matters`、`push_title`、`push_body`、`category`、`item_type`、`score`、`relevant`、`tags`、`cluster_key`、`cluster_size`、`sources`、`drop_reason`、`scoring`、`scorer_model`、`matched_terms`
+- 条目基础字段：`id`、`hash`、`title`、`title_zh`、`url`、`published_at`、`source`、`summary_original`、`summary_zh`、`why_it_matters`、`push_title`、`push_body`、`category`、`item_type`、`score`、`relevant`、`tags`、`cluster_key`、`cluster_size`、`sources`、`drop_reason`、`scoring`、`scorer_model`、`matched_terms`
+- 学术震动：`impact_score`（0–10）、`impact_reason`（依据）
+- 深度速览：`overview_zh`、`key_points`、`caveat_zh`、`overview_scoring`、`overview_model`、`overview_version`
+- 全文状态：`full_text_status`（`full` / `abstract`）、`full_text_source`、`full_text_chars`
 
 `data/state.json`：`seen` 记录每个处理过的 hash（`selected` / `dropped`，选中项缓存完整 item 供后续日报重建），`pushed` 记录已成功推送的 hash。保留 14 天。
 
 ## 阈值与降级
 
-- `score_select = 7.0`：`relevant && score >= 7` 进入资讯流；`9–10` 为「立即推」档。
+- `score_select = 7.0`：`relevant && score >= 7` 进入资讯流；`9–10` 为「立即推」档。总分 9–10 必须 `impact_score >= 8`（Prompt 与解析器双重约束）。
+- `impact_score = 0–10`：单独的「学术震动」轴；9–10 范式级、7–8 子领域重要推进、5–6 扎实但较窄、3–4 增量、0–2 无影响。
 - `score_push = 9.0`：可选外部推送只推 ≥9 且未推过的条目，每轮最多 3 条。
 - iOS 端对「未读且 ≥8.0」的条目排程序列本地通知，每轮最多 4 条。
 
