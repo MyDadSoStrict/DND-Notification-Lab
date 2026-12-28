@@ -252,7 +252,10 @@ def _raw_from_europepmc(doc: dict[str, Any]) -> list[dict[str, Any]]:
         if pub:
             meta.append(f"日期：{pub}")
         summary = "；".join(meta) + ("。" + abstract if abstract else "")
-        raws.append({"title": title, "link": link, "summary": summary, "published": pub})
+        raws.append({
+            "title": title, "link": link, "summary": summary, "published": pub,
+            "pmid": pmid, "pmcid": str(r.get("pmcid") or ""), "doi": doi,
+        })
     return raws
 
 
@@ -409,6 +412,9 @@ def _build_item(raw: dict[str, Any], source: dict[str, Any], now: datetime) -> d
         "item_type_hint": source.get("item_type"),
         "category_hint": source.get("default_category"),
         "force_include": bool(source.get("force_include", False)),
+        "pmid": raw.get("pmid") or "",
+        "pmcid": raw.get("pmcid") or "",
+        "doi": raw.get("doi") or "",
     }
 
 

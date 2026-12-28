@@ -25,6 +25,7 @@ REPO_DIR = PIPELINE_DIR.parent
 sys.path.insert(0, str(PIPELINE_DIR))
 
 import collector  # noqa: E402
+import fulltext  # noqa: E402
 import scorer  # noqa: E402
 import main as pipeline_main  # noqa: E402
 from notifier import Notifier  # noqa: E402
@@ -37,10 +38,13 @@ REQUIRED_ITEM_FIELDS = [
     "source", "summary_zh", "why_it_matters", "category", "item_type",
     "score", "relevant", "tags", "cluster_key", "drop_reason",
     "push_title", "push_body",
+    "impact_score", "impact_reason", "overview_zh", "key_points", "caveat_zh",
+    "overview_version", "full_text_status", "full_text_source",
 ]
 REQUIRED_LLM_FIELDS = [
     "relevant", "score", "category", "item_type", "title_zh", "summary_zh",
     "why_it_matters", "push_title", "push_body", "tags", "cluster_key", "drop_reason",
+    "impact_score", "impact_reason",
 ]
 
 
@@ -214,6 +218,8 @@ class ScorerAndNotifierUnitTests(unittest.TestCase):
         raw = {
             "relevant": True,
             "score": 15,
+            "impact_score": 9,
+            "impact_reason": "理由" * 40,
             "category": "not_a_category",
             "item_type": "not_a_type",
             "title_zh": "这是一个特别特别特别特别特别特别特别特别特别特别长的中文标题",
@@ -237,8 +243,32 @@ class ScorerAndNotifierUnitTests(unittest.TestCase):
         self.assertLessEqual(len(out["push_body"]), 48)
         self.assertLessEqual(len(out["why_it_matters"]), 60)
         self.assertLessEqual(len(out["tags"]), 5)
+        self.assertEqual(out["impact_score"], 9.0)
+        self.assertLessEqual(len(out["impact_reason"]), 60)
         self.assertEqual(out["cluster_key"], "orexin-rem-sleep")
         self.assertEqual(out["drop_reason"], "")
+
+    def test_low_impact_caps_overall_score(self):
+        raw = {
+            "relevant": True, "score": 10, "impact_score": 6,
+            "impact_reason": "增量工作", "category": "sleep_anesthesia",
+            "item_type": "paper", "title_zh": "测试", "summary_zh": "两句。测试。",
+            "why_it_matters": "理由", "push_title": "测试", "push_body": "测试",
+            "tags": ["测试"], "cluster_key": "test", "drop_reason": "",
+        }
+        out = scorer.normalize_llm_result(raw, self.raw_item, self.analysis, self.settings, MOCK_NOW)
+        self.assertEqual(out["score"], 8.0)
+        self.assertEqual(out["impact_score"], 6.0)
+
+    def test_fulltext_url_derivation_and_html_extraction(self):
+        self.assertEqual(fulltext._arxiv_id("https://arxiv.org/abs/2412.12345v1"), "2412.12345")
+        pdf = fulltext._biorxiv_pdf_url("https://www.biorxiv.org/content/10.1101/2026.01.01.123456v1?rss=1")
+        self.assertTrue(pdf.endswith("/10.1101/2026.01.01.123456v1.full.pdf"))
+        body = "This is a sentence about sleep circuits and calcium imaging. " * 15
+        html = f"<html><body><nav>menu</nav><article><h1>Title</h1><p>{body}</p><p>{body}</p></article></body></html>"
+        text = fulltext.html_to_text(html.encode("utf-8"), max_chars=5000)
+        self.assertIn("sleep circuits", text)
+        self.assertNotIn("menu", text)
 
     def test_llm_irrelevant_gets_drop_reason(self):
         raw = {"relevant": False, "score": 9, "category": "sleep_anesthesia",
@@ -278,9 +308,9 @@ class ScorerAndNotifierUnitTests(unittest.TestCase):
         }
         out = scorer.normalize_overview_result(raw, item, self.settings)
         self.assertEqual(out["overview_scoring"], "llm")
-        self.assertLessEqual(len(out["overview_zh"]), 500)
-        self.assertLessEqual(len(out["key_points"]), 4)
-        self.assertLessEqual(len(out["caveat_zh"]), 80)
+        self.assertLessEqual(len(out["overview_zh"]), 700)
+        self.assertLessEqual(len(out["key_points"]), 5)
+        self.assertLessEqual(len(out["caveat_zh"]), 100)
 
     def test_noise_and_no_domain_are_dropped_by_rules(self):
         noise_item = dict(self.raw_item, title="Sleep hygiene tips for better rest", summary="Keep a cool bedroom.", force_include=False)

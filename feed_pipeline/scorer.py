@@ -22,6 +22,7 @@ from collector import iso, parse_datetime, slugify, tier_rank
 LOG = logging.getLogger("aihot.scorer")
 LAST_LLM_ERRORS: list[str] = []
 LAST_OVERVIEW_ERRORS: list[str] = []
+OVERVIEW_VERSION = 2
 
 PROMPT_PATH = Path(__file__).resolve().parent / "prompts" / "score_items.md"
 OVERVIEW_PROMPT_PATH = Path(__file__).resolve().parent / "prompts" / "overview_items.md"
@@ -294,6 +295,7 @@ def rule_score(item: dict[str, Any], analysis: dict[str, Any], now: datetime,
     if analysis["noise"]:
         score -= 4.5
     score = max(0.0, min(10.0, round(score, 1)))
+    impact_score = _rule_impact(item, analysis, score)
 
     relevant = bool(pass_gate)
     if not pass_gate:
@@ -315,6 +317,8 @@ def rule_score(item: dict[str, Any], analysis: dict[str, Any], now: datetime,
     return {
         "relevant": relevant,
         "score": score,
+        "impact_score": impact_score,
+        "impact_reason": "离线规则估算（未调用大模型）。",
         "category": category,
         "item_type": item_type,
         "title_zh": title_zh,
@@ -328,6 +332,34 @@ def rule_score(item: dict[str, Any], analysis: dict[str, Any], now: datetime,
         "scoring": "rule",
         "matched_terms": sorted(all_hits),
     }
+
+
+def _rule_impact(item: dict[str, Any], analysis: dict[str, Any], score: float) -> float:
+    """Offline fallback estimate of the academic-impact axis (0-10)."""
+    item_type = _infer_item_type(item)
+    impact = 3.2
+    if item_type in ("paper", "preprint"):
+        impact += 1.1
+    elif item_type == "tool":
+        impact += 1.3
+    elif item_type in ("news", "blog"):
+        impact += 0.4
+    impact += TIER_BONUS.get(str(item.get("source_tier") or "T2"), 0.3)
+    all_hits = set(analysis["sleep"] + analysis["neuro"] + analysis["ai"])
+    impact += min(1.2, 0.2 * len(all_hits))
+    text = _item_text(item).lower()
+    signals = (
+        "novel", "new mechanism", "first", "reveals", "identifies", "causes",
+        "drives", "foundation model", "enables", "paradigm", "breakthrough",
+        "optogenetic", "chemogenetic", "connectome",
+    )
+    impact += min(1.2, 0.3 * sum(1 for s in signals if s in text))
+    if re.search(r"\b(mice|mouse|rats?|humans?|patients?|clinical|disease|disorder)\b", text, re.I):
+        impact += 0.4
+    source_name = str(item.get("source_name") or "").lower()
+    if any(k in source_name for k in ("nature", "science", "cell", "mit", "stanford", "allen")):
+        impact += 0.4
+    return max(0.0, min(10.0, round(impact, 1)))
 
 
 # ---------------------------------------------------------------------------
@@ -456,13 +488,16 @@ def _call_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: st
     return [x for x in items if isinstance(x, dict)]
 
 
-def _call_overview_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: str) -> list[dict[str, Any]]:
+def _call_overview_llm(batch: list[dict[str, Any]], settings: dict[str, Any], api_key: str,
+                       full_text_map: dict[str, dict[str, Any]] | None = None) -> list[dict[str, Any]]:
     """Second-stage LLM call: only for selected items, producing a deeper overview."""
     model = llm_model_name(settings)
     base = llm_base_url(settings)
     timeout = float(os.environ.get("LLM_TIMEOUT") or settings.get("llm_timeout") or 45)
     user_items = []
     for item in batch:
+        ft = (full_text_map or {}).get(str(item.get("id"))) or {}
+        excerpt = ft.get("text") or item.get("summary_original") or ""
         user_items.append({
             "id": item.get("id"),
             "title": item.get("title"),
@@ -470,10 +505,13 @@ def _call_overview_llm(batch: list[dict[str, Any]], settings: dict[str, Any], ap
             "source": (item.get("source") or {}).get("name") or item.get("source_name"),
             "published_at": item.get("published_at"),
             "item_type": item.get("item_type"),
-            "summary_original": clip(str(item.get("summary_original") or ""), 1800),
+            "impact_score": item.get("impact_score"),
+            "impact_reason": item.get("impact_reason"),
             "summary_zh": item.get("summary_zh"),
             "why_it_matters": item.get("why_it_matters"),
             "tags": item.get("tags") or [],
+            "full_text_status": ft.get("status") or item.get("full_text_status") or "abstract",
+            "source_excerpt": clip(str(excerpt), int(settings.get("fulltext_max_chars") or 18000)),
         })
     payload = {
         "model": model,
@@ -552,6 +590,12 @@ def normalize_llm_result(raw: dict[str, Any], item: dict[str, Any], analysis: di
     )
     relevant = _as_bool(raw.get("relevant"))
     score = _as_score(raw.get("score"))
+    impact_score = _as_score(raw.get("impact_score"))
+    impact_reason = clip(str(raw.get("impact_reason") or ""), 60)
+    if score >= 9.0 and impact_score < 8.0:
+        score = 8.0
+    if not impact_reason:
+        impact_reason = fallback.get("impact_reason", "")
     category = raw.get("category") if raw.get("category") in ALLOWED_CATEGORIES else fallback["category"]
     item_type = raw.get("item_type") if raw.get("item_type") in ALLOWED_ITEM_TYPES else fallback["item_type"]
     title_zh = clip(str(raw.get("title_zh") or ""), 28) or fallback["title_zh"]
@@ -579,6 +623,8 @@ def normalize_llm_result(raw: dict[str, Any], item: dict[str, Any], analysis: di
     return {
         "relevant": relevant,
         "score": score,
+        "impact_score": impact_score,
+        "impact_reason": impact_reason,
         "category": category,
         "item_type": item_type,
         "title_zh": title_zh,
@@ -624,6 +670,8 @@ def _merge_feed_item(item: dict[str, Any], payload: dict[str, Any]) -> dict[str,
         "category": payload.get("category"),
         "item_type": payload.get("item_type"),
         "score": payload.get("score"),
+        "impact_score": payload.get("impact_score"),
+        "impact_reason": payload.get("impact_reason") or "",
         "relevant": bool(payload.get("relevant")),
         "tags": payload.get("tags") or [],
         "cluster_key": payload.get("cluster_key") or "",
@@ -636,6 +684,10 @@ def _merge_feed_item(item: dict[str, Any], payload: dict[str, Any]) -> dict[str,
         "caveat_zh": payload.get("caveat_zh") or "",
         "overview_scoring": payload.get("overview_scoring") or "",
         "overview_model": payload.get("overview_model") or "",
+        "overview_version": int(payload.get("overview_version") or 0),
+        "full_text_status": payload.get("full_text_status") or "abstract",
+        "full_text_source": payload.get("full_text_source") or "summary",
+        "full_text_chars": int(payload.get("full_text_chars") or 0),
     }
 
 
@@ -730,20 +782,21 @@ def _fallback_overview(item: dict[str, Any]) -> dict[str, Any]:
         "caveat_zh": caveat,
         "overview_scoring": "rule",
         "overview_model": "",
+        "overview_version": OVERVIEW_VERSION,
     }
 
 
 def normalize_overview_result(raw: dict[str, Any], item: dict[str, Any],
                               settings: dict[str, Any]) -> dict[str, Any]:
     fallback = _fallback_overview(item)
-    overview = clip(str(raw.get("overview_zh") or ""), 500)
+    overview = clip(str(raw.get("overview_zh") or ""), 700)
     if not overview:
         return fallback
     points_raw = raw.get("key_points")
     if isinstance(points_raw, list):
-        points = [clip(str(x), 60) for x in points_raw if str(x).strip()][:4]
+        points = [clip(str(x), 70) for x in points_raw if str(x).strip()][:5]
     elif isinstance(points_raw, str):
-        points = [clip(x, 60) for x in re.split(r"[,，、;；\n]", points_raw) if x.strip()][:4]
+        points = [clip(x, 70) for x in re.split(r"[,，、;；\n]", points_raw) if x.strip()][:5]
     else:
         points = []
     if not points:
@@ -751,14 +804,16 @@ def normalize_overview_result(raw: dict[str, Any], item: dict[str, Any],
     return {
         "overview_zh": overview,
         "key_points": points,
-        "caveat_zh": clip(str(raw.get("caveat_zh") or ""), 80),
+        "caveat_zh": clip(str(raw.get("caveat_zh") or ""), 100),
         "overview_scoring": "llm",
         "overview_model": llm_model_name(settings),
+        "overview_version": OVERVIEW_VERSION,
     }
 
 
 def enrich_overviews(items: list[dict[str, Any]], *, settings: dict[str, Any], now: datetime,
-                     force_rule: bool = False, logger: logging.Logger = LOG) -> None:
+                     force_rule: bool = False, logger: logging.Logger = LOG,
+                     full_text_map: dict[str, dict[str, Any]] | None = None) -> None:
     """Second-stage writing for selected items only; mutates items in place.
 
     Items already enriched by the LLM are skipped. If the API key is absent or
@@ -771,13 +826,24 @@ def enrich_overviews(items: list[dict[str, Any]], *, settings: dict[str, Any], n
     targets: list[dict[str, Any]] = []
     for item in items:
         has_overview = bool(str(item.get("overview_zh") or "").strip())
-        is_llm = item.get("overview_scoring") == "llm" and has_overview
+        version = int(item.get("overview_version") or 0)
+        is_llm = item.get("overview_scoring") == "llm" and has_overview and version >= OVERVIEW_VERSION
         if is_llm:
             continue
         if use_llm:
             targets.append(item)
         elif not has_overview:
             item.update(_fallback_overview(item))
+    for item in items:
+        ft = (full_text_map or {}).get(str(item.get("id")))
+        if ft:
+            item["full_text_status"] = ft.get("status") or "abstract"
+            item["full_text_source"] = ft.get("source") or "summary"
+            item["full_text_chars"] = len(str(ft.get("text") or ""))
+        else:
+            item.setdefault("full_text_status", "abstract")
+            item.setdefault("full_text_source", "summary")
+            item.setdefault("full_text_chars", 0)
 
     if use_llm and targets:
         max_items = int(settings.get("overview_max_items") or 20)
@@ -787,14 +853,14 @@ def enrich_overviews(items: list[dict[str, Any]], *, settings: dict[str, Any], n
         for b in range(total_batches):
             batch = targets[b * batch_size:(b + 1) * batch_size]
             try:
-                raw_items = _call_overview_llm(batch, settings, api_key)
+                raw_items = _call_overview_llm(batch, settings, api_key, full_text_map)
                 by_id = {str(x.get("id")): x for x in raw_items}
                 missing = [it for it in batch if str(it.get("id")) not in by_id]
                 if 0 < len(missing) < len(batch):
                     logger.info("Overview LLM omitted %d/%d item(s) in batch %d/%d; retrying them once",
                                 len(missing), len(batch), b + 1, total_batches)
                     try:
-                        extra = _call_overview_llm(missing, settings, api_key)
+                        extra = _call_overview_llm(missing, settings, api_key, full_text_map)
                         for x in extra:
                             by_id.setdefault(str(x.get("id")), x)
                     except Exception as exc_retry:

@@ -27,6 +27,7 @@ from collector import (
 )
 from notifier import Notifier
 import scorer
+import fulltext
 from scorer import clip, score_items, split_selected
 
 LOG = logging.getLogger("aihot.main")
@@ -388,7 +389,28 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
         LOG.info("no new items to score (all seen already)")
 
     pool = build_pool(state, now, window_days)
-    scorer.enrich_overviews(pool, settings=settings, now=now, force_rule=bool(args.no_llm))
+    overview_targets = [
+        it for it in pool
+        if not (
+            it.get("overview_scoring") == "llm"
+            and str(it.get("overview_zh") or "").strip()
+            and int(it.get("overview_version") or 0) >= scorer.OVERVIEW_VERSION
+        )
+    ]
+    full_text_map: dict[str, dict[str, Any]] = {}
+    if overview_targets and (os.environ.get("DEEPSEEK_API_KEY") or "").strip() and not args.no_llm:
+        max_ft = int(settings.get("fulltext_max_items") or 10)
+        ft_timeout = float(settings.get("fulltext_timeout") or 20)
+        full_text_map = fulltext.fetch_full_texts(
+            overview_targets[: max(0, max_ft)],
+            settings=settings,
+            timeout=ft_timeout,
+            ua=str(settings.get("user_agent") or fulltext.DEFAULT_UA),
+        )
+    scorer.enrich_overviews(
+        pool, settings=settings, now=now, force_rule=bool(args.no_llm),
+        full_text_map=full_text_map,
+    )
     for it in pool:
         entry = state["seen"].get(it.get("hash"))
         if entry is not None:
@@ -435,6 +457,12 @@ def run_pipeline(args: argparse.Namespace) -> dict[str, Any]:
             "llm": sum(1 for it in reps if it.get("overview_scoring") == "llm"),
             "rule": sum(1 for it in reps if it.get("overview_scoring") == "rule"),
             "errors": list(scorer.LAST_OVERVIEW_ERRORS),
+        },
+        "fulltext": {
+            "fetched": len(full_text_map),
+            "full": sum(1 for x in full_text_map.values() if x.get("status") == "full"),
+            "abstract": sum(1 for x in full_text_map.values() if x.get("status") == "abstract"),
+            "errors": sorted({e for x in full_text_map.values() for e in (x.get("errors") or [])})[:10],
         },
     }
     overview = build_overview(reps, now, window_days)

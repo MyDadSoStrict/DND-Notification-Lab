@@ -55,6 +55,8 @@
       "category": "both",
       "item_type": "paper",
       "score": 9.8,
+      "impact_score": 7.3,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "脑电/睡眠节律",
@@ -85,6 +87,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -124,6 +130,8 @@
       "category": "sleep_anesthesia",
       "item_type": "preprint",
       "score": 9.5,
+      "impact_score": 7.1,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "NREM",
@@ -154,6 +162,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -193,6 +205,8 @@
       "category": "sleep_anesthesia",
       "item_type": "paper",
       "score": 9.5,
+      "impact_score": 7.0,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "麻醉",
@@ -224,6 +238,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -263,6 +281,8 @@
       "category": "both",
       "item_type": "news",
       "score": 9.3,
+      "impact_score": 6.7,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "NREM",
@@ -291,6 +311,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -330,6 +354,8 @@
       "category": "sleep_anesthesia",
       "item_type": "preprint",
       "score": 9.2,
+      "impact_score": 7.4,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "食欲素",
@@ -359,6 +385,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 2,
       "sources": [
         {
@@ -407,6 +437,8 @@
       "category": "sleep_anesthesia",
       "item_type": "news",
       "score": 8.6,
+      "impact_score": 5.7,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "食欲素",
@@ -436,6 +468,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -475,6 +511,8 @@
       "category": "ai_neuro",
       "item_type": "community",
       "score": 8.1,
+      "impact_score": 5.4,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "计算神经科学",
@@ -503,6 +541,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -542,6 +584,8 @@
       "category": "ai_neuro",
       "item_type": "tool",
       "score": 7.8,
+      "impact_score": 5.5,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
         "开源神经工具",
@@ -562,6 +606,10 @@
       "caveat_zh": "离线模式仅做摘要提取，未调用大模型生成深度速览。",
       "overview_scoring": "rule",
       "overview_model": "",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 0,
       "cluster_size": 1,
       "sources": [
         {
@@ -690,6 +738,12 @@
     "overview": {
       "llm": 0,
       "rule": 8,
+      "errors": []
+    },
+    "fulltext": {
+      "fetched": 0,
+      "full": 0,
+      "abstract": 0,
       "errors": []
     }
   }

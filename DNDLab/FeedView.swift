@@ -168,6 +168,14 @@ private struct FeedCard: View {
                     .padding(.vertical, 3)
                     .foregroundStyle(scoreColor)
                     .background(scoreColor.opacity(0.14), in: Capsule())
+                if let impact = item.impactScore {
+                    Text("震动 \(String(format: "%.0f", impact))")
+                        .font(.caption2.weight(.medium))
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 3)
+                        .foregroundStyle(.red)
+                        .background(.red.opacity(0.12), in: Capsule())
+                }
                 Text(item.categoryLabel)
                     .font(.caption2.weight(.medium))
                     .padding(.horizontal, 7)
@@ -282,6 +290,14 @@ private struct FeedDetailView: View {
                             .padding(.vertical, 3)
                             .foregroundStyle(.orange)
                             .background(.orange.opacity(0.14), in: Capsule())
+                        if let impact = item.impactScore {
+                            Text("学界震动 \(String(format: "%.0f", impact))/10")
+                                .font(.caption2.weight(.medium))
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 3)
+                                .foregroundStyle(.red)
+                                .background(.red.opacity(0.12), in: Capsule())
+                        }
                         Text(item.categoryLabel)
                             .font(.caption2.weight(.medium))
                             .padding(.horizontal, 7)
@@ -312,9 +328,26 @@ private struct FeedDetailView: View {
                     .font(.caption)
                     .foregroundStyle(.secondary)
 
+                    if let impact = item.impactScore {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Label("学界震动 \(String(format: "%.0f", impact)) / 10", systemImage: "bolt.fill")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.orange)
+                            if let reason = item.impactReason, !reason.isEmpty {
+                                Text(reason)
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                        }
+                        .padding(14)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    }
+
                     VStack(alignment: .leading, spacing: 8) {
                         Label(
-                            item.isLLMOverview ? "LLM 深度速览" : "离线速览",
+                            item.isLLMOverview ? "LLM 深度速览 · \(item.evidenceLabel)" : "离线速览 · \(item.evidenceLabel)",
                             systemImage: item.isLLMOverview ? "sparkles" : "text.magnifyingglass"
                         )
                         .font(.subheadline.weight(.semibold))
@@ -354,7 +387,9 @@ private struct FeedDetailView: View {
                             .padding(.top, 2)
                         }
                         Text(item.isLLMOverview
-                             ? "深度速览由模型根据标题与摘要生成，请以原文为准。"
+                             ? (item.hasFullText
+                                ? "深度速览由模型基于抓取到的全文生成，请以原文为准。"
+                                : "深度速览由模型基于摘要生成，未抓取到全文。")
                              : "离线模式仅做摘要提取，未生成深度速览。")
                             .font(.caption2)
                             .foregroundStyle(.tertiary)

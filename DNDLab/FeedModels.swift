@@ -109,6 +109,10 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     let caveatZh: String?
     let overviewScoring: String?
     let overviewModel: String?
+    let impactScore: Double?
+    let impactReason: String?
+    let fullTextStatus: String?
+    let fullTextSource: String?
 
     enum CodingKeys: String, CodingKey {
         case id, hash, title, url, source, category, score, relevant, tags, sources, scoring
@@ -130,6 +134,10 @@ struct FeedItem: Decodable, Identifiable, Hashable {
         case caveatZh = "caveat_zh"
         case overviewScoring = "overview_scoring"
         case overviewModel = "overview_model"
+        case impactScore = "impact_score"
+        case impactReason = "impact_reason"
+        case fullTextStatus = "full_text_status"
+        case fullTextSource = "full_text_source"
     }
 
     var displayTitle: String {
@@ -157,6 +165,10 @@ struct FeedItem: Decodable, Identifiable, Hashable {
     var displayCaveat: String { caveatZh ?? "" }
 
     var isLLMOverview: Bool { overviewScoring == "llm" }
+
+    var hasFullText: Bool { fullTextStatus == "full" }
+
+    var evidenceLabel: String { hasFullText ? "基于全文" : "基于摘要" }
 
     var displayPushTitle: String {
         if let value = pushTitle, !value.isEmpty { return value }
