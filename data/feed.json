@@ -1,36 +1,113 @@
 {
-  "generated_at": "2026-12-30T02:19:34Z",
+  "generated_at": "2026-12-31T02:00:34Z",
   "version": 1,
   "mode": "live",
-  "scoring": "llm",
+  "scoring": "mixed",
   "window_days": 3,
   "overview": {
     "title": "DNDLab · 睡眠与神经 AI 资讯",
-    "date": "2026-12-30",
-    "summary": "过去 3 天共收录 17 条：睡眠与麻醉 8 条，AI + 神经 9 条，交叉 0 条。",
-    "total": 17,
+    "date": "2026-12-31",
+    "summary": "过去 3 天共收录 13 条：睡眠与麻醉 8 条，AI + 神经 4 条，交叉 1 条。",
+    "total": 13,
     "counts": {
       "sleep_anesthesia": 8,
-      "ai_neuro": 9,
-      "both": 0
+      "ai_neuro": 4,
+      "both": 1
     },
     "top_tags": [
-      "EEG",
+      "脑电/睡眠节律",
+      "脑成像/脑电",
+      "脑区",
+      "电生理",
       "fMRI",
       "睡眠",
-      "计算神经科学",
-      "工具",
-      "阿尔茨海默病",
-      "功能连接",
-      "脑编码模型"
+      "脑机接口",
+      "机器学习"
     ],
     "headline_ids": [
+      "i_40c49500752e2085",
       "i_69650c72037ba1a4",
-      "i_3b0b354268449619",
-      "i_892c93991f9095f4"
+      "i_d999c8ca2c4c7047"
     ]
   },
   "items": [
+    {
+      "id": "i_40c49500752e2085",
+      "hash": "40c49500752e2085f3ab7ada7403ff1c88d49008",
+      "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+      "title_zh": "【离线】AI解码脑电/睡眠节律：脑机接口",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Large-scale electroencephalography foundation models (EEG-FMs) promise cross-dataset transfer across heterogeneous clinical and wearable recordings--settings where preprocessing pipelines routinely differ by fractions of a hertz in high-pass filter (HPF) cutoff (0.1, 0.5, vs. 1.0 Hz) or filter phase response (online causal firmware vs. offline zero-phase archives). We introduce EEG-FilterCheck, a diagnostic regression suite evaluating eight open-weight EEG-FMs (spanning up to 800,000 pretraining hours: Meta UBM, MIND-EEG, CBraMod, LaBraM, LUNA, BrainOmni, BIOT, and EEGPT), a from-scratch supervised CNN (EEGNet), and two classical baselines (log-bandpower+LR, Riemannian Tangent Space) across five public cross-session/cross-night datasets (n=73 analyzed subjects across 2-64 channels and three paradigms: motor imagery, ErrP, and sleep staging). We uncover four findings. First, pretraining scale does not confer invariance: even inside Meta's official 0.1-75 Hz + notch processor, Meta UBM (113k h) jumps from 0.512 to 0.921 on EEGMMIDB (n=30) and 0.644 to 0.964 on BCI IV 2a, while MIND-EEG (800k h) inverts reversed-skew AUROC down to 0.016 completely frozen. Second, identical-passband causal vs. zero-phase filtering (0.5-40 Hz sosfilt vs. sosfiltfilt) hijacks all eight EEG-FMs (delta = +0.14 to +0.45) and EEGNet (0.995 to 0.013). Third, shortcut vulnerability is SNR-gated and tokenizer-specific: on high-SNR Sleep-EDF (Wake vs. N2/N3, AUROC 0.95-0.99), models barely shift (delta = max(f_train): 0.3-1.5 Hz cuts the fine-tuned flip gap 4.6x-6.8x on CBraMod and LaBraM while raising clean AUROC +5-8 pts, whereas LUNA requires 1.0-2.5 Hz (5.0x reduction; fixed 1.5 Hz hits 0.000).",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-30。原标题：EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Mode…。规则命中：脑电/睡眠节律、睡眠、脑机接口、脑成像/脑电、机器学习；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
+      "push_title": "【离线】AI解码脑电/睡眠节律…",
+      "push_body": "同时涉及睡眠或麻醉神经机制与 AI+神经方法，可作为交叉方向的线索。",
+      "category": "both",
+      "item_type": "preprint",
+      "score": 8.9,
+      "impact_score": 8.0,
+      "impact_reason": "离线规则估算（未调用大模型）。",
+      "relevant": true,
+      "tags": [
+        "脑电/睡眠节律",
+        "睡眠",
+        "脑机接口",
+        "脑成像/脑电",
+        "机器学习"
+      ],
+      "cluster_key": "eeg-filtercheck-sub-hertz-and-phase-response-shortcuts",
+      "drop_reason": "",
+      "scoring": "rule",
+      "scorer_model": "",
+      "matched_terms": [
+        "基础模型",
+        "机器学习",
+        "睡眠",
+        "脑成像/脑电",
+        "脑机接口",
+        "脑电/睡眠节律"
+      ],
+      "overview_zh": "针对 EEG 基础模型跨数据集迁移时预处理不一致的问题，作者发布 EEG-FilterCheck 诊断回归套件，评测 8 个开源 EEG 基础模型（Meta UBM 113k 小时预训练、MIND-EEG 800k 小时，以及 CBraMod、LaBraM、LUNA、BrainOmni、BIOT、EEGPT）、从头训练的 EEGNet 和 log-bandpower/Riemannian 两个经典基线，在 5 个公开数据集、73 名受试者、2–64 导联上执行严格跨 session/跨夜测试，覆盖运动想象、ErrP 与睡眠分期。仅 0.5 Hz 与 1.0 Hz 的高通截止差异，就把 EEGMMIDB 上接近随机（0.477–0.532）的冻结表征 AUROC 抬升到 0.921–0.949；在同一 0.5–40 Hz 通带内，因果滤波相对零相位滤波也会让全部 8 个基础模型发生 ΔAUROC=+0.14 至 +0.45 的变化，EEGNet 甚至从 0.995 跌到 0.013。这种捷径受信噪比门控：在高 SNR 的 Sleep-EDF（Wake vs N2/N3，AUROC 0.95–0.99）上模型几乎不受影响（Δ≤0.03），容易造成虚假安全感；而在现实的部分混杂（p=0.70–0.80）下，主要基础模型的翻转速度比从头训练 EEGNet 快 1.8–2.5 倍。失败模式还带有 tokenizer 特异性：20 Hz 陷波与 40/35 Hz 低通主要重创 STFT 型 BIOT（+0.30/+0.41）与 EEGPT，1.08 倍增益偏移集中打击 Meta UBM（…",
+      "key_points": [
+        "5 个公开数据集、73 名受试者，评测 8 个开源 EEG-FM 及 EEGNet、经典基线",
+        "0.5 vs 1.0 Hz 高通偏移将 EEGMMIDB 冻结表征 AUROC 从约 0.5 抬至 0.92–0.95",
+        "同通带因果 vs 零相位滤波使 8 个基础上模型 AUROC 变化 +0.14~+0.45",
+        "高 SNR 睡眠数据掩盖脆弱性（Δ≤0.03），p=0.7–0.8 时 FM 翻转快 1.8–2.5 倍",
+        "微调时随机 HPF 增强（0.3–1.5 Hz）缩小翻转差距 4.6–6.8 倍；LUNA 需 ≥1.0 Hz"
+      ],
+      "caveat_zh": "bioRxiv 预印本未经同行评审；脆弱性来自人工注入的滤波偏移，未涵盖真实多中心硬件与阻抗差异。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_40c49500752e2085"
+      ]
+    },
     {
       "id": "i_69650c72037ba1a4",
       "hash": "69650c72037ba1a4df8a12c643cd5e7b05ef3ddc",
@@ -110,13 +187,13 @@
       ]
     },
     {
-      "id": "i_3b0b354268449619",
-      "hash": "3b0b3542684496199af26c2c5614dc93a4696b8f",
-      "title": "Aperiodic cortical responses associated with auditory-evoked K-complexes predict subjective experience during NREM sleep",
-      "title_zh": "K-复合波非周期成分预测NREM主观体验",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776132v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-28T13:34:33Z",
+      "id": "i_d999c8ca2c4c7047",
+      "hash": "d999c8ca2c4c7047dc68c64922ae55a260480b4f",
+      "title": "LENS: edge-set enrichment and leading-edge localization for connectome-wide association studies",
+      "title_zh": "【离线】连接组×神经环路",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774729v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -125,44 +202,334 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "Sensory stimuli delivered during NREM sleep can trigger complex cortical responses including prominent slow waves known as evoked K-complexes. These responses may reflect the ongoing state of the sleeping brain while also constituting substantial perturbations of cortical activity. However, how these evoked responses and their associated neural dynamics relate to subjective experience during sleep remains unknown. Here, we combined sensory stimulation, high-density EEG, and a serial-awakening paradigm across 100 overnight recordings from 25 healthy adults to investigate how auditory-evoked slow waves and associated changes in aperiodic brain activity relate to subjective experience during N2 sleep. Auditory-evoked slow waves were accompanied by changes in aperiodic activity that varied substantially across trials, with the most consistent effect including a steepening of the high-frequency slope. Compared with awakenings without preceding stimulation, auditory stimulation followed by an evoked slow wave was associated with more perceptual and less thought-like conscious experiences, but not with consistent differences in perceived sleep depth, sleepiness, dream recall, or vividness. Importantly, distinct patterns of aperiodic slope changes were associated with perceived sleep depth and sleepiness, the recallability of conscious content, and the perceptual quality and vividness of experience. Together, these findings demonstrate that the aperiodic cortical responses associated with auditory-evoked slow waves provide information about multiple dimensions of subjective experience during NREM sleep, highlighting the potential of sensory perturbations to probe the neural dynamics underlying sleep consciousness.",
-      "summary_zh": "结合感觉刺激、高密度EEG与序列唤醒范式，分析25名健康成人共100夜记录。NREM睡眠中听觉诱发的慢波（K-复合波）及其伴随的非周期脑活动变化与主观体验相关。",
-      "why_it_matters": "把诱发K-复合波与非周期活动同睡眠主观体验联系起来，为睡眠意识研究提供新指标",
-      "push_title": "K-复合波预测睡眠体验",
-      "push_body": "100夜高密度EEG：诱发K-复合波与非周期活动关联主观体验",
-      "category": "sleep_anesthesia",
+      "summary_original": "Connectome-wide studies yield thousands of brain-phenotype associations whose organization across brain systems can be difficult to interpret. Here we introduce Leading Edge Networks (LENS), a permutation-based framework that tests whether predefined sets of connections are enriched at either end of a connectome-wide association ranking and identifies the connections contributing most to enrichment. Simulations demonstrated near-nominal false-positive rates under the complete null, sensitivity to distributed effects within edge sets, and recovery of affected connections following target detection. We then applied LENS to functional connectivity data from five developmental cohorts. Positive age associations were enriched within and between attention networks in three cohorts, with greater overlap of the contributing connections than expected by chance. To examine whether LENS generalizes beyond canonical networks, we defined edge sets using molecular maps and anatomical connectivity. These analyses revealed negative age associations with morphometric similarity among dopamine D1 receptor-rich regions in humans and enrichment of reciprocal structural connections among highly ranked functional connections in zebrafish larvae. By combining set-level inference with connection-level localization, LENS provides a common framework for examining how brain-phenotype associations are organized across biologically defined systems.",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-30。原标题：LENS: edge-set enrichment and leading-edge localization for connectome-wide association s…。规则命中：连接组、神经环路、突触、脑区；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "push_title": "【离线】连接组×神经环路",
+      "push_body": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "category": "ai_neuro",
       "item_type": "preprint",
-      "score": 8.0,
-      "impact_score": 6.0,
-      "impact_reason": "在100夜高密度EEG数据中把诱发慢波与非周期活动同睡眠主观体验关联，提供新实证线索",
+      "score": 7.5,
+      "impact_score": 7.3,
+      "impact_reason": "离线规则估算（未调用大模型）。",
       "relevant": true,
       "tags": [
-        "NREM",
-        "K-复合波",
-        "高密度EEG",
-        "意识"
+        "连接组",
+        "神经环路",
+        "突触",
+        "脑区"
       ],
-      "cluster_key": "evoked-kcomplex-nrem-experience",
+      "cluster_key": "lens-edge-set-enrichment-and-leading-edge-localization",
+      "drop_reason": "",
+      "scoring": "rule",
+      "scorer_model": "",
+      "matched_terms": [
+        "神经环路",
+        "突触",
+        "脑区",
+        "连接组"
+      ],
+      "overview_zh": "该预印本提出 LENS（Leading Edge Networks），用于连接组关联研究中的边集富集检验：逐边 GLM 得到带方向统计量后，将所有边按正负排序，用加权 running-sum 判断预定义边集是否集中在排名两端，并定位贡献最大的 leading-edge 连接。显著性由参与者层面置换校准，含协变量时采用 Freedman–Lane 程序，非可交换数据按站点或家庭分块，并以 BH 校正，q≤0.05。全生成模拟和 PNC 信息半模拟显示，完全零假设下假阳性率接近名义水平，对边集内分布式效应敏感，并能在目标检测后恢复受影响连接。应用于五个发育队列的功能连接时，三个队列的正性年龄关联富集于注意网络内部及网络间，贡献连接的重叠高于随机；分子与解剖边集还显示，人类多巴胺 D1 受体富集区之间形态相似性随年龄负相关，斑马鱼幼鱼高排名功能连接富集互惠结构连接。方法以开源 Python 包 conlens 发布。",
+      "key_points": [
+        "把 preranked GSEA 的加权 running-sum 扩展到连接组边级关联排名",
+        "置换采用 Freedman–Lane 保留跨边依赖，并用 BH 校正 q≤0.05",
+        "完全零假设下假阳性近名义水平，可检出分布式边集效应",
+        "五队列中三队列注意网络内/间正性年龄关联富集，D1 区呈负相关",
+        "开源 Python 包 conlens；leading-edge 仅定位贡献边，不保证单边显著"
+      ],
+      "caveat_zh": "预印本未经同行评审；摘录未给出各队列样本量、效应量与模拟参数细节。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "LENS: edge-set enrichment and leading-edge localization for connectome-wide association studies",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774729v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_d999c8ca2c4c7047"
+      ]
+    },
+    {
+      "id": "i_eaed7eb6b40ac99b",
+      "hash": "eaed7eb6b40ac99beda1415c3aeefb36cedecc5c",
+      "title": "Ephaptic coupling can change neural gain in the visual cortex",
+      "title_zh": "【离线】电生理×神经元",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776948v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Evidence from invasive and non-invasive brain stimulation studies suggests that electric fields can modulate neural activity and behavioral performance in cognitive tasks. Weak electric fields have been found to influence brain dynamics like subthreshold oscillations and spike timing. tACS, TMS and similar techniques have been shown to improve sensory discrimination, alter perceptual outcomes and working memory function. The presence of external electric fields seems to help synchronisation and neural population entrainment. Here we ask whether endogenous electric fields might also affect neural gain and excitability. We analyzed LFP data from the monkey visual cortex during passive fixation on a grating stimulus with varying contrast. We constructed a model that jointly characterises the extracellular electric field in the vicinity of a cortical patch and the neural activity that gives rise to this field. We found some evidence that endogenous fields can change neural gain. We observed a monotonic increase in the coupling between neural activity and the extracellular electric field with increasing contrast. Furthermore, ephaptic coupling strength exhibited distinct relationships with neural gain, suggesting that field to neuron interactions may be linked to the regulation of neural responsiveness. These findings are consistent with a potential role for ephaptic coupling in sensory processing. Rather than merely reflecting nonspecific changes in neural excitability, endogenous electric fields may optimize neural gain to achieve homeostasis in accord with the cytoelectric coupling hypothesis.",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-30。原标题：Ephaptic coupling can change neural gain in the visual cortex。规则命中：电生理、神经元、脑区、神经数据；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "push_title": "【离线】电生理×神经元",
+      "push_body": "属于 AI+神经方向的研究、工具或社区动态，值得关注其方法或可用性。",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 7.5,
+      "impact_score": 6.3,
+      "impact_reason": "离线规则估算（未调用大模型）。",
+      "relevant": true,
+      "tags": [
+        "电生理",
+        "神经元",
+        "脑区",
+        "神经数据"
+      ],
+      "cluster_key": "ephaptic-coupling-can-change-neural-gain-in-the",
+      "drop_reason": "",
+      "scoring": "rule",
+      "scorer_model": "",
+      "matched_terms": [
+        "电生理",
+        "神经元",
+        "神经数据",
+        "脑区"
+      ],
+      "overview_zh": "该预印本追问内源性胞外电场是否会改变视觉皮层神经增益，而不仅仅反映非特异性的兴奋性变化。研究再分析已发表的猕猴初级视觉皮层（V1）LFP数据：10×10 Utah阵列含96个有效铂电极，最终39个电极提供可用信号；动物注视0%–100%共9个对比度的正弦光栅，分析500 ms注视期。作者构建联合刻画局部胞外电场与LFP的模型，用空间Granger因果估计ephaptic coupling强度，用神经场模型的首个连接组分z0表征神经增益，并以Lyapunov指数评估稳定性。结果显示，神经活动与胞外电场的耦合随对比度升高而单调增强，ephaptic coupling强度与神经增益呈不同关系，作者据此认为内源电场可能参与调节神经响应性，并讨论其与cytoelectric coupling假说、E/I平衡及刺激治疗的联系。",
+      "key_points": [
+        "再分析猕猴V1的LFP：96个有效Utah电极中39个可用",
+        "刺激为0%–100%共9个对比度的正弦光栅，分析500 ms注视期",
+        "用空间Granger因果估计ephaptic coupling，神经场模型z0定义增益",
+        "耦合强度随对比度单调上升，并与神经增益呈不同关系",
+        "作者提出对比度调控的线吸引子，链接cytoelectric coupling假说"
+      ],
+      "caveat_zh": "预印本未经同行评审；基于猕猴V1单一已发表数据集，耦合强度为模型估计而非直接测量，不能确立因果。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Ephaptic coupling can change neural gain in the visual cortex",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776948v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_eaed7eb6b40ac99b"
+      ]
+    },
+    {
+      "id": "i_23941d42f4872f6a",
+      "hash": "23941d42f4872f6a106adbf8cd93ffcf44bef827",
+      "title": "PER2 phosphorylation defines a molecular link between the circadian clock and mood regulation",
+      "title_zh": "PER2磷酸化连接昼夜节律与情绪调控",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775938v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Mood disorders and circadian disruption are tightly intertwined, yet the molecular mechanisms that couple stress responses to the circadian clock remain poorly defined. Here we identify phosphorylation of the core clock protein PER2 as a mechanistic link between circadian timing and stress resilience. Chronic stress reduced inhibitory phosphorylation of GSK3{beta} in the brain, consistent with increased GSK3{beta} activity. Biochemical and cellular analyses identified Ser977 of PER2 as a functional GSK3{beta}-dependent phosphorylation site required for lithium-induced modulation of circadian rhythms. Mice carrying a phosphorylation-deficient PER2 S977A mutation showed a markedly shortened circadian period and advanced behavioral phase, resembling familial advanced sleep phase. Unexpectedly, these mice were resistant to learned helplessness and chronic social defeat stress. Transcriptomic profiling of the prefrontal cortex further showed that PER2 S977A mice share gene-expression signatures with previously defined stress-resilient mice. Human familial advanced sleep phase individuals carrying a PER2 variant within the corresponding phosphorylation motif support the relevance of this pathway to human sleep phenotypes. These findings establish PER2 phosphorylation as a molecular bridge between the circadian clock and stress resilience, and provide a framework for exploring clock-based mechanisms in mood disorders.",
+      "summary_zh": "预印本在小鼠中发现慢性应激降低脑内GSK3β抑制性磷酸化，使其活性升高；PER2 Ser977为GSK3β依赖的磷酸化位点，是锂盐调节昼夜节律所必需。携带PER2 S977A突变的小鼠昼夜周期明显缩短（摘要截断）。",
+      "why_it_matters": "把应激–GSK3β–PER2磷酸化串成昼夜节律与情绪的分子链条",
+      "push_title": "PER2磷酸化连接节律与情绪",
+      "push_body": "GSK3β磷酸化PER2 Ser977，是锂盐调节节律的关键位点",
+      "category": "sleep_anesthesia",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.0,
+      "impact_reason": "揭示GSK3β–PER2 Ser977磷酸化连接应激与昼夜节律，属分子机制扎实但影响较窄的推进",
+      "relevant": true,
+      "tags": [
+        "昼夜节律",
+        "PER2",
+        "GSK3β",
+        "锂盐",
+        "小鼠"
+      ],
+      "cluster_key": "per2-gsk3beta-circadian-mood",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
       "matched_terms": [
-        "NREM",
-        "意识",
+        "昼夜节律",
         "睡眠",
+        "脑区"
+      ],
+      "overview_zh": "研究要回答的是：慢性应激如何通过分子信号，把昼夜节律与情绪调控连接起来。作者在大鼠不可逃避电击的习得性无助（LH）模型中观察到，73%的大鼠达到LH标准，且LH可维持至少4周；锂盐能增加LH大鼠的逃避尝试。慢性应激使SCN与PFC中GSK3β Ser9抑制性磷酸化的昼夜波动消失并持续偏低，提示GSK3β活性升高；CUS模型也出现PFC中该磷酸化下调。细胞与遗传实验显示，GSK3β缺失使MEF对锂盐延长周期不再响应，而Cry1、Cry2、Rev-erbα缺失仍响应，Per2缺失小鼠（mPer2Brdm1，PAS区87个氨基酸缺失）则不响应；体外激酶实验、pull-down、COS-7共转染及脑提取物免疫沉淀支持PER2是GSK3β底物。位点分析将功能位点定位到PER2 Ser977：S977A可消除锂盐对细胞周期的作用，磷酸化特异性抗体信号随GSK3β共表达增强，可被lambda磷酸酶或S977A消除，并被CHIR99021、SB216763削弱；该位点位于S-X-X-X-S-P基序，S981可能先被其他激酶磷酸化。携带PER2 S977A或mPer2Brdm1的小鼠表现出周期缩短、行为相位提前的FASP样表型，同时抵抗LH和慢性社交挫败应激，其PFC转录组与已知应激抵抗小鼠共享表达特征；人类FASP个体中对应磷酸化基序的PER2变异也与该通路相关。这些结果把单一磷酸化位点定位为连接生物钟计时与应激韧性的分子桥。",
+      "key_points": [
+        "大鼠LH模型中73%达标，LH维持至少4周，锂盐增加逃避尝试",
+        "慢性应激使SCN与PFC的GSK3β Ser9磷酸化持续偏低，提示GSK3β活性升高",
+        "GSK3β缺失或PER2缺失可消除锂盐对昼夜周期的延长作用",
+        "PER2 Ser977为GSK3β功能性磷酸化位点，S977A阻断锂盐效应",
+        "PER2 S977A小鼠周期缩短，并抵抗LH与慢性社交挫败应激"
+      ],
+      "caveat_zh": "预印本未经同行评审，所给节选未含完整样本量与统计细节，人类证据仅为FASP家系变异关联。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "PER2 phosphorylation defines a molecular link between the circadian clock and mood regulation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775938v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_23941d42f4872f6a"
+      ]
+    },
+    {
+      "id": "i_4c619c254ab121dc",
+      "hash": "4c619c254ab121dc95309b8e26716a602f35e0dd",
+      "title": "EEGpal: a new user-friendly graphical interface to batch EEG processing and analysis - Validation paper",
+      "title_zh": "【离线】脑电/睡眠节律神经机制",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777264v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "The growing complexity of EEG analysis pipelines often limits reproducibility and accessibility, particularly for researchers without advanced programming skills. EEGpal is a new source-available MATLAB toolbox designed to facilitate transparent, standardized, and user-friendly analysis of EEG data from preprocessing to statistical inference. Built on top of established frameworks such as EEGLAB and Cartool, EEGpal provides an intuitive graphical interface that enables both novice and expert users to implement robust analysis pipelines without the need to write code. It enables the creation of batches for the automatic or semi-automatic processing of multiple participants. The toolbox supports a full range of EEG processing steps, including filtering, artifact detection or correction tools, independent component analysis, interpolation and epoching. It further includes time-frequency analysis, automatic peaks detection, and statistics on tracks. Importantly, EEGpal emphasizes reproducibility by automatically generating traceable reports that document all parameters and analysis steps. Using the ERP CORE face-perception dataset, EEGpal reproduced the expected N170 difference wave. A pipeline closely matching ERP CORE yielded comparable N170 amplitude and latency. These results support EEGpal as a reproducible GUI-based environment for common ERP preprocessing pipelines. By bridging the gap between accessibility and methodological rigor, EEGpal aims to promote open and reproducible science in cognitive electrophysiology. The toolbox is freely available on GitHub (https://github.com/DePrettoM/EEGpal). It includes detailed PDF manuals and tutorial videos on YouTube to guide researchers in its use.",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-30。原标题：EEGpal: a new user-friendly graphical interface to batch EEG processing and analysis - Va…。规则命中：脑电/睡眠节律、电生理、脑成像/脑电；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
+      "push_title": "【离线】脑电/睡眠节律神经机制",
+      "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
+      "category": "sleep_anesthesia",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.4,
+      "impact_reason": "离线规则估算（未调用大模型）。",
+      "relevant": true,
+      "tags": [
+        "脑电/睡眠节律",
+        "电生理",
+        "脑成像/脑电"
+      ],
+      "cluster_key": "eegpal-a-new-user-friendly-graphical-interface-to",
+      "drop_reason": "",
+      "scoring": "rule",
+      "scorer_model": "",
+      "matched_terms": [
+        "电生理",
+        "脑成像/脑电",
+        "脑电/睡眠节律"
+      ],
+      "overview_zh": "EEGpal 是弗里堡大学、洛桑大学医院等机构团队开发的 MATLAB 图形界面工具箱，构建于 EEGLAB 与 Cartool 之上，目的是让不熟悉编程的研究者也能对多名被试的 EEG 完成从预处理到统计推断的批量分析。工具箱覆盖滤波、伪迹检测与校正（含 ICA 和 GEDAI 模块）、坏导联插值、重参考、分段、时频分析、自动峰值检测与轨道级统计，并会自动生成记录全部参数和分析步骤的追溯报告，以提升可复现性。该研究分两步验证：先用单名被试逐模块比对 EEGpal 与 EEGLAB、Cartool 的等效输出（0.1–40 Hz、8 阶 Butterworth 零相位滤波对比 EEGLAB 高阶 FIR；Perrin 球面样条插值 m=2、N=30 对比 Cartool 3D 样条和 EEGLAB m=4、N=7；以及 ICA 眨眼校正与 GEDAI），并以 Spearman 秩相关评估一致性；随后在公开 ERP CORE 数据（40 名被试、Biosemi ActiveTwo、1024 Hz、30 导联、BIDS 组织）的人脸知觉范式上复刻原处理流程，在 PO8 电极提取 N170 差异波。统计方面，对 -200 至 800 ms 逐时间点做配对 t 检验（FDR 校正 p=0.05），对 85–175 ms 窗内峰值幅度和潜伏期做 Wilcoxon 秩检验，并用基线期标准差量化残余噪声。结果表明 EEGpal 复现了预期的人脸减汽车 N170 差异波，幅度和潜伏期与原 ERP CORE 流程可比。文中也提醒，ERP CORE 原流程在叠加平均后再做 20 Hz 低通，这一…",
+      "key_points": [
+        "基于 EEGLAB 与 Cartool 的 MATLAB 工具箱，提供无代码图形界面",
+        "支持多被试批量处理：滤波、ICA、GEDAI、插值、重参考、分段、时频与统计",
+        "自动生成记录全部参数与分析步骤的可追溯报告，以提升可复现性",
+        "在 ERP CORE 40 人被试人脸范式复现 N170 差异波，幅值与潜伏期与原型流程可比",
+        "已免费开源（GitHub），配 PDF 手册与 YouTube 视频教程"
+      ],
+      "caveat_zh": "预印本未经同行评审；所给材料在具体数值结果处截断，且功能对比仅为单被试、验证仅限人脸 N170 单一范式。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "EEGpal: a new user-friendly graphical interface to batch EEG processing and analysis - Validation paper",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777264v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_4c619c254ab121dc"
+      ]
+    },
+    {
+      "id": "i_e1ad9748eee99d6a",
+      "hash": "e1ad9748eee99d6a39d27d72280766a3dfd5e4e3",
+      "title": "Predicting pre-surgical Electrocorticography from non-invasive Electroencephalography for surgical planning in drug-resistant epilepsy",
+      "title_zh": "【离线】脑电/睡眠节律神经机制",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776861v1?rss=1",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-31T02:00:34Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Accurate pre-surgical planning in drug-resistant epilepsy requires precise localization of the epileptogenic focus and eloquent cortex. Electrocorticography (ECoG) remains the gold standard for cortical mapping, but its invasive nature restricts its use to intraoperative settings. Scalp electroencephalography (EEG) is non-invasive but lacks the spatial resolution required for neurosurgical guidance. We hypothesize that projecting the estimated primary current density from scalp EEG into a virtual whole-cortex ECoG space can recover topographic information highly similar to recorded ECoG, even if the cortex-level inverse solution is not perfectly exact. We developed a simulation-to-reality framework comparing eight regularized inverse estimators (four L2-norm: MN, wMN, LORETA, eLORETA; four sparse: Lasso and Elastic Net with alpha = 0.1, 0.5, 0.9) across two EEG montages (19 and 63 channels). We generated 600 simulations with Gaussian sources across the four major lobes under three signal-to-noise ratio conditions, evaluating peak localization and spatial extent in source and ECoG electrode space. Source space revealed a structural trade-off: L2-dominant methods maximized peak localization, while sparse penalties better preserved spatial extent. Crucially, projection to ECoG space inverted this focality pattern: L2 estimators produced topographically faithful reconstructions with adequate estimated extent, whereas sparse methods yielded excessively focal fields. Thus, simpler, computationally efficient methods can obtain excellent cortical mapping when evaluated in electrode space. Experimental validation with simultaneous EEG/ECoG recordings from a Macaca fuscata confirmed the viability of the approach for cortical topographic mapping, despite the amplitude underestimation characteristic of quadratic regularization. These findings provide a quantitative, clinically actionable guide for virtual ECoG reconstruction as a non-invasive tool for pre-surgical planning, par",
+      "summary_zh": "来源：bioRxiv Neuroscience，2026-12-30。原标题：Predicting pre-surgical Electrocorticography from non-invasive Electroencephalography for…。规则命中：脑电/睡眠节律、脑成像/脑电、脑区；未调用大模型，以上为占位摘要。",
+      "why_it_matters": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
+      "push_title": "【离线】脑电/睡眠节律神经机制",
+      "push_body": "涉及睡眠或麻醉的神经机制/研究技术，值得追踪后续证据。",
+      "category": "sleep_anesthesia",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.1,
+      "impact_reason": "离线规则估算（未调用大模型）。",
+      "relevant": true,
+      "tags": [
+        "脑电/睡眠节律",
+        "脑成像/脑电",
+        "脑区"
+      ],
+      "cluster_key": "predicting-pre-surgical-electrocorticography-from-non-invasive-electroencephalog",
+      "drop_reason": "",
+      "scoring": "rule",
+      "scorer_model": "",
+      "matched_terms": [
         "脑区",
         "脑成像/脑电",
         "脑电/睡眠节律"
       ],
-      "overview_zh": "该预印本探究NREM睡眠中听觉诱发K-复合波及其伴随的非周期脑活动是否与主观体验相关。研究纳入25名健康成人，完成4夜共100次夜间记录，使用256导高密度EEG，在稳定N2期给予50 ms、1000 Hz纯音刺激，并于刺激后4–6秒通过序列唤醒范式采集主观报告，以无刺激唤醒作为对照。结果显示，听觉诱发慢波伴随的非周期活动在试次间差异很大，最一致的变化是高频段频谱斜率变陡；与无刺激唤醒相比，出现诱发慢波的试次更常报告知觉性体验、较少思维性体验，但睡眠深度、困倦感、梦境回忆和生动性无一致差异。不同非周期斜率变化模式则分别与感知睡眠深度、困倦感、体验可回忆性及知觉质量和生动性相关。作者认为，非周期斜率可能反映兴奋/抑制平衡，感觉扰动可提供超越K-复合波是否出现的睡眠意识信息，但研究为相关性设计，尚不能推断因果。",
+      "overview_zh": "该预印本研究检验一个假设：将头皮EEG估计的初级电流密度（PCD）投影到虚拟全皮层ECoG空间，能否得到与真实记录ECoG高度相似的皮层地形，从而为耐药性癫痫的术前规划提供无创工具。作者在ICBM152 2023b解剖模型上构建了875个虚拟ECoG电极的全皮层阵列，用OpenMEEG 2.4.1的BEM模型计算头皮和ECoG导联场，生成600组EEG–ECoG仿真数据；这些数据来自额、顶、颞、枕四脑叶的高斯源，覆盖3种信噪比，并比较19通道与63通道两种EEG配置。研究比较了8种正则化反演估计器：L2类的MN、wMN、LORETA、eLORETA，以及Lasso和α=0.1、0.5、0.9的Elastic Net。源空间呈现权衡：L2类方法峰值定位更好，稀疏惩罚更能保留空间范围；但投影到ECoG空间后，这种聚焦性差异发生反转：L2类估计器重建的皮层地形更忠实，且估计范围适中，稀疏方法则产生过度聚焦的场分布。作者又用日本猕猴（Macaca fuscata）同步EEG（18通道）与ECoG（128通道）公开数据验证，确认该方法可用于皮层地形映射，但二次正则化会造成幅度低估。作者据此认为，更简单、计算高效的方法可用于虚拟ECoG重建，帮助选择手术入点与设计骨窗，但不能替代术中ECoG对切除边界的精确界定。",
       "key_points": [
-        "25名健康成人、4夜共100次高密度EEG记录",
-        "N2期给予50 ms、1000 Hz纯音，刺激后4–6秒唤醒采样",
-        "诱发慢波伴随高频段非周期频谱斜率变陡",
-        "诱发慢波试次知觉性体验更多、思维性体验更少",
-        "非周期斜率模式关联睡眠深度、困倦与体验生动性"
+        "在ICBM152 2023b上构建875电极虚拟全皮层ECoG阵列",
+        "600组仿真：四脑叶高斯源、3种SNR、19/63通道EEG",
+        "对比4种L2与Lasso/Elastic Net共8种反演估计器",
+        "源空间L2峰值定位更优，稀疏方法更保范围",
+        "投影至ECoG空间后优势反转：L2地形更忠实、稀疏过度聚焦"
       ],
-      "caveat_zh": "预印本未经同行评审；25名健康成人、仅N2期，相关设计且依赖主观报告。",
+      "caveat_zh": "预印本未经同行评审；证据主要来自仿真真值，实测仅单只猕猴，缺人体同步EEG/ECoG验证。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
       "overview_version": 2,
@@ -176,236 +543,13 @@
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "Aperiodic cortical responses associated with auditory-evoked K-complexes predict subjective experience during NREM sleep",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776132v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
+          "title": "Predicting pre-surgical Electrocorticography from non-invasive Electroencephalography for surgical planning in drug-resistant epilepsy",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776861v1?rss=1",
+          "published_at": "2026-12-30T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_3b0b354268449619"
-      ]
-    },
-    {
-      "id": "i_892c93991f9095f4",
-      "hash": "892c93991f9095f4f5c9fabdb8ac530efa51c232",
-      "title": "Manipulation of lateral hypothalamus orexin/hypocretin neurons activity impacts sleep similarly in male and female mice, but has sex-specific effects on memory consolidation",
-      "title_zh": "orexin神经元操控：睡眠效应相似，记忆效应有性别差异",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.775300v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Orexin/hypocretin (Ox/Hcrt) signaling in the brain is a key regulator of sleep behavior, and recent studies suggest that it also plays a regulatory role in cognition. However, it is unclear whether known sex differences in the Ox/Hcrt system have an impact on these processes. We compared the effects of bidirectional chemogenetic manipulations of lateral hypothalamus Ox/Hcrt neuron activity on the sleep and memory functions of male and female mice. Mice expressing excitatory or inhibitory chemogenetic receptors (hM3Dq or hM4Di) or a control vector in Ox/Hcrt neurons underwent training on two sleep-dependent memory tasks, after which they were administered receptor ligand to manipulate Ox/Hcrt neuron activity. Over the first 3 h following training on either object-location memory or contextual fear memory tasks, both male and female hM3Dq-expressing mice tended to sleep less than same-sex controls. However, chemogenetic activation had opposite effects on memory consolidation on male vs. female mice. Despite the well-established sleep-dependence of contextual fear memory, disruption of post-learning sleep was associated with disrupted fear memory in female mice only. In contrast, fear memory consolidation measures in male mice tended to improve, rather than degrade, following chemogenetic activation of Ox/Hcrt neurons in male mice. Thus, post-training Ox/Hcrt activation disrupts sleep similarly in males and females but alters fear memory consolidation in a sex-specific manner. These findings highlight the importance of comparing how circuit-level and behavioral state manipulations affect cognitive functions in males vs. females.",
-      "summary_zh": "研究用兴奋性/抑制性化学遗传受体（hM3Dq/hM4Di）双向操控小鼠外侧下丘脑orexin/hypocretin神经元。雄雌小鼠的睡眠变化相似，但两项睡眠依赖记忆任务的表现出现性别特异性效应。",
-      "why_it_matters": "同一操控下睡眠效应无性别差异而记忆巩固有，提示orexin认知作用需分性别解读。",
-      "push_title": "orexin操控与记忆性别差异",
-      "push_body": "化学遗传操控LH orexin神经元改变睡眠，记忆巩固效应因性别不同",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 8.0,
-      "impact_score": 6.0,
-      "impact_reason": "用双向化学遗传操控外侧下丘脑orexin神经元，分离睡眠与记忆效应并揭示记忆巩固的性别特异性",
-      "relevant": true,
-      "tags": [
-        "orexin",
-        "睡眠",
-        "记忆巩固",
-        "化学遗传",
-        "性别差异"
-      ],
-      "cluster_key": "orexin-sleep-memory-sex",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "睡眠",
-        "神经元",
-        "神经环路",
-        "突触",
-        "脑区",
-        "食欲素"
-      ],
-      "overview_zh": "研究在Ox/Hcrt-Cre小鼠外侧下丘脑双侧注射AAV9，表达兴奋性hM3Dq、抑制性hM4Di或mCherry对照，并在训练后立即腹腔给予CNO（3 mg/kg），比较雄雌小鼠的睡眠与记忆巩固。小鼠先后完成物体位置记忆（OLM）和单次情境恐惧条件化（CFC）任务。结果显示，两类任务训练后前3小时，表达hM3Dq的雄雌小鼠均较同性别对照睡得更少，睡眠效应相似。但化学遗传激活对记忆巩固的作用呈性别相反：雌鼠的情境恐惧记忆巩固受损，而雄鼠的恐惧记忆巩固指标反而趋于提高。作者据此提出，训练后orexin/hypocretin神经元激活虽同样干扰睡眠，却以性别特异方式改变记忆巩固，提示相关环路与行为状态操控需分性别比较。",
-      "key_points": [
-        "外侧下丘脑双侧注射AAV9表达hM3Dq、hM4Di或mCherry对照",
-        "训练后立即腹腔给CNO 3 mg/kg操控Ox/Hcrt神经元",
-        "OLM与CFC训练后前3小时，hM3Dq雄雌鼠睡眠均减少",
-        "情境恐惧记忆巩固呈性别相反：雌鼠受损、雄鼠趋于改善",
-        "睡眠效应相似而记忆效应性别特异"
-      ],
-      "caveat_zh": "预印本尚未同行评审；所给节选未列样本量和统计细节，且效应主要针对情境恐惧记忆。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "full",
-      "full_text_source": "biorxiv_pdf",
-      "full_text_chars": 17999,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Manipulation of lateral hypothalamus orexin/hypocretin neurons activity impacts sleep similarly in male and female mice, but has sex-specific effects on memory consolidation",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.775300v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_892c93991f9095f4"
-      ]
-    },
-    {
-      "id": "i_ab3325846a6dab42",
-      "hash": "ab3325846a6dab4214d67f8658b3f75ec03963ad",
-      "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
-      "title_zh": "人类神经元工作记忆信息间歇性表征",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776450v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-28T13:34:33Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Working memory (WM) is thought to rely on persistent neuronal activity, but recent work in non-human primates suggests that WM information is expressed intermittently. Whether this reflects discrete network states or fluctuations of a persistent code is debated and has not been examined in humans. We analyzed over 2,600 human single neurons from three verbal and visual WM datasets. WM load could be decoded from medial temporal lobe populations during maintenance, but on single trials the read-out alternated between high and low decodability. These fluctuations exceeded those expected from a stationary code and were not accompanied by detectable changes in short-latency coupling. Where this could be tested, the read-out scaled with the number of memorized items, consistent with a graded load signal rather than discrete population states. Intermittent read-out extended to medial frontal neurons. Together, these findings suggest that intermittent WM expression in humans reflects fluctuations of a graded code.",
-      "summary_zh": "分析3个言语与视觉工作记忆数据集中逾2600个人类单神经元。内侧颞叶群体在维持期可解码工作记忆负荷，但单试次可解码性在高、低间交替，波动超出平稳编码预期，且未见短潜伏期耦合的明显变化。",
-      "why_it_matters": "在人类单神经元层面检验工作记忆「间歇编码」假说，涵盖多任务与多脑区",
-      "push_title": "人类WM表征呈间歇性",
-      "push_body": "2600个人类单神经元：维持期可解码性在试次间波动",
-      "category": "ai_neuro",
-      "item_type": "preprint",
-      "score": 8.0,
-      "impact_score": 7.0,
-      "impact_reason": "在人类单神经元规模上检验间歇性编码假说，影响工作记忆持续活动模型之争",
-      "relevant": true,
-      "tags": [
-        "工作记忆",
-        "单神经元",
-        "内侧颞叶",
-        "神经解码"
-      ],
-      "cluster_key": "intermittent-working-memory-coding",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经元",
-        "脑区",
-        "解码/编码"
-      ],
-      "overview_zh": "该预印本检验人类工作记忆维持期信息是否被持续表征，还是像猕猴研究提示的那样呈间歇性读出。作者分析三个言语和视觉工作记忆数据集中的逾 2,600 个人类单神经元，并组合群体解码、低维状态空间分析、隐马尔可夫模型、代用数据比较与互相关图分析。在言语工作记忆队列（9 名患者、29 个记录会话、1,298 个神经元，含海马 619、内嗅皮层 358、杏仁核 321）中，MTL 群体活动在维持期可解码记忆负荷（准确率 63.60%，超过置换零分布 50.04%），但单试次解码在高低之间交替，波动超过平稳编码的预期。视觉工作记忆数据中，该模式与围绕解码边界的渐变成分信号一致，而非离散网络状态切换；同时未检测到短潜伏期神经元耦合的变化。间歇性读出也见于内侧额叶神经元，提示人类工作记忆表现为渐变成分编码的波动。",
-      "key_points": [
-        "分析三个数据集中的逾 2,600 个人类单神经元，分别来自内侧颞叶和内侧额叶。",
-        "言语工作记忆数据中，MTL 群体在维持期可解码记忆负荷，准确率 63.60%。",
-        "单试次解码高低交替，波动超过平稳编码预期，但无明显短潜伏期耦合变化。",
-        "视觉队列中读出随记忆项数变化，支持渐变负荷信号而非离散群体状态。"
-      ],
-      "caveat_zh": "预印本未经同行评审；材料提供的是部分正文，跨数据集的完整样本量和统计细节未全部呈现。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "full",
-      "full_text_source": "biorxiv_pdf",
-      "full_text_chars": 18000,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Working memory is intermittently represented in human neurons across tasks and brain regions",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776450v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_ab3325846a6dab42"
-      ]
-    },
-    {
-      "id": "i_b59b44ba22ecefc6",
-      "hash": "b59b44ba22ecefc6a2ac672a0df352eedb3005db",
-      "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
-      "title_zh": "人工与生物网络共享前馈对齐布线原则",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-28T13:34:33Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Connectivity analyses typically explain global neural dynamics rather than how circuits compute or learn. Because multi-stage computation requires coherent signal propagation, circuits must coordinate each neuron's inputs and outputs. Here we show that trained artificial networks and biological connectomes share a common feature, i.e., feedforward alignment, wherein neurons with strong inputs have strong outputs (first-order) and neuron pairs with similar inputs have similar outputs (second-order). In multilayer perceptrons, credit assignment reliably builds this alignment in the neuron basis, where nonlinearities tie performance to neuron-level rather than basis-invariant alignment. Crucially, pre-configuring deep nonlinear networks with pairwise alignment prevents depth-dependent learning slowdowns. Biological connectomes of C. elegans, adult Drosophila, and mouse visual cortex already exhibit such feedforward alignment, presumably shaped by spatial organization and developmental processes. Thus, our findings reveal a connectivity structure shared by both trained artificial networks and static connectomes of biological networks.",
-      "summary_zh": "预印本提出「前馈对齐」：输入强的神经元输出也强（一阶），输入相似的神经元对输出也相似（二阶）。作者称训练后的多层感知机与生物连接组均具此特征，信用分配可在神经元基上建立该对齐。",
-      "why_it_matters": "为连接组分析与网络训练提供可量化的共同布线原则，值得计算神经科学读者关注",
-      "push_title": "前馈对齐：共同布线原则",
-      "push_body": "训练网络与生物连接组均呈现前馈对齐特征",
-      "category": "ai_neuro",
-      "item_type": "preprint",
-      "score": 8.0,
-      "impact_score": 7.0,
-      "impact_reason": "提出可量化的布线原则并跨人工网络与生物连接组验证，可能影响连接组分析与网络训练",
-      "relevant": true,
-      "tags": [
-        "连接组",
-        "前馈对齐",
-        "反向传播",
-        "计算神经科学"
-      ],
-      "cluster_key": "feedforward-alignment-connectome",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经元",
-        "神经环路",
-        "脑区",
-        "连接组"
-      ],
-      "overview_zh": "该预印本关注连接组的哪类布线特征能支撑多层级计算与学习，提出并量化“前馈对齐”：一阶对齐指输入总强度高的神经元输出总强度也高（r 为输入、输出强度向量的 Pearson 相关），二阶对齐指输入相似的神经元对输出也相似（ρ 为输入、输出相似矩阵非对角元素的 Pearson 相关）。作者在 784-512-128-10 的多层感知机上用反向传播分类 MNIST，发现隐藏层 2 的 r 从初始化约 -0.014 升至约 0.900，ρ 从约 -0.004 升至约 0.825，隐藏层 1 较弱；预训练深层 CNN 中也检测到二阶对齐。机制上，反向传播的前向与反向连接矩阵互为转置，使输入相似导致输出更新相关、输出相似导致输入更新相关，形成自增强回路。扰动实验显示，打乱轴突、突触或随机剪枝会单调降低 ρ，测试准确率在中等扰动下维持、超过阈值后骤降；用二阶对齐预配置深层非线性网络还能防止随深度增加的学习变慢。作者进一步在秀丽隐杆线虫、成年果蝇脑和小鼠视觉皮层立方毫米级连接组中观察到一阶与二阶对齐，提示跨物种连接组可能共享利于信号传递和学习的布线原则。",
-      "key_points": [
-        "定义一阶、二阶前馈对齐，分别用 r 与 ρ 的 Pearson 相关量化。",
-        "MNIST MLP 训练后隐藏层 2 的 r≈0.90、ρ≈0.83，初始化近 0。",
-        "反向传播的转置结构形成自增强回路；预配置二阶对齐可防深度变慢。",
-        "轴突、突触打乱或剪枝降低 ρ，准确率在 ρ 低于阈值后骤降。",
-        "C. elegans、成年果蝇脑和小鼠视觉皮层连接组均显示两类对齐。"
-      ],
-      "caveat_zh": "预印本尚未同行评审；生物连接组为静态观测，对齐的发育起源与因果作用尚未确立。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "full",
-      "full_text_source": "biorxiv_pdf",
-      "full_text_chars": 18000,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_b59b44ba22ecefc6"
+        "i_e1ad9748eee99d6a"
       ]
     },
     {
@@ -855,488 +999,18 @@
       "cluster_item_ids": [
         "i_5c096ceefaa15418"
       ]
-    },
-    {
-      "id": "i_154095a50c06fe65",
-      "hash": "154095a50c06fe651c6b51ae09ae3187137c015d",
-      "title": "Reliable 3-D Head Pose from Multi-View Keypoint Detections",
-      "title_zh": "多视角关键点检测实现可靠三维头部姿态估计",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776288v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-28T13:34:33Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Many problems in computer vision require accurate estimates of the 3-D position and orientation (pose) of a rigid body. In neuroscience, one rigid body of particular importance is the animal's head. Keypoint detection frameworks such as DeepLabCut have made it routine to track pixel coordinates of body parts in videos of freely moving animals, but head pose is typically derived by computing angles between pairs of 3-D keypoint detections. This approach is vulnerable to temporal and geometric inconsistencies in keypoint detections, especially under occlusion, and provides no principled measure of uncertainty. We introduce the Ensemble Iterative Multiplicative Extended Kalman Smoother (EiMEKS), which estimates 6-degrees of freedom rigid-body pose directly from multi-view 2-D keypoint detections by explicitly modeling rigid-body dynamics. Applied to head pose on the Rat 7M dataset, EiMEKS matched or exceeded existing pipelines with six cameras, outperformed them as cameras were removed, and an uncertainty metric based on the posterior covariance correctly identified accurate estimates. In separate datasets with two cameras, EiMEKS was also the most accurate method under frequent occlusions, benefited from head-mounted accelerometer measurements, and extended to anatomical keypoints in an unimplanted animal. A Python implementation is provided for integration into existing tracking pipelines.",
-      "summary_zh": "提出 EiMEKS（Ensemble Iterative Multiplicative Extended Kalman Smoother），从多视角关键点检测估计自由活动动物的三维头部位置与朝向。作者指出基于关键点对夹角的角度计算易受遮挡与几何不一致影响，且无不确定性度量。",
-      "why_it_matters": "为自由活动动物的头部姿态追踪提供带不确定性估计的平滑方法，可接入DeepLabCut类流程",
-      "push_title": "EiMEKS三维头姿估计",
-      "push_body": "从多视角关键点检测稳健估计动物三维头部姿态",
-      "category": "ai_neuro",
-      "item_type": "tool",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "面向行为神经科学常用的关键点追踪流程，提供更稳健且带不确定性的头姿估计工具",
-      "relevant": true,
-      "tags": [
-        "DeepLabCut",
-        "行为追踪",
-        "姿态估计",
-        "工具"
-      ],
-      "cluster_key": "head-pose-eimeks-tracking",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "开源神经工具",
-        "神经科学"
-      ],
-      "overview_zh": "加州理工学院团队提出 EiMEKS（Ensemble Iterative Multiplicative Extended Kalman Smoother），直接从多视角 2D 关键点检测估计自由活动动物的 6 自由度头部位置与朝向，不再依赖关键点两两夹角或 Kabsch 对齐。它把头部姿态作为隐状态，用单位四元数与局部误差状态建模（MEKF 框架），并加入迭代线性化与 RTS 平滑，把刚性头部几何写入观测模型；同时用多个独立训练网络的预测方差作为测量噪声，并可选地融合头戴加速度计的重力方向信息；另提供单网络的 iMEKS 版本以节省算力。在公开 Rat 7M 数据集（5 只大鼠、7 段录像、共 10.6 小时、六相机、动作捕捉提供真值、DeepLabCut 五网络 ResNet-50 集成）上，六相机时多数方法误差相近，EKS 管线误差最大；关键是 EiMEKS/iMEKS 额外输出置信分数，其 ROC AUC 分别为 0.911 与 0.908，在方法间分歧的帧上 EiMEKS 系列显著更准。减少相机数量时 EiMEKS 的姿态与位置误差低于 Anipose、EKS、mvEKS；在两相机且遮挡频繁的数据集中，集成版本最准确，加入加速度计进一步改善，并在一只未植入标记、仅用解剖关键点的大鼠上验证了无标记场景的可用性。作者提供 Python 实现，可直接用于现有 DeepLabCut/SLEAP 追踪流程的后处理。",
-      "key_points": [
-        "从多视角 2D 关键点直接估计 6 自由度头部姿态，并内建刚性头部几何",
-        "基于四元数误差状态的 MEKF + RTS 平滑，用网络集成方差估计测量噪声",
-        "Rat 7M 六相机数据上置信分数 ROC AUC≈0.91，可用于筛选不可靠帧",
-        "各方法预测不一致的帧上误差更低；相机减少、遮挡频繁时优势更明显",
-        "可融合头戴加速度计，并支持未植入动物的纯解剖关键点估计"
-      ],
-      "caveat_zh": "该工作为 bioRxiv 预印本、尚未经同行评审，节选材料中的方法对比与统计细节不完整。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "full",
-      "full_text_source": "biorxiv_pdf",
-      "full_text_chars": 18000,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Reliable 3-D Head Pose from Multi-View Keypoint Detections",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776288v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_154095a50c06fe65"
-      ]
-    },
-    {
-      "id": "i_3e14af45a4ed3f66",
-      "hash": "3e14af45a4ed3f6645e56212667d0530477dc6f1",
-      "title": "Structural hubs for diagnosis, peripheral regions for recovery: differentiable whole-brain modeling in Alzheimer's disease",
-      "title_zh": "可微分全脑模型解析AD诊断枢纽与恢复区",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.775798v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Non-invasive brain stimulation holds promise for Alzheimer's disease, but whether the most affected regions are also the best places to intervene remains unknown. Whole-brain models could address this question but typically average away differences between regions and individuals. Here, we used gradient-based optimization to fit these models to each individual's static and dynamic functional connectivity. In healthy young adults, the resulting models outperformed group-level and homogeneous ones, including on held-out data, and encoded cognitive state. Across the clinical spectrum of Alzheimer's disease, model parameters distinguished patients from controls and tracked cognitive decline, most strongly in highly connected hubs. The gradients also identified in silico perturbations that brought patients' simulated dynamics closer to individual healthy controls, outperforming random and disease-directed alternatives. These perturbations drew their leverage from weakly connected regions rather than from the hubs most altered by the disease. We propose these regions as candidate stimulation targets for interventional validation.",
-      "summary_zh": "研究用梯度优化将全脑模型拟合到个体静息态与动态功能连接，在健康青年中优于群组和均质模型，并在留出数据上泛化。在AD临床谱系中，模型参数可区分患者与对照，并追踪认知下降。",
-      "why_it_matters": "个体化全脑模型或可指导AD脑刺激靶点选择与疗效评估。",
-      "push_title": "个体化全脑模型追踪AD",
-      "push_body": "梯度优化拟合个体功能连接，模型参数可区分AD患者并追踪认知下降。",
-      "category": "ai_neuro",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "个体化可微分全脑模型用于AD，方法可复用但影响仍限于计算神经影像子方向",
-      "relevant": true,
-      "tags": [
-        "全脑模型",
-        "阿尔茨海默病",
-        "功能连接",
-        "脑刺激"
-      ],
-      "cluster_key": "whole-brain-model-alzheimer",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经环路",
-        "脑区",
-        "解码/编码"
-      ],
-      "overview_zh": "该预印本针对“AD 中受损最重的脑区是否就是最佳刺激靶点”这一问题，用基于梯度的优化把全脑模型逐个拟合到个体静息态静态与动态功能连接上。在健康青年中，个体化模型优于群组水平模型和均质模型，并在留出数据上保持泛化，且能编码认知状态。在 AD 临床谱系中，模型参数可区分患者与对照并追踪认知下降，这种区分能力在高度连接的枢纽区最强。梯度还用于生成“计算机内扰动”，把患者的模拟动力学推向其个体健康对照，效果优于随机扰动和疾病导向扰动；但这些扰动的杠杆来自弱连接区域，而非受疾病改变最大的枢纽区。作者据此提议将弱连接区作为待干预验证的候选刺激靶点。",
-      "key_points": [
-        "用梯度优化把全脑模型拟合到个体静态与动态功能连接",
-        "健康青年中个体化模型优于群组与均质模型，并可泛化到留出数据",
-        "AD 谱系中模型参数区分患者与对照、追踪认知下降，枢纽区最强",
-        "计算机内扰动效果优于随机与疾病导向方案，杠杆来自弱连接区",
-        "作者提出弱连接区为候选脑刺激靶点，尚待干预验证"
-      ],
-      "caveat_zh": "仅基于摘要，样本量、数据集与统计细节未见，扰动结果为模拟推断，需实际干预验证。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1141,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Structural hubs for diagnosis, peripheral regions for recovery: differentiable whole-brain modeling in Alzheimer's disease",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.775798v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_3e14af45a4ed3f66"
-      ]
-    },
-    {
-      "id": "i_60b875ac38fb0f52",
-      "hash": "60b875ac38fb0f5278706abd556a384e77b50cf0",
-      "title": "Decoding Hand Movements from Low-Channel Stereo EEG Coupled with Forearm EMG",
-      "title_zh": "低通道立体EEG联合EMG解码手部运动",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774784v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "",
-      "summary_zh": "题目显示作者尝试用低通道数立体EEG（sEEG）联合前臂EMG信号解码手部运动。输入仅提供标题，摘要信息有限，具体通道数、被试数量与解码性能未知。",
-      "why_it_matters": "探索少通道颅内信号加外周EMG的手部解码路径，可能降低BCI植入负担。",
-      "push_title": "低通道sEEG+EMG解码手部",
-      "push_body": "立体EEG联合前臂EMG用于手部运动解码，摘要信息有限",
-      "category": "ai_neuro",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "探索少通道立体EEG结合前臂EMG的手部运动解码，可能降低侵入式BCI的通道需求",
-      "relevant": true,
-      "tags": [
-        "sEEG",
-        "脑机接口",
-        "运动解码",
-        "EMG"
-      ],
-      "cluster_key": "seeg-emg-hand-decoding",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "脑成像/脑电",
-        "脑电/睡眠节律",
-        "解码/编码"
-      ],
-      "overview_zh": "材料仅提供标题与一句话摘要，信息有限：标题为《Decoding Hand Movements from Low-Channel Stereo EEG Coupled with Forearm EMG》，指向用低通道数立体脑电（sEEG）联合前臂肌电（EMG）解码手部运动。标题暗示其思路是以较少颅内电极通道并借助外周肌电信息，替代高通道密度侵入式记录。但具体通道数、植入部位、被试数量、任务范式以及解码性能均未在材料中出现，无法据此判断该方法相对纯 sEEG 或纯 EMG 方案的实际增益。",
-      "key_points": [
-        "标题指向低通道 sEEG 联合前臂 EMG 解码手部运动",
-        "材料未给出电极通道数与植入脑区",
-        "被试数量与运动任务类型未知",
-        "未见解码准确率或在线控制结果"
-      ],
-      "caveat_zh": "仅提供标题与一句话摘要，缺少通道数、样本量与解码性能等关键数据，无法评估有效性。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 73,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Decoding Hand Movements from Low-Channel Stereo EEG Coupled with Forearm EMG",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774784v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_60b875ac38fb0f52"
-      ]
-    },
-    {
-      "id": "i_871b7578efda3a28",
-      "hash": "871b7578efda3a28e5e5456221b9992ce875d251",
-      "title": "Postnatal TBL1XR1 gene replacement improves social interaction and sleep in mice and reveals candidate EEG biomarkers",
-      "title_zh": "TBL1XR1基因替代改善小鼠社交与睡眠",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776241v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Pathogenic variants in TBL1XR1 cause a neurodevelopmental disorder characterized by developmental delay and intellectual disability. We tested whether postnatal gene replacement could ameliorate the effects of TBL1XR1 haploinsufficiency in mice. Mice heterozygous for a deletion of Tbl1xr1 exon 5 retained social preference but engaged less in direct social interaction than wild type littermates. Intravenous delivery of human TBL1XR1 via a BBB crossing adeno associated virus vector on postnatal day 28 increased interaction time with familiar and unfamiliar partners. Heterozygous mice also showed excessive wakefulness during the light phase. Gene replacement treatment reduced light phase wakefulness by approximately 17 percentage points and partially restored both nonrapid eye movement and rapid eye movement sleep. Parvalbumin positive cell density was reduced in five of 18 cortical regions in heterozygous mice. Gene replacement increased this density in all five regions and two others. Treatment also reduced excess gamma power during quiet wakefulness and social interaction. These findings support postnatal TBL1XR1 gene replacement in mice and identify resting gamma power as a candidate pharmacodynamic biomarker measurable.",
-      "summary_zh": "Tbl1xr1第5外显子缺失杂合小鼠保留社交偏好但直接互动减少，且光期过度觉醒。出生后第28天静脉注射跨血脑屏障AAV递送人TBL1XR1后，与熟悉及陌生同伴的互动时间增加、光期觉醒减少；研究并提出候选EEG生物标志物。",
-      "why_it_matters": "把基因替代治疗与睡眠-觉醒表型及EEG标志物结合，提供可随访的读出指标。",
-      "push_title": "TBL1XR1替代改善睡眠表型",
-      "push_body": "AAV基因替代改善小鼠社交互动与光期觉醒，并提出EEG候选标志物",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "小鼠TBL1XR1出生后基因替代改善社交与光期觉醒并提出EEG候选标志物，属治疗性探索",
-      "relevant": true,
-      "tags": [
-        "TBL1XR1",
-        "基因治疗",
-        "睡眠",
-        "EEG",
-        "小鼠"
-      ],
-      "cluster_key": "tbl1xr1-gene-replacement",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "睡眠",
-        "脑区",
-        "脑成像/脑电",
-        "脑电/睡眠节律"
-      ],
-      "overview_zh": "研究用Tbl1xr1第5外显子缺失杂合小鼠模拟TBL1XR1单倍剂量不足，评估出生后基因替代能否改善社交与睡眠表型。杂合小鼠保留社交偏好，但与野生型同窝鼠相比直接社交互动减少，并出现光期觉醒过多。小鼠在第28天经静脉注射跨血脑屏障AAV递送人TBL1XR1后，与熟悉及陌生同伴的互动时间增加，光期觉醒减少约17个百分点，NREM与REM睡眠部分恢复。杂合小鼠18个皮层区域中有5个区域PV阳性细胞密度下降，治疗使这5个区域及另外2个区域的密度升高；治疗还降低安静觉醒和社交互动时过高的gamma功率，提示静息gamma功率可作为可测量的候选药效学标志物。",
-      "key_points": [
-        "Tbl1xr1第5外显子缺失杂合小鼠直接社交互动减少、光期觉醒过多",
-        "出生后第28天静脉注射跨血脑屏障AAV递送人TBL1XR1",
-        "治疗使与熟悉及陌生同伴互动增加，光期觉醒减少约17个百分点",
-        "治疗部分恢复NREM与REM睡眠，并提高5个及另外2个皮层区PV阳性细胞密度",
-        "治疗降低安静觉醒和社交互动时过高gamma功率，提出候选EEG药效学标志物"
-      ],
-      "caveat_zh": "材料仅提供摘要，未含样本量、统计细节、长期安全性与行为学效应量。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1241,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Postnatal TBL1XR1 gene replacement improves social interaction and sleep in mice and reveals candidate EEG biomarkers",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776241v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_871b7578efda3a28"
-      ]
-    },
-    {
-      "id": "i_98f0e3ef63b3c366",
-      "hash": "98f0e3ef63b3c3666d435ecaff2618971e0107f4",
-      "title": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices",
-      "title_zh": "ConnInfPy：连接矩阵置换检验框架",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777090v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Group-level inference on fMRI-based human brain functional connectomes tests thousands of correlated edges, where true effects may be focal, connected, or aligned with functional systems. Choosing among edge-, component- and block-level methods, or checking sensitivity across them, often requires separate tools. ConnInfPy is an open-source Python package that combines these methods in one framework. It supports general linear models with nuisance covariates, Freedman-Lane permutation, and optional ComBat site harmonization. Implemented methods include edge-wise correction, the Network-Based Statistic (NBS), constrained NBS, and exact piecewise Threshold-Free Network-Based Statistics (TFNBS) with its two block-prior variants. ConnInfPy projects results onto the Human Brainnetome Atlas and optional morphological templates, generating connectograms and BrainNet Viewer exports. The shared calculations were consistent with MATLAB NBS, Permutation Analysis of Linear Models (PALM), and neuroCombat within expected numerical and sampling error. In complete-null simulations, the rejection rate did not exceed 0.05 after adjustment. Across ten simulated topologies, recovery and localization depended on the underlying effect pattern and none of the methods showed complete superiority. Compiled exact integration and parallel execution keep permutation inference fast. Even the slowest method, a covariate-adjusted TFNBS GLM on 400 regions and 60 participants, completed 5000 permutations in under a minute on a 18-core workstation. Real multi-site and paired resting-state analyses illustrate model selection, sensitivity checks, and anatomical reporting.",
-      "summary_zh": "ConnInfPy是开源Python包，把fMRI功能连接组的组水平推断集中在同一框架：支持含协变量的一般线性模型、Freedman-Lane置换与可选ComBat站点协调，并实现边级校正、NBS、约束NBS及精确TFNBS。",
-      "why_it_matters": "同一工具内可比较边级、成分级与块级连接组推断，便于做敏感性分析。",
-      "push_title": "连接组置换检验统一框架",
-      "push_body": "ConnInfPy整合NBS、TFNBS与边级校正，支持Freedman-Lane置换",
-      "category": "ai_neuro",
-      "item_type": "tool",
-      "score": 7.0,
-      "impact_score": 6.0,
-      "impact_reason": "将边级、成分级与块级连接组推断整合到一个开源框架，降低方法选择与敏感性分析的工程成本",
-      "relevant": true,
-      "tags": [
-        "开源工具",
-        "功能连接",
-        "置换检验",
-        "NBS"
-      ],
-      "cluster_key": "conninfpy-connectivity-inference",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经环路",
-        "脑区",
-        "脑成像/脑电",
-        "连接组"
-      ],
-      "overview_zh": "ConnInfPy 是开源 Python 包，把 fMRI 功能连接组的组水平推断集中到同一框架：支持带干扰协变量的一般线性模型、Freedman-Lane 置换与可选 ComBat 站点协调，并实现边级校正、Network-Based Statistic（NBS）、约束 NBS 以及精确分段 Threshold-Free NBS（TFNBS）及其两种块先验变体。摘要称其共享计算与 MATLAB NBS、PALM、neuroCombat 的结果在预期数值与抽样误差内一致，完整零假设模拟中校正后拒绝率不超过 0.05。在十种模拟拓扑下，效应恢复与定位能力取决于效应模式本身，没有哪种方法全面占优，因此工具的价值在于便于做模型选择与敏感性分析。结果可投影到 Human Brainnetome Atlas 及可选形态学模板，输出 connectogram 与 BrainNet Viewer 导出文件；性能上最慢的协变量调整 TFNBS GLM（400 区域、60 名被试、5000 次置换）在 18 核工作站上不到一分钟完成。",
-      "key_points": [
-        "开源 Python 包，统一实现边级校正、NBS、约束 NBS 与精确 TFNBS",
-        "支持带干扰协变量的 GLM、Freedman-Lane 置换与可选 ComBat 协调",
-        "共享计算与 MATLAB NBS、PALM、neuroCombat 结果一致",
-        "零假设模拟校正后拒绝率≤0.05，十种拓扑下无单一方法全面占优",
-        "400 区域、60 被试的 TFNBS 做 5000 次置换在 18 核下<1 分钟"
-      ],
-      "caveat_zh": "仅有摘要，代码成熟度、文档与真实多站点数据的定量结果未提供。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1663,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "ConnInfPy: a Python framework for permutation-based statistical inference on brain-connectivity matrices",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777090v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_98f0e3ef63b3c366"
-      ]
-    },
-    {
-      "id": "i_b4c7eb4a8c090c70",
-      "hash": "b4c7eb4a8c090c70457de881701decebc75b1013",
-      "title": "Unified neural attractor network for integrating position and orientation",
-      "title_zh": "统一吸引子网络整合位置与朝向",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776432v1?rss=1",
-      "published_at": "2026-12-28T00:00:00Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Place cells and head-direction cells of the brain encode an animal's position and heading. Path integration updates both by accumulating self-motion cues. Self-motion is sensed in an egocentric (body-fixed) frame, but the map it updates is allocentric (world-fixed), so the update requires each movement to be transformed using the current heading. Most continuous attractor models hold position and heading in separate networks and perform this transformation outside its recurrent connections. Yet conjunctive cells in medial entorhinal cortex and parasubiculum are tuned jointly to both, and what such a joint code offers is not well understood. Here we introduce LieCAN, a putative continuous attractor network on the joint pose. It is defined on the special Euclidean group SE(2), the native structure of planar poses. This gives a natural way to perform the egocentric-to-allocentric transformation within the recurrent connections of one network: each neuron's connection offset rotates with its own heading, so body-frame velocity moves the activity bump in the correct world direction. We show LieCAN forms a stable bump, holds position and heading without external input, and path integrates with accuracy comparable to a decoupled network of separate position and heading attractors. Because position and heading share one attractor, a single path integration gain, which sets bump movement per unit velocity, scales both together. The two therefore recalibrate together, as reported for place and head-direction cells, whereas a decoupled network's weakly coupled gains drift apart under noise. Position and heading are also coupled in their uncertainty, since heading noise during forward movement bends the distribution of endpoints into a curved, 'banana' shape. Since LieCAN's connectivity is defined on SE(2), its bump can encode this uncertainty in its shape. LieCAN can thus integrate egocentric velocity, show coupled recalibration, and represent uncertainty in pose.",
-      "summary_zh": "作者提出LieCAN，一个在连续吸引子网络中同时整合位置与朝向的模型，将自体中心自我运动信号到世界坐标的变换放进循环连接内部。该模型对应内侧内嗅皮层与旁下托的联合调谐细胞，并讨论联合编码的计算优势。",
-      "why_it_matters": "把路径整合的坐标变换纳入吸引子循环连接，为联合位置-朝向编码提供可检验模型。",
-      "push_title": "位置与朝向的联合吸引子模型",
-      "push_body": "LieCAN将自我运动坐标变换放入吸引子循环连接",
-      "category": "ai_neuro",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 6.0,
-      "impact_reason": "提出同时编码位置与朝向的连续吸引子模型LieCAN，把坐标变换纳入循环连接，改变路径整合建模方式",
-      "relevant": true,
-      "tags": [
-        "路径整合",
-        "位置细胞",
-        "头朝向细胞",
-        "连续吸引子"
-      ],
-      "cluster_key": "path-integration-attractor",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经元",
-        "神经环路",
-        "脑区",
-        "解码/编码"
-      ],
-      "overview_zh": "位置细胞和头朝向细胞分别编码动物的位置与朝向，路径整合依靠累积自我运动信号同时更新二者；但自我运动在身体坐标系中感知，而被更新的地图是世界坐标系，因此每次移动都需要用当前朝向做坐标变换。多数连续吸引子模型把位置与朝向放在两个独立网络中，并在循环连接之外完成这一变换。作者提出 LieCAN，把该模型定义在平面姿态的固有结构——特殊欧几里得群 SE(2) 上，构成位置与朝向的联合连续吸引子网络：每个神经元的连接偏移随其自身朝向旋转，于是身体坐标系下的速度能把活动包推向正确的世界方向，坐标变换因此内嵌于循环连接之中。模型可形成稳定活动包，在没有外部输入时保持位置与朝向，且路径整合精度与解耦的位置、头朝向吸引子网络相当。由于位置与朝向共享同一吸引子，单一路径整合增益（单位速度对应的活动包移动量）会同时缩放两者，使二者一起重校准，这与位置细胞和头朝向细胞联合重校准的报道一致；而在解耦网络中，两者弱耦合的增益在噪声下会彼此漂移。朝向噪声还会使前向运动的终点分布弯成“香蕉”形，LieCAN 的 SE(2) 连接可让活动包形状编码这种姿态不确定性。",
-      "key_points": [
-        "提出 LieCAN：定义在 SE(2) 上的位置-朝向联合连续吸引子网络",
-        "连接偏移随神经元自身朝向旋转，循环连接内完成自我中心到世界坐标变换",
-        "可形成稳定活动包，路径整合精度与分离的位置、头朝向吸引子网络相当",
-        "单一整合增益同时缩放位置与朝向，使二者耦合重校准，解耦网络增益在噪声下漂移",
-        "朝向噪声使前向运动终点呈“香蕉”形分布，活动包形状可编码姿态不确定性"
-      ],
-      "caveat_zh": "仅基于预印本摘要，缺少网络规模、仿真参数与定量对比数据，模型仍需实验检验。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1987,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Unified neural attractor network for integrating position and orientation",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776432v1?rss=1",
-          "published_at": "2026-12-28T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_b4c7eb4a8c090c70"
-      ]
     }
   ],
   "clusters": [
     {
-      "cluster_key": "evoked-kcomplex-nrem-experience",
-      "representative_id": "i_3b0b354268449619",
+      "cluster_key": "eeg-filtercheck-sub-hertz-and-phase-response-shortcuts",
+      "representative_id": "i_40c49500752e2085",
       "item_ids": [
-        "i_3b0b354268449619"
+        "i_40c49500752e2085"
       ],
       "size": 1,
       "source_count": 1,
-      "score": 8.0
-    },
-    {
-      "cluster_key": "feedforward-alignment-connectome",
-      "representative_id": "i_b59b44ba22ecefc6",
-      "item_ids": [
-        "i_b59b44ba22ecefc6"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.0
-    },
-    {
-      "cluster_key": "intermittent-working-memory-coding",
-      "representative_id": "i_ab3325846a6dab42",
-      "item_ids": [
-        "i_ab3325846a6dab42"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.0
-    },
-    {
-      "cluster_key": "orexin-sleep-memory-sex",
-      "representative_id": "i_892c93991f9095f4",
-      "item_ids": [
-        "i_892c93991f9095f4"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 8.0
+      "score": 8.9
     },
     {
       "cluster_key": "tribe-v2-eeg-validation",
@@ -1349,14 +1023,24 @@
       "score": 8.0
     },
     {
-      "cluster_key": "conninfpy-connectivity-inference",
-      "representative_id": "i_98f0e3ef63b3c366",
+      "cluster_key": "ephaptic-coupling-can-change-neural-gain-in-the",
+      "representative_id": "i_eaed7eb6b40ac99b",
       "item_ids": [
-        "i_98f0e3ef63b3c366"
+        "i_eaed7eb6b40ac99b"
       ],
       "size": 1,
       "source_count": 1,
-      "score": 7.0
+      "score": 7.5
+    },
+    {
+      "cluster_key": "lens-edge-set-enrichment-and-leading-edge-localization",
+      "representative_id": "i_d999c8ca2c4c7047",
+      "item_ids": [
+        "i_d999c8ca2c4c7047"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.5
     },
     {
       "cluster_key": "cortical-travelling-waves",
@@ -1369,10 +1053,10 @@
       "score": 7.0
     },
     {
-      "cluster_key": "head-pose-eimeks-tracking",
-      "representative_id": "i_154095a50c06fe65",
+      "cluster_key": "eegpal-a-new-user-friendly-graphical-interface-to",
+      "representative_id": "i_4c619c254ab121dc",
       "item_ids": [
-        "i_154095a50c06fe65"
+        "i_4c619c254ab121dc"
       ],
       "size": 1,
       "source_count": 1,
@@ -1409,10 +1093,20 @@
       "score": 7.0
     },
     {
-      "cluster_key": "path-integration-attractor",
-      "representative_id": "i_b4c7eb4a8c090c70",
+      "cluster_key": "per2-gsk3beta-circadian-mood",
+      "representative_id": "i_23941d42f4872f6a",
       "item_ids": [
-        "i_b4c7eb4a8c090c70"
+        "i_23941d42f4872f6a"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 7.0
+    },
+    {
+      "cluster_key": "predicting-pre-surgical-electrocorticography-from-non-invasive-electroencephalog",
+      "representative_id": "i_e1ad9748eee99d6a",
+      "item_ids": [
+        "i_e1ad9748eee99d6a"
       ],
       "size": 1,
       "source_count": 1,
@@ -1437,36 +1131,6 @@
       "size": 1,
       "source_count": 1,
       "score": 7.0
-    },
-    {
-      "cluster_key": "seeg-emg-hand-decoding",
-      "representative_id": "i_60b875ac38fb0f52",
-      "item_ids": [
-        "i_60b875ac38fb0f52"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "tbl1xr1-gene-replacement",
-      "representative_id": "i_871b7578efda3a28",
-      "item_ids": [
-        "i_871b7578efda3a28"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "whole-brain-model-alzheimer",
-      "representative_id": "i_3e14af45a4ed3f66",
-      "item_ids": [
-        "i_3e14af45a4ed3f66"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
     }
   ],
   "stats": {
@@ -1476,12 +1140,12 @@
     "sources_ok": 17,
     "sources_failed": 2,
     "sources_skipped": 0,
-    "fetched_raw": 243,
-    "normalized": 208,
-    "after_window": 51,
-    "deduped": 51,
+    "fetched_raw": 241,
+    "normalized": 206,
+    "after_window": 61,
+    "deduped": 61,
     "removed_duplicates": 0,
-    "new_scored": 45,
+    "new_scored": 47,
     "selected_new": 6,
     "daily_quota": {
       "minimum": 3,
@@ -1491,11 +1155,11 @@
       "capped": 0,
       "shortfall": 0
     },
-    "dropped_new": 39,
-    "selected_pool": 17,
-    "clusters": 17,
-    "items": 17,
-    "scoring": "llm",
+    "dropped_new": 41,
+    "selected_pool": 13,
+    "clusters": 13,
+    "items": 13,
+    "scoring": "mixed",
     "errors": [
       "reddit-neuroscience: HTTPError: HTTP Error 404: Not Found",
       "reddit-bci: HTTPError: HTTP Error 429: Too Many Requests"
@@ -1504,21 +1168,20 @@
       "configured": true,
       "model": "deepseek-flash",
       "base_url": "https://api.deepseek.com/v1",
-      "errors": []
+      "errors": [
+        "batch 1/2: LLM content is not valid JSON: '{\"items\":[{\"id\":\"i_fa1b6b0c9632f3a3\",\"relevant\":true,\"score\":7,\"impact_score\":6,\"impact_reason\":\"面向自由活动小鼠的通用负重记录平台，解决头载限制，可被多个实验室复用，影响集中在在体记录方法层面\",\"category\":\"sleep_anesthesia\",\"item_type\":\"tool\",\"tit'"
+      ]
     },
     "overview": {
-      "llm": 17,
+      "llm": 13,
       "rule": 0,
       "errors": []
     },
     "fulltext": {
       "fetched": 6,
-      "full": 0,
-      "abstract": 6,
-      "errors": [
-        "biorxiv_pdf: HTTPError: HTTP Error 429: Too Many Requests",
-        "html: HTTPError: HTTP Error 429: Too Many Requests"
-      ]
+      "full": 6,
+      "abstract": 0,
+      "errors": []
     }
   }
 }
