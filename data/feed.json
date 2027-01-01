@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-31T02:00:34Z",
+  "generated_at": "2027-01-01T02:19:03Z",
   "version": 1,
   "mode": "live",
   "scoring": "mixed",
   "window_days": 3,
   "overview": {
     "title": "DNDLab · 睡眠与神经 AI 资讯",
-    "date": "2026-12-31",
-    "summary": "过去 3 天共收录 13 条：睡眠与麻醉 8 条，AI + 神经 4 条，交叉 1 条。",
-    "total": 13,
+    "date": "2027-01-01",
+    "summary": "过去 3 天共收录 11 条：睡眠与麻醉 3 条，AI + 神经 7 条，交叉 1 条。",
+    "total": 11,
     "counts": {
-      "sleep_anesthesia": 8,
-      "ai_neuro": 4,
+      "sleep_anesthesia": 3,
+      "ai_neuro": 7,
       "both": 1
     },
     "top_tags": [
       "脑电/睡眠节律",
       "脑成像/脑电",
       "脑区",
+      "连接组",
       "电生理",
-      "fMRI",
       "睡眠",
       "脑机接口",
       "机器学习"
     ],
     "headline_ids": [
       "i_40c49500752e2085",
-      "i_69650c72037ba1a4",
-      "i_d999c8ca2c4c7047"
+      "i_420117f25e240f85",
+      "i_8275d1c695908aee"
     ]
   },
   "items": [
@@ -109,13 +109,13 @@
       ]
     },
     {
-      "id": "i_69650c72037ba1a4",
-      "hash": "69650c72037ba1a4df8a12c643cd5e7b05ef3ddc",
-      "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-      "title_zh": "TRIBE v2模拟皮层动态与EEG吻合",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
+      "id": "i_420117f25e240f85",
+      "hash": "420117f25e240f8570606406a4ce81ee5fda9dd8",
+      "title": "Population brain anatomy from heterogeneous imaging",
+      "title_zh": "InstantSurfer：异质临床MRI群体脑解剖",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
+      "published_at": "2026-12-31T00:00:00Z",
+      "fetched_at": "2027-01-01T02:19:03Z",
       "date_inferred": false,
       "source": {
         "id": "biorxiv-neuroscience",
@@ -124,52 +124,45 @@
         "tier": "T1",
         "homepage": "https://www.biorxiv.org/"
       },
-      "summary_original": "Machines have long been judged by whether their behavior passes for human; we ask a related question of the brain activity simulated by an artificial intelligence (AI) model. A new class of multimodal foundation models has been trained to predict functional magnetic resonance imaging (fMRI) responses to complex audiovisual stimuli (e.g., movie trailers), which could rapidly advance neuroscience studies if validated across measurement modalities. We tested whether one such model, the second version of Meta's TRImodal Brain Encoder (TRIBE), simulates stimulus-linked cortical dynamics that converge with independently measured electroencephalography (EEG). Across two independent studies, 40 participants contributed EEG data for 10 movie trailers in Study 1, and 29 different participants contributed EEG data for eight trailers in Study 2. Visual, acoustic, and speech-derived stimulus features were aligned with TRIBE and EEG on 2,152 validated 1-s windows and evaluated using predefined stimulus-neural mappings. The clearest convergence involved visual motion: TRIBE motion-visual activity was negatively associated with occipital beta in 17 of 18 trailers (pooled r = -.215) and remained associated with occipital beta after controlling for motion energy ({beta} = -.194; {Delta}R2 = .052). Frame-to-frame visual change also tracked early visual TRIBE responses and occipital theta activity, whereas predefined acoustic and speech-related pathways showed mixed, null, or methodologically qualified results. These findings provide evidence of selective cross-modal convergence between in silico cortical dynamics and empirical human EEG that cannot be reduced entirely to measured low-level visual properties. The results do not establish causal mediation, physiological equivalence between fMRI and EEG, or held-out predictive performance. Nonetheless, this work examines human-AI interaction at the neural level and offers one approach to gauging how far AI is from matching, let alone sur",
-      "summary_zh": "预印本检验Meta多模态脑编码模型TRIBE v2所模拟的刺激相关皮层动态是否与独立测得的EEG一致。在两项独立研究、40名参与者的自然视听观看数据中，模拟动态与在体EEG选择性收敛，为跨测量模态验证脑编码模型提供做法。",
-      "why_it_matters": "为脑编码模型提供跨模态独立验证，支撑其作为神经科学工具使用",
-      "push_title": "TRIBE v2 与EEG收敛",
-      "push_body": "Meta多模态脑编码模型模拟的皮层动态与独立EEG选择性吻合",
+      "summary_original": "Population studies of brain MRI largely rely on high-resolution research acquisitions, leaving vast numbers of clinical scans in hospital archives untapped because analysis methods cannot handle their variability in contrast, resolution, and coverage. We present InstantSurfer, an open-source deep learning framework that estimates cortical surfaces, subcortical structures, and their uncertainties from heterogeneous images in three seconds per scan. It analyzes individual scans and fuses them within sessions into uncertainty-weighted volumetric and cortical measurements. Using over 500,000 scans from 75,683 subjects, InstantSurfer charted anatomical patterns across 23 clinical phenotypes. It also recovered aging trajectories, agreed with paired high-resolution scans, and extended morphometry to portable and postmortem MRI. InstantSurfer turns heterogeneous imaging into a global resource for brain anatomy across populations and diseases underrepresented in research cohorts.",
+      "summary_zh": "开源深度学习框架 InstantSurfer 可从对比度、分辨率与覆盖范围各异的临床MRI中，每例约3秒估计皮层表面、皮层下结构及其不确定性，并在同一受试者内做不确定性加权融合。作者用75,683名受试者逾50万次扫描刻画了23种临床表型的解剖模式。",
+      "why_it_matters": "把海量异质临床影像纳入群体脑解剖研究，工具开源可复用",
+      "push_title": "开源框架从临床MRI估算皮层表面",
+      "push_body": "InstantSurfer每例3秒估计皮层表面与不确定性，适用50万扫描",
       "category": "ai_neuro",
-      "item_type": "preprint",
+      "item_type": "tool",
       "score": 8.0,
-      "impact_score": 7.0,
-      "impact_reason": "对多模态脑编码模型做跨模态独立验证，关系此类模型能否用于神经科学推断",
+      "impact_score": 8.0,
+      "impact_reason": "开源框架让数十万异质临床扫描可用于群体脑解剖，可能被广泛采用",
       "relevant": true,
       "tags": [
-        "脑编码模型",
-        "EEG",
-        "fMRI",
-        "NeuroAI"
+        "MRI",
+        "皮层表面",
+        "深度学习",
+        "开源工具"
       ],
-      "cluster_key": "tribe-v2-eeg-validation",
+      "cluster_key": "instantsurfer-heterogeneous-mri",
       "drop_reason": "",
       "scoring": "llm",
       "scorer_model": "deepseek-flash",
       "matched_terms": [
-        "人工智能",
-        "基础模型",
         "机器学习",
-        "神经科学",
-        "脑区",
-        "脑成像/脑电",
-        "脑电/睡眠节律",
-        "解码/编码"
+        "脑区"
       ],
-      "overview_zh": "该预印本检验Meta第二代TRImodal Brain Encoder（TRIBE v2）模拟的刺激相关皮层动态，是否与独立采集的人体EEG收敛。两项独立研究分别纳入40名参与者（10部电影预告片）和29名不同参与者（8部预告片），将视觉、声音和语音特征与TRIBE及EEG在2152个经验证的1秒窗口上对齐，并按预设的刺激-神经映射评估。最清晰的收敛出现在视觉运动：TRIBE运动-视觉活动与枕区beta负相关，在18部预告片中的17部成立（合并r=-0.215），控制运动能量后仍相关（β=-0.194，ΔR²=0.052）；逐帧视觉变化则与早期视觉TRIBE反应和枕区theta相关。声学与语音通路结果呈混杂、零效应或受方法学限制。作者强调，结果不能推断因果中介、fMRI与EEG的生理等价或留出预测性能。",
+      "overview_zh": "临床归档的常规 MRI 因对比度、分辨率与扫描覆盖范围差异极大，长期难以纳入群体脑解剖研究。为此，作者发布开源深度学习框架 InstantSurfer：它从异质图像中估计皮层表面、皮层下结构及其不确定性，单次扫描约需 3 秒；既分析单次扫描，也在同一 session 内按不确定性加权融合为体积测量与皮层测量。作者用 75,683 名受试者的逾 50 万次扫描，刻画了 23 种临床表型下的解剖模式，同时复现了衰老轨迹，并在配对高分辨率扫描上取得一致结果；还延伸到便携式与离体（postmortem）MRI。其意义在于把原本被丢弃的医院常规影像变成可计算的群体资源，覆盖研究队列中代表性不足的人群与疾病。",
       "key_points": [
-        "检验TRIBE v2模拟皮层动态与独立EEG的跨模态收敛",
-        "两项独立研究共69名参与者、18部电影预告片",
-        "分析覆盖2152个经验证的1秒刺激-神经窗口",
-        "运动-视觉活动与枕区beta负相关，17/18部预告片成立（r=-0.215）",
-        "控制运动能量后相关仍存（β=-0.194，ΔR²=0.052）"
+        "开源框架，单次扫描约 3 秒估计皮层表面、皮层下结构与不确定性",
+        "同一 session 内多次扫描可按不确定性加权融合成体积与皮层指标",
+        "基于 75,683 名受试者、逾 50 万次扫描刻画 23 种临床表型",
+        "与配对高分辨率扫描结果一致，并可用于便携式与离体 MRI"
       ],
-      "caveat_zh": "预印本且仅有摘要，缺少详细方法、统计与独立复现信息。",
+      "caveat_zh": "提供的文本未给出各表型样本构成、精度指标与临床转化验证细节，结果解读需参考原文。",
       "overview_scoring": "llm",
       "overview_model": "deepseek-flash",
       "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 2000,
+      "full_text_status": "full",
+      "full_text_source": "html",
+      "full_text_chars": 2402,
       "selection_tier": "standard",
       "cluster_size": 1,
       "sources": [
@@ -177,13 +170,235 @@
           "id": "biorxiv-neuroscience",
           "name": "bioRxiv Neuroscience",
           "tier": "T1",
-          "title": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
+          "title": "Population brain anatomy from heterogeneous imaging",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777611v1?rss=1",
+          "published_at": "2026-12-31T00:00:00Z"
         }
       ],
       "cluster_item_ids": [
-        "i_69650c72037ba1a4"
+        "i_420117f25e240f85"
+      ]
+    },
+    {
+      "id": "i_8275d1c695908aee",
+      "hash": "8275d1c695908aee7c5bad2a980bcb1bbed26dac",
+      "title": "Mapping the geometry of neuron function in primary visual cortex using computational barcodes",
+      "title_zh": "用计算条形码刻画V1神经元功能几何",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777369v1?rss=1",
+      "published_at": "2026-12-31T00:00:00Z",
+      "fetched_at": "2027-01-01T02:19:03Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "The visual system processes stimuli using large neural populations spread across many cortical areas, making it difficult to determine the role of any given neuron in such distributed computations. Most descriptions of visual neuron function are based on the concept of feature detection, where a neuron's activity signals the presence of its preferred feature(s). We instead propose basing a description of neuron function directly on the visual computation that it performs, using computational barcoding. This approach leverages the success of large data-driven Deep Neural Networks (DNN) in predicting responses of large populations of neurons to arbitrary stimuli: thus, collectively capturing all their computations. The individual units within the DNN thus can be thought of as a nonlinear computational basis that spans all the computations of a given area, and a given neuron's barcode corresponds to its specific linear weights over this shared basis. Here, we first demonstrate and validate this approach against synthetic data from a simulated V1 spiking network model that provides fully observable ground truth. We find that, with an appropriate choice of metric, barcodes reveal the true functional geometry of the neural population, with the DNN architecture playing a substantial role in shaping this geometry. We then apply this approach on real V1 data, which reveals relationships between neurons relating to computational hierarchy. These results thus demonstrate a more robust, general means to characterize neural function and attach the anatomy and physiology of neurons in the visual cortex to their role in global visual function.",
+      "summary_zh": "作者提出用「计算条形码」描述视觉神经元功能：借助可预测大群体神经响应的深度神经网络，直接刻画单个神经元所执行的视觉计算，而非仅标注其偏好的特征。输入摘要信息有限，未给出具体定量结果。",
+      "why_it_matters": "为视觉皮层群体编码提供不依赖特征检测的功能描述框架",
+      "push_title": "计算条形码刻画V1功能",
+      "push_body": "用DNN预测群体响应，直接描述神经元执行的视觉计算",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 8.0,
+      "impact_score": 7.0,
+      "impact_reason": "提出以DNN预测群体响应为基础的计算条形码框架，改变视觉神经元功能刻画方式",
+      "relevant": true,
+      "tags": [
+        "视觉皮层",
+        "神经编码",
+        "DNN",
+        "计算神经科学"
+      ],
+      "cluster_key": "computational-barcode-v1",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "机器学习",
+        "神经元",
+        "神经数据",
+        "脑区"
+      ],
+      "overview_zh": "视觉神经元功能常被描述为“检测偏好特征”，但难以说明单个神经元在分布式群体计算中的作用。作者提出计算条形码（computational barcoding）框架：先用数据驱动的大规模深度神经网络（DNN）预测任意刺激下的大群体神经响应，把DNN单元视为覆盖该脑区计算的非线性计算基，单个神经元的条形码即其在这组共享基上的线性权重。作者先在具有完全可观测真值的模拟V1脉冲网络数据上验证该方法，发现选用合适度量后，条形码能还原神经元群体的真实功能几何，且DNN架构本身会塑造这一几何结构。随后作者将该方法用于真实V1数据，发现神经元之间存在与计算层级相关的关系。该框架试图把神经元的解剖与生理属性同其在全局视觉功能中的角色对应起来，提供不依赖特征检测的功能描述方式。材料未给出真实数据的样本量、记录技术或具体定量指标。",
+      "key_points": [
+        "用DNN预测大群体神经响应，将DNN单元视为非线性计算基",
+        "单神经元条形码定义为其在共享计算基上的线性权重",
+        "在模拟V1脉冲网络上验证，合适度量可还原真实功能几何",
+        "DNN架构会塑造条形码所揭示的功能几何",
+        "真实V1数据揭示神经元间与计算层级相关的关系"
+      ],
+      "caveat_zh": "bioRxiv预印本；可获取文本未给出真实V1数据样本量、记录技术与定量指标，结论需全文核验。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "html",
+      "full_text_chars": 1845,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Mapping the geometry of neuron function in primary visual cortex using computational barcodes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777369v1?rss=1",
+          "published_at": "2026-12-31T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_8275d1c695908aee"
+      ]
+    },
+    {
+      "id": "i_bedacbb7eb96c85c",
+      "hash": "bedacbb7eb96c85c8d18f6cee580c1c0cca10e22",
+      "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+      "title_zh": "NeuronFlow：连接组体积图像生成与分割",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1?rss=1",
+      "published_at": "2026-12-31T00:00:00Z",
+      "fetched_at": "2027-01-01T02:19:03Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Acquiring synapse-level neural circuits, connectomes, is currently limited by the quality of automated reconstruction methods and the resulting immense cost of manually correcting neuron segmentations of brain microscopy images. We developed a generative image pipeline capable of producing realistic 3D brain data corresponding to segmentations, and used it to synthesize the Neuron Instance Segmentation Benchmark (NISB), featuring simulated ground truth segmentation in various imaging styles for connectomics at scale. We further developed NeuronFlow, a latent transformer trained on generating volumetric images without labels and fine-tuned on existing segmentations of multiple other datasets. With modest compute and without j0126 neuron labels for training, NeuronFlow achieves state-of-the-art neuron reconstruction performance on the real-world j0126 zebra finch benchmark dataset and also generalizes to a completely unseen dataset.",
+      "summary_zh": "开发生成式图像管线，可由分割生成逼真 3D 脑显微数据，并构建模拟真值分割的 Neuron Instance Segmentation Benchmark（NISB）。进一步提出 NeuronFlow 潜空间 transformer，无标签生成体积图像，并在多个已有分割数据集上微调，用于连接组重建。",
+      "why_it_matters": "面向连接组重建瓶颈的生成式图像与分割基准",
+      "push_title": "NeuronFlow连接组分割",
+      "push_body": "生成逼真3D脑图像与NISB基准，微调分割模型",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 8.0,
+      "impact_score": 7.0,
+      "impact_reason": "面向连接组分割瓶颈的生成式基准和模型，若泛化可加速突触级重建",
+      "relevant": true,
+      "tags": [
+        "连接组",
+        "生成模型",
+        "图像分割",
+        "基准"
+      ],
+      "cluster_key": "neuronflow-connectomics-segmentation",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "机器学习",
+        "神经元",
+        "神经环路",
+        "突触",
+        "脑区",
+        "连接组"
+      ],
+      "overview_zh": "连接组突触级重建长期受限于自动分割的质量与随之产生的高昂人工校正成本。作者开发了一套生成式图像管线，可根据分割标签合成逼真的 3D 脑显微数据，并据此构建 Neuron Instance Segmentation Benchmark（NISB），在多种成像风格下提供模拟真值分割，用于大规模连接组基准评测。在此基础上提出 NeuronFlow：一个以无标签方式训练生成体积图像的潜空间 transformer，可再用多个已有数据集的真实分割进行微调。在有限算力、且训练中不使用 j0126 神经元标注的条件下，NeuronFlow 在真实斑胸草雀（zebra finch）j0126 基准上取得最优神经元重建表现，并能泛化到完全未见过的数据集。代码已在 GitHub（StructuralNeurobiologyLab/banis）公开，可用于数据合成、基准测试与迁移式分割。",
+      "key_points": [
+        "生成式管线可由分割标签合成逼真 3D 脑显微图像",
+        "构建 NISB 基准，在多种成像风格下提供模拟真值分割",
+        "NeuronFlow 为潜空间 transformer，无标签训练生成体积图像",
+        "在 j0126 斑胸草雀基准取得最优重建并泛化至未见数据集",
+        "代码开源：github.com/StructuralNeurobiologyLab/banis"
+      ],
+      "caveat_zh": "材料仅提供摘要级内容，缺少样本量、评测指标与基线对比细节；通讯作者任职于 Alphabet 与 ariadne.ai。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "html",
+      "full_text_chars": 1308,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "NeuronFlow: Volumetric image generation and segmentation for connectomics",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777319v1?rss=1",
+          "published_at": "2026-12-31T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_bedacbb7eb96c85c"
+      ]
+    },
+    {
+      "id": "i_db04ed6517a5edc3",
+      "hash": "db04ed6517a5edc3d00b7996e88c616e5e1ef905",
+      "title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex",
+      "title_zh": "毫米级发音斑块中 beta 门控言语产生",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777036v1?rss=1",
+      "published_at": "2026-12-31T00:00:00Z",
+      "fetched_at": "2027-01-01T02:19:03Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Speech is produced by coordinated movements of the lips, tongue, jaw and larynx, controlled from ventral sensorimotor cortex. Recordings from the cortical surface have shown that this cortex is organized somatotopically by articulator, an organization that now supports neuroprostheses that decode attempted speech. Beta oscillations in sensorimotor cortex are thought to maintain the current motor state, and they are suppressed when speech begins. How articulatory information is organized at the scale of millimeters, and how beta relates to it, remain unclear. Here we recorded from human primary motor cortex with a high-density thin-film array while three participants heard and repeated sentences during awake surgery. We show that the place of articulation of spoken consonants can be decoded in all three participants, and that this information forms millimeter-scale patches. In the participant with the strongest decoding, the tongue tip was represented in several separate patches, and manner of articulation formed patches of its own. Pooled across participants, beta was higher while participants attended to the sentence they would repeat, and during speech it fell further on electrodes carrying articulatory information. These findings reveal a millimeter-scale organization of articulation in motor cortex, and suggest that beta acts as a gate over it, sustained while a heard sentence is taken in and released where speech is articulated.",
+      "summary_zh": "研究用高密度薄膜电极阵列记录 3 名被试的人类初级运动皮层，在其听并复述句子时考察毫米尺度发音器官斑块及 beta 活动。标题提示 beta 活动门控言语产生；摘要片段在方法处截断，未给出完整定量结果。",
+      "why_it_matters": "高密度皮层记录揭示言语运动皮层毫米尺度组织，关联言语脑机接口",
+      "push_title": "beta门控言语运动皮层",
+      "push_body": "高密度阵列记录人M1，毫米级发音斑块组织",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 8.0,
+      "impact_score": 7.0,
+      "impact_reason": "毫米尺度人运动皮层记录与 beta 门控，可为言语神经假体提供组织依据",
+      "relevant": true,
+      "tags": [
+        "言语BCI",
+        "初级运动皮层",
+        "beta振荡",
+        "高密度电极"
+      ],
+      "cluster_key": "beta-gating-speech-motor-cortex",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "脑区",
+        "解码/编码"
+      ],
+      "overview_zh": "研究在 3 名因脑病变（2 例胶质瘤、1 例海绵状血管畸形）接受清醒开颅手术的患者中进行，用 1,024 通道、0.4 mm 间距的薄膜电极阵列（Layer 7 Cortical Interface，Precision Neuroscience）覆盖左侧初级运动皮层面部区，令其听句、静默准备 2–3 s 后复述 TIMIT 句子。以高 gamma（70–150 Hz）解码辅音发音部位（唇音 vs 舌冠音），3 名被试均显著，平衡准确率 0.744（P1，484 个辅音 token）、0.578（P2，639 个）和 0.565（P3，738 个），分别来自 60、83、93 句。P1 的时程解码显示信息在声学起始前 100 ms 已高于置换零分布（0.587），起始后 100–200 ms 达峰（0.764）并维持约 500 ms，早于发声说明不是对自身语音的听觉反馈；发音方式（塞音 vs 擦音）仅 P1 可解码（0.700）。P1 电极图上发音部位与方式各自形成毫米级斑块，舌尖出现在多个分离斑块中；跨被试合并后 beta 在听句准备时升高，发声时在携带发音信息的电极上下降更多。作者据此提出 beta 对言语运动皮层起门控作用：听取时维持状态，在具体发音位点释放。但高 gamma 言语响应个体差异明显（P1 853 个中 850 个、P2 全部 890 个电极上升，P3 仅 95/791 且集中于阵列边缘条带）。",
+      "key_points": [
+        "3 名清醒开颅患者，1,024 通道、0.4 mm 间距薄膜阵列覆盖左侧 M1 面部区",
+        "唇音/舌冠音解码平衡准确率 0.744、0.578、0.565，均超置换零分布",
+        "P1 信息在声学起始前 100 ms 已显著，起始后 100–200 ms 达峰 0.764",
+        "P1 中发音部位与发音方式各自形成毫米级斑块，舌尖见于多个分离斑块",
+        "beta 听句准备时升高、发声时在承载发音信息的电极上下降更多"
+      ],
+      "caveat_zh": "预印本未经同行评审；仅 3 名患者，P3 言语响应限于边缘条带，发音方式解码仅在 P1 成立。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "full",
+      "full_text_source": "biorxiv_pdf",
+      "full_text_chars": 18000,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777036v1?rss=1",
+          "published_at": "2026-12-31T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_db04ed6517a5edc3"
       ]
     },
     {
@@ -332,6 +547,78 @@
       ],
       "cluster_item_ids": [
         "i_eaed7eb6b40ac99b"
+      ]
+    },
+    {
+      "id": "i_ffb0a98bd48415eb",
+      "hash": "ffb0a98bd48415ebe886de4bd6d6ee4b75ebb8d0",
+      "title": "Revealing task-relevant communication between brain regions with contrastive communication subspaces",
+      "title_zh": "cCS：提取任务相关脑区通信子空间",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777141v1?rss=1",
+      "published_at": "2026-12-31T00:00:00Z",
+      "fetched_at": "2027-01-01T02:19:03Z",
+      "date_inferred": false,
+      "source": {
+        "id": "biorxiv-neuroscience",
+        "name": "bioRxiv Neuroscience",
+        "kind": "rss",
+        "tier": "T1",
+        "homepage": "https://www.biorxiv.org/"
+      },
+      "summary_original": "Interactions between brain regions are often studied using communication subspaces, which identify low-dimensional activity patterns shared between regions. However, these methods commonly extract large movement-related fluctuations that mask the communication of task-relevant information. Here we describe the contrastive communication subspace (cCS) method, which addresses this problem by comparing a task condition to a baseline condition. cCS extracts the communication subspace with stronger coupling during task than baseline, minimizing the effect of movement-related fluctuations present in both conditions. We first demonstrate that cCS reduces movement contamination in multi-region Neuropixels recordings and recovers task-relevant information masked by a strong common input in a recurrent neural network model. We then apply cCS to published datasets, revealing communication subspaces that carry information about stimulus location in the mouse visual system and reach direction in the primate motor system. Implemented in an open-source Python package, cCS provides a computationally efficient approach to extracting task-relevant communication between brain regions.",
+      "summary_zh": "提出 contrastive communication subspace（cCS）方法，通过比较任务条件与基线条件，提取任务期耦合更强的低维通信子空间，以减少两条件共有的运动相关波动污染。作者称在多脑区神经元记录中验证了 cCS 降低运动污染；摘要片段未给具体定量结果。",
+      "why_it_matters": "为跨脑区通信分析提供可减少运动污染的降维方法",
+      "push_title": "对比通信子空间 cCS",
+      "push_body": "比较任务与基线，滤除运动波动，提取任务相关通信",
+      "category": "ai_neuro",
+      "item_type": "preprint",
+      "score": 7.0,
+      "impact_score": 6.0,
+      "impact_reason": "提出可减少运动污染的跨脑区通信子空间方法，具备方法复用价值",
+      "relevant": true,
+      "tags": [
+        "communication subspace",
+        "跨脑区记录",
+        "降维方法"
+      ],
+      "cluster_key": "contrastive-communication-subspace",
+      "drop_reason": "",
+      "scoring": "llm",
+      "scorer_model": "deepseek-flash",
+      "matched_terms": [
+        "机器学习",
+        "电生理",
+        "脑区"
+      ],
+      "overview_zh": "材料仅提供摘要，信息有限。该预印本针对跨脑区通信子空间分析中常见的运动相关波动掩盖任务信息的问题，提出 contrastive communication subspace（cCS）方法：通过比较任务条件与基线条件，提取任务期耦合更强的低维通信子空间，从而压低两种条件共有的运动波动影响。作者在多脑区 Neuropixels 记录中显示 cCS 可减少运动污染，并在循环神经网络模型中验证它能在存在强共同输入时恢复被掩盖的任务相关信息；随后将其应用于已发表数据集，在小鼠视觉系统得到编码刺激位置的通信子空间、在灵长类运动系统得到编码到达方向的通信子空间。方法以开源 Python 包形式提供，作者强调其计算效率。",
+      "key_points": [
+        "cCS 通过任务与基线条件对比，保留任务期耦合更强的低维子空间",
+        "多脑区 Neuropixels 记录中显示 cCS 减轻运动相关污染",
+        "循环神经网络模型中可从强共同输入下恢复任务信息",
+        "已发表数据中检出小鼠视觉刺激位置与灵长类到达方向信息",
+        "方法以开源 Python 包实现"
+      ],
+      "caveat_zh": "仅基于摘要，缺少样本量、定量结果与对照方法对比细节。",
+      "overview_scoring": "llm",
+      "overview_model": "deepseek-flash",
+      "overview_version": 2,
+      "full_text_status": "abstract",
+      "full_text_source": "summary",
+      "full_text_chars": 1184,
+      "selection_tier": "standard",
+      "cluster_size": 1,
+      "sources": [
+        {
+          "id": "biorxiv-neuroscience",
+          "name": "bioRxiv Neuroscience",
+          "tier": "T1",
+          "title": "Revealing task-relevant communication between brain regions with contrastive communication subspaces",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777141v1?rss=1",
+          "published_at": "2026-12-31T00:00:00Z"
+        }
+      ],
+      "cluster_item_ids": [
+        "i_ffb0a98bd48415eb"
       ]
     },
     {
@@ -551,454 +838,6 @@
       "cluster_item_ids": [
         "i_e1ad9748eee99d6a"
       ]
-    },
-    {
-      "id": "i_0e861c3150fa033d",
-      "hash": "0e861c3150fa033d90f00c4e6a607690c7f18929",
-      "title": "All-optical physiology identifies inhibitory synaptic plasticity that gates rapid place field formation",
-      "title_zh": "全光学解析抑制性可塑性门控快速位置场形成",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776555v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Learning and memory have been associated with changes in excitatory synaptic strength, but whether and how inhibitory synaptic plasticity contributes to rapid information encoding in behaving mammals remains unclear. We combined genetically encoded voltage imaging with targeted optogenetic activation of presynaptic inhibitory neurons and postsynaptic pyramidal neurons to resolve inhibitory synaptic plasticity in behaving mice. Targeted optogenetic activation of individual CA1 pyramidal cells suppressed inhibitory synaptic transmission from cholecystokinin-expressing basket cells (CCKBCs). This suppression was specific to the activated pyramidal cell, was mediated by endocannabinoids, and operated on a seconds-long timescale. Optogenetic activation of CCKBCs truncated plateau potentials and impaired rapid place field formation. Furthermore, this endocannabinoid-mediated plasticity was required for robust rapid place field formation. In a computational model, it enhanced and accelerated synaptic potentiation. These results reveal an inhibitory synaptic mechanism gating behavioral timescale plasticity and establish an all-optical methodology to resolve inhibitory synaptic plasticity in behaving mammals.",
-      "summary_zh": "结合基因编码电压成像与对突触前抑制性神经元、突触后锥体细胞的光遗传靶向激活，在行为小鼠中解析抑制性突触可塑性。靶向激活单个CA1锥体细胞可特异性抑制CCK阳性篮状细胞对它的抑制性传递，该效应由内源性大麻素介导。",
-      "why_it_matters": "展示在行为动物中全光学解析抑制性可塑性的可行路径与空间编码机制",
-      "push_title": "抑制性可塑性门控快速位置场形成",
-      "push_body": "全光学电压成像+光遗传显示CCK篮状细胞抑制减弱门控CA1快速位置场形成。",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 6.0,
-      "impact_reason": "全光学电压成像结合光遗传在行为小鼠解析抑制性可塑性，方法可复用并揭示位置场形成新机制",
-      "relevant": true,
-      "tags": [
-        "海马CA1",
-        "抑制性可塑性",
-        "电压成像",
-        "CCK篮状细胞",
-        "位置场"
-      ],
-      "cluster_key": "inhibitory-plasticity-place-fields",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经元",
-        "突触",
-        "解码/编码",
-        "钙成像"
-      ],
-      "overview_zh": "该研究关注抑制性突触可塑性是否以及如何参与行为哺乳动物的快速信息编码。作者结合基因编码电压成像与对突触前抑制性神经元、突触后锥体细胞的光遗传靶向激活，在行为小鼠中解析抑制性突触可塑性。结果显示，靶向激活单个CA1锥体细胞可抑制CCK阳性篮状细胞（CCKBC）向该细胞的抑制性传递；这种抑制具有细胞特异性，由内源性大麻素介导，并在秒级时间尺度上起作用。光遗传激活CCKBC会截断平台电位、损害快速位置场形成，而该内源性大麻素介导的可塑性对稳健的快速位置场形成是必需的。计算模型中，该机制增强并加速了突触增强。作者据此提出抑制性突触机制门控行为时间尺度可塑性，并建立了在行为哺乳动物中解析抑制性可塑性的全光学方法。",
-      "key_points": [
-        "全光学方法：电压成像结合光遗传靶向，在行为小鼠解析抑制性可塑性",
-        "激活单个CA1锥体细胞抑制CCK篮状细胞对它的抑制性传递",
-        "该抑制具有细胞特异性，由内源性大麻素介导且为秒级时间尺度",
-        "激活CCKBC截断平台电位并损害快速位置场形成",
-        "计算模型显示该可塑性增强并加速突触增强"
-      ],
-      "caveat_zh": "仅基于摘要（预印本），缺样本量、记录与统计细节。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1219,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "All-optical physiology identifies inhibitory synaptic plasticity that gates rapid place field formation",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776555v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_0e861c3150fa033d"
-      ]
-    },
-    {
-      "id": "i_1f9cb6a0272768fa",
-      "hash": "1f9cb6a0272768fa86227e8e4d700b8dfdab5601",
-      "title": "Changes in Hippocampal Activity Precede Spontaneous Central Apnea During Sleep",
-      "title_zh": "海马活动先于睡眠中自发性中枢性呼吸暂停",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776737v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Central sleep apnea reflects a transient loss of respiratory motor output, with the unclear contribution of supramedullary structures to its initiation. One of the potentially involved brain structures, the hippocampus, was the focus of our study. We asked whether hippocampal neuronal and network activity changed in association with spontaneous central apnea during natural sleep, particularly before apnea onset, which would distinguish participation in a network state initiating apneas from a purely downstream response to respiratory arrest. Hippocampal single-unit and multiunit activity, local field potentials (LFP), epidural EEG, nasal airflow, respiratory movements, and eye movements were recorded across multiple sleep-wake cycles in two unanesthetized healthy adult cats. We analyzed 81 spontaneous central apneas, encompassing 247 single neurons and 50 multiunit groups. Firing changes were tested for pre-, during-, and post-apnea versus equal state-matched apnea-free intervals (Wilcoxon signed-rank test, p < 0.05), with within-background nonstationarity controls and FDR correction (Benjamini-Hochberg, q < 0.05); spectral power was analyzed using ordinary least-squares regression with cluster-robust errors and FDR correction. Most apneas occurred during transitions between sleep states, irrespective of whether sleep was deepening or becoming lighter; additional events occurred during rapid eye movement sleep (REM), whereas relatively few occurred during stable slow wave sleep (SWS). Approximately one-third of hippocampal neurons changed firing before cessation of breathing. The summed proportions of neurons classified as responsive during or after apnea were approximately equal to the proportion classified as responsive before apnea; individual neurons could respond during more than one period. Multiunit changes were greatest during apnea and were characterized mainly by reduced population activity. Before apnea, both hippocampal local field potentials and epidura",
-      "summary_zh": "研究检验自然睡眠中自发中枢性呼吸暂停前海马神经元与网络活动是否改变，以区分其网络起始参与与单纯的下游反应。同步记录海马单/多单位活动、LFP、硬膜外EEG、鼻气流、呼吸运动与眼动（摘要未说明物种）。摘要信息有限，无结果。",
-      "why_it_matters": "把中枢性呼吸暂停的起源问题指向海马等上位脑结构",
-      "push_title": "海马活动或先于中枢性呼吸暂停",
-      "push_body": "自然睡眠中同步记录海马单位活动、LFP与呼吸，检验其是否先于呼吸停止。",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "若海马活动确实先于中枢性呼吸暂停，将为上位脑结构参与其起始提供新线索，影响面较窄",
-      "relevant": true,
-      "tags": [
-        "海马",
-        "中枢性睡眠呼吸暂停",
-        "LFP",
-        "呼吸环路"
-      ],
-      "cluster_key": "hippocampus-central-apnea",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "NREM",
-        "REM睡眠",
-        "电生理",
-        "睡眠",
-        "神经元",
-        "脑区",
-        "脑成像/脑电",
-        "脑电/睡眠节律"
-      ],
-      "overview_zh": "该研究检验自然睡眠中自发性中枢性呼吸暂停之前，海马神经元和网络活动是否改变，以区分海马是参与启动呼吸暂停的网络状态，还是只对呼吸停止作出下游反应。在2只未麻醉健康成年猫的多个睡眠—觉醒周期中，同步记录海马单/多单位活动、LFP、硬膜外EEG、鼻气流、呼吸运动与眼动，并分析81次自发性中枢性呼吸暂停、247个单神经元和50个多单位组，与状态匹配的无呼吸暂停时段比较（Wilcoxon符号秩检验、FDR校正）。约三分之一海马神经元在呼吸停止之前即改变放电；呼吸暂停期间与之后出现反应的神经元比例合计与“暂停前”大致相当，单个神经元可在多个时段响应；多单位活动的变化在呼吸暂停期最大，主要表现为群体活动下降。多数呼吸暂停发生在睡眠状态转换期间，与睡眠加深或变浅的方向无关；另有部分发生在REM睡眠，稳定慢波睡眠中较少；摘要结尾关于呼吸暂停前海马LFP与硬膜外EEG改变的表述被截断。",
-      "key_points": [
-        "2只成年猫自然睡眠中分析81次自发中枢性呼吸暂停",
-        "同步记录海马单/多单位、LFP、EEG、鼻气流与呼吸运动",
-        "约三分之一海马神经元在呼吸停止前即改变放电",
-        "多单位活动变化在暂停期最大，以群体活动下降为主",
-        "多数暂停发生在睡眠状态转换期，稳定SWS中较少"
-      ],
-      "caveat_zh": "仅基于摘要，且摘录在LFP和EEG结果处被截断；样本仅2只猫，结论需更大样本验证。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 2000,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Changes in Hippocampal Activity Precede Spontaneous Central Apnea During Sleep",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776737v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_1f9cb6a0272768fa"
-      ]
-    },
-    {
-      "id": "i_64b18b0f90d1c729",
-      "hash": "64b18b0f90d1c729f29a41f292f32d464bad9448",
-      "title": "Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval",
-      "title_zh": "假词-动作联结学习：睡眠前后的MEG响应变化",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "During word learning, novel phonological word forms become associated with specific referents, but it remains unclear how offline consolidation and subsequent practice contribute to the incorporation of newly acquired associations into neural responses to the pseudowords themselves. Here, 26 participants learned eight pseudoword-action associations through trial-and-error learning with feedback, distributed across two days. Four auditory pseudowords were associated with movements involving specific body parts, whereas another four served as controls. MEG evoked responses to passively presented pseudowords were recorded before and after learning on Day 1, after overnight sleep, and following additional retrieval practice on Day 2. Source reconstruction was performed using individual structural MRI scans. Following Day 1 learning, evoked responses to both pseudoword types showed comparable attenuation, localized primarily to bilateral auditory cortex, consistent with familiarization with the newly learned phonological forms. This attenuation was markedly reduced after overnight sleep, but re-emerged with greater intensity following further retrieval on Day 2, exceeding its magnitude at the end of Day 1. Against this background of reduced population-level activity, a differential response to action-related pseudowords emerged after overnight sleep and further retrieval: movement-associated pseudowords elicited stronger evoked responses than control pseudowords in the left anterior temporal and somatosensory cortices. These findings suggest that familiarization-related response suppression can coexist with increasingly differentiated neural activity to the individual pseudowords. They further demonstrate that additional retrieval following an overnight interval is necessary for acquired action associations to become spontaneously reactivated during passive processing of the corresponding spoken word forms.",
-      "summary_zh": "26名参与者在两天内通过试错反馈学习8个假词-动作联结（4个对应特定身体部位动作，4个为对照）。用MEG记录被动听假词时的诱发电位，时点包括学习前后、过夜睡眠后及后续阶段。摘要信息有限，未给出结果。",
-      "why_it_matters": "提供观测新学联结经一夜睡眠后皮层响应变化的可借鉴范式",
-      "push_title": "过夜睡眠改变假词MEG响应",
-      "push_body": "26人MEG在两天学习范式下追踪假词-动作联结在睡眠前后的诱发电位变化。",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 5.0,
-      "impact_reason": "26人MEG追踪假词-动作联结在过夜睡眠前后的诱发电位变化，设计可复用，摘要未给出结果",
-      "relevant": true,
-      "tags": [
-        "MEG",
-        "睡眠巩固",
-        "语言学习",
-        "离线巩固"
-      ],
-      "cluster_key": "pseudoword-sleep-consolidation",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "睡眠",
-        "神经数据",
-        "脑区",
-        "脑成像/脑电"
-      ],
-      "overview_zh": "该预印本研究用脑磁图（MEG）追踪新学假词—动作联结在过夜睡眠与提取练习前后的神经响应变化。26名参与者在两天内通过带反馈的试错学习掌握8个假词—动作联结，其中4个对应特定身体部位动作、4个为对照；研究者结合个体结构MRI进行源重建，在学习前后、过夜睡眠后及次日额外提取练习后记录被动听假词时的诱发响应。结果显示，第一天学习后两类假词的响应均在双侧听觉皮层出现相近衰减；该衰减在过夜睡眠后明显减弱，但在次日进一步提取后以更强幅度重现，超过第一天学习结束时。与此同时，在总体活动降低的背景下，动作相关假词在过夜睡眠和进一步提取后表现出差异化响应：相比对照假词，其在左前颞叶和体感皮层诱发更强响应。作者据此提出，熟悉化相关的响应抑制可与针对单个假词的日益分化神经活动并存，且过夜间隔后的额外提取对于习得动作联结在被动听词时自发激活是必要的。",
-      "key_points": [
-        "26人两天内学习8个假词—动作联结，4个对应身体部位动作、4个为对照",
-        "采用MEG结合个体MRI源定位，追踪学习、睡眠和提取后的被动听词响应",
-        "学习后两类假词在双侧听觉皮层均出现响应衰减，睡眠后减弱并在次日提取后反弹",
-        "睡眠和额外提取后，动作假词在左前颞叶与体感皮层诱发更强响应",
-        "作者认为过夜后额外提取是习得动作联结自发激活的必要条件"
-      ],
-      "caveat_zh": "仅有摘要，缺少样本分层、统计量与效应量等细节，结论需全文核实。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1935,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_64b18b0f90d1c729"
-      ]
-    },
-    {
-      "id": "i_7770d5251d075e82",
-      "hash": "7770d5251d075e820825c2c2774f0d76e4018e9b",
-      "title": "Lack of cortical travelling waves in wide-field calcium imaging",
-      "title_zh": "宽场钙成像中缺乏皮层行波",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777236v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Travelling waves are widely reported in mesoscale cortical activity and are thought to support sensory and cognitive functions. However, cortical circuits are modular, and sequential activation of discrete modules can produce spatiotemporal patterns resembling travelling waves, resulting in misclassification. We developed an algorithm that identifies travelling waves by assessing wavefront structure and the temporal coherence of propagation. Using synthetic datasets, we demonstrate that it differentiates between travelling waves and sequential modular activations, and remains robust across acquisition parameters and noise levels. Applying it to wide-field calcium imaging in awake mice, we show that travelling waves are scarce in both spontaneous and sensory-evoked cortical activity. This result holds in independent, publicly available datasets spanning sampling rates and calcium indicators. In contrast, our algorithm faithfully identifies travelling waves under anaesthesia in voltage imaging, in pathological conditions during spreading depression, and in developing retinas ex vivo, further strengthening its validity. Together, these findings challenge the view that travelling waves are a ubiquitous component of mesoscale cortical dynamics.",
-      "summary_zh": "预印本开发算法，通过波前结构与传播时间一致性区分真正行波与模块序贯激活，在合成数据上对不同采集参数与噪声水平稳健。应用于清醒小鼠宽场钙成像数据后，结果不支持此前广泛报道的皮层行波。",
-      "why_it_matters": "提示中尺度钙成像中的行波结论可能源于离散模块的序贯激活",
-      "push_title": "宽场钙成像或无明显行波",
-      "push_body": "新算法区分行波与模块序贯激活，清醒小鼠数据未见行波",
-      "category": "sleep_anesthesia",
-      "item_type": "preprint",
-      "score": 7.0,
-      "impact_score": 7.0,
-      "impact_reason": "提出可复用行波判据并质疑介观成像中行波的普遍性，影响该子领域结果解读",
-      "relevant": true,
-      "tags": [
-        "行波",
-        "宽场钙成像",
-        "中尺度",
-        "皮层动力学"
-      ],
-      "cluster_key": "cortical-travelling-waves",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "神经环路",
-        "脑区",
-        "钙成像",
-        "麻醉"
-      ],
-      "overview_zh": "该预印本指出，中尺度皮层活动中的“行波”被广泛报道，但皮层环路本身是模块化的，离散模块的序贯激活也能产生类似行波的时空格局，从而造成误分类。作者开发了一种算法，依据波前结构（wavefront structure）与传播的时间一致性来判断是否为行波，并在合成数据集上验证它能区分真正行波与模块序贯激活，且在不同采集参数与噪声水平下保持稳健。将该算法应用于清醒小鼠的宽场钙成像数据后，自发活动与感觉诱发活动中的行波都十分稀少；该结果在采样率与钙指示剂各异的独立公开数据集中同样成立。作为对照，算法在麻醉状态下的电压成像、扩散性抑制（spreading depression）病理条件以及离体发育视网膜中都能识别出行波。作者据此质疑行波是中尺度皮层动力学普遍成分的观点。",
-      "key_points": [
-        "以波前结构与传播时间一致性区分行波和模块序贯激活",
-        "合成数据验证在不同采集参数与噪声水平下保持稳健",
-        "清醒小鼠宽场钙成像中自发与感觉诱发行波均稀少",
-        "结论在采样率与钙指示剂不同的公开数据集重复",
-        "麻醉电压成像、扩散性抑制与离体视网膜中可检出行波"
-      ],
-      "caveat_zh": "仅为预印本摘要，算法细节、数据集规模与判据阈值未给出，尚未经同行评审。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1259,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Lack of cortical travelling waves in wide-field calcium imaging",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777236v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_7770d5251d075e82"
-      ]
-    },
-    {
-      "id": "i_97f9f657e7c738ea",
-      "hash": "97f9f657e7c738eac831ae3830e6cbe5da05ee71",
-      "title": "Reusable robotic microdrive for silicon neural probes",
-      "title_zh": "可复用机器人微驱动器用于硅探针记录",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776513v1?rss=1",
-      "published_at": "2026-12-29T00:00:00Z",
-      "fetched_at": "2026-12-30T02:19:34Z",
-      "date_inferred": false,
-      "source": {
-        "id": "biorxiv-neuroscience",
-        "name": "bioRxiv Neuroscience",
-        "kind": "rss",
-        "tier": "T1",
-        "homepage": "https://www.biorxiv.org/"
-      },
-      "summary_original": "Background: Extracellular electrophysiology with silicon probes enables large-scale single-neuron recording but remains costly, limiting accessibility. Moreover, tissue injury from manual probe advancement during typical insertion strategies can impact signal quality and unit yield. New method: Here we present a miniature light-weight reusable robotic microdrive that positions a silicon probe with automated, micrometer-step control using an inchworm piezoelectric mechanism. We implanted the microdrive in a freely moving mouse, recording from neocortex and dorsal hippocampus across eleven sessions. Subsequently, we recovered the device, cleaned the probe, and successfully reimplanted the microdrive in a freely moving rat. Results: In the neocortex, the probe reliably captured UP/DOWN slow oscillation states and high single-unit density. In the hippocampus, during sharp wave-ripple (SPW-R) oscillations, laminar current-source density (CSD) analysis and multiunit activity (MUA) provided convergent electrophysiological confirmation of pyramidal layer targeting across days. Changes in SPW-R-triggered CSD and MUA depth profiles tracked daily progression of the probe across hippocampal layers. Comparison with existing methods: This study expands on previous work combining the robotic microdrive with tetrodes and glass pipettes by demonstrating its compatibility with silicon probes. We also validate our electrode positioning with well-established electrophysiological markers, showing high convergence with the expected displacement from benchtop calibrations. Conclusions: Our findings indicate that the robotic microdrive offers a tractable platform for high-yield chronic electrophysiology with silicon probes.",
-      "summary_zh": "预印本提出一种微型轻量可复用机器人微驱动器，用尺蠖式压电机构实现微米级自动推进硅探针，以降低手动推进造成的组织损伤与成本。在自由活动小鼠新皮层与背侧海马完成11次记录后回收、清洁并成功再植入。",
-      "why_it_matters": "自动化微米推进减少组织损伤，且探针可回收复用降低电生理成本",
-      "push_title": "可复用机器人微驱动器",
-      "push_body": "自动微米推进硅探针，自由活动小鼠11次记录后可回收再植入",
-      "category": "sleep_anesthesia",
-      "item_type": "tool",
-      "score": 7.0,
-      "impact_score": 6.0,
-      "impact_reason": "自动化可复用微驱动器降低硅探针长期记录门槛，可能被多实验室采用",
-      "relevant": true,
-      "tags": [
-        "电生理",
-        "硅探针",
-        "microdrive",
-        "工具"
-      ],
-      "cluster_key": "reusable-robotic-microdrive",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "NREM",
-        "电生理",
-        "神经元",
-        "脑区"
-      ],
-      "overview_zh": "这是一项预印本工具研究：针对硅探针电生理成本高、手动推进易造成组织损伤的问题，作者提出一种微型轻量可复用的机器人微驱动器，用尺蠖式压电机构实现自动化的微米级步进定位。作者在自由活动小鼠新皮层和背侧海马进行了11次记录：新皮层中稳定捕捉到 UP/DOWN 慢振荡状态，单单位记录密度高；海马中在尖波涟漪（SPW-R）期间，层状电流源密度（CSD）和多单位活动（MUA）分析共同确认锥体层定位，并且 SPW-R 触发的深度分布随天数变化反映探针在各层中的推进。记录后作者回收装置、清洁探针，并在自由活动大鼠中成功再植入，且电生理定位标记与台架校准的预期位移高度一致。作者认为，该平台是把机器人微驱动器与硅探针结合用于高产出慢性电生理的可行方案。",
-      "key_points": [
-        "尺蠖式压电机构驱动硅探针微米级自动步进",
-        "自由活动小鼠新皮层与背侧海马共11次记录",
-        "SPW-R 期间 CSD 与 MUA 共同确认海马锥体层定位",
-        "探针回收清洁后在大鼠中再植入成功",
-        "仅拓展既往四极管/玻璃微吸管工作，非全新概念"
-      ],
-      "caveat_zh": "材料仅提供摘要，缺少步进精度、单单位产出量、长期稳定性与对照组损伤等定量数据，且为预印本。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "abstract",
-      "full_text_source": "summary",
-      "full_text_chars": 1729,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "biorxiv-neuroscience",
-          "name": "bioRxiv Neuroscience",
-          "tier": "T1",
-          "title": "Reusable robotic microdrive for silicon neural probes",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776513v1?rss=1",
-          "published_at": "2026-12-29T00:00:00Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_97f9f657e7c738ea"
-      ]
-    },
-    {
-      "id": "i_5c096ceefaa15418",
-      "hash": "5c096ceefaa15418f1ad360acc3eb74cf0b98dcd",
-      "title": "Full-Brain Model Maps Entire Human Navigation Network During Virtual Driving",
-      "title_zh": "全脑模型绘制虚拟驾驶中的人类导航网络",
-      "url": "https://neurosciencenews.com/visual-brain-virutal-driving-neuroscience-32515",
-      "published_at": "2026-12-28T19:10:15Z",
-      "fetched_at": "2026-12-29T04:03:49Z",
-      "date_inferred": false,
-      "source": {
-        "id": "neuroscience-news",
-        "name": "Neuroscience News",
-        "kind": "rss",
-        "tier": "T2",
-        "homepage": "https://neurosciencenews.com/"
-      },
-      "summary_original": "Navigating traffic engages far more of the brain than previously thought. Neuroscientists built a custom 2-by-3-kilometer VR driving city inside an fMRI scanner to map 11 cortical regions and test 38 navigation theories at once, with implications for early Alzheimer's diagnosis and self-driving AI.",
-      "summary_zh": "研究者在fMRI扫描仪内搭建2×3公里虚拟驾驶城市，记录11个皮层区域活动并同时检验38种导航理论。作者称导航动用的脑区远多于以往认识，结果或有助于阿尔茨海默病早期诊断与自动驾驶AI。",
-      "why_it_matters": "用VR驾驶任务同时检验38种导航理论，为导航计算模型提供人类全脑数据。",
-      "push_title": "全脑导航网络图谱",
-      "push_body": "fMRI虚拟驾驶映射11个皮层区，同时检验38种导航理论",
-      "category": "ai_neuro",
-      "item_type": "news",
-      "score": 7.0,
-      "impact_score": 6.0,
-      "impact_reason": "在fMRI内构建VR驾驶任务，一次性比较38种导航理论与11个皮层区活动，为导航计算提供整合框架",
-      "relevant": true,
-      "tags": [
-        "空间导航",
-        "fMRI",
-        "计算神经科学",
-        "阿尔茨海默病"
-      ],
-      "cluster_key": "human-navigation-network",
-      "drop_reason": "",
-      "scoring": "llm",
-      "scorer_model": "deepseek-flash",
-      "matched_terms": [
-        "人工智能",
-        "脑区",
-        "脑成像/脑电"
-      ],
-      "overview_zh": "加州大学伯克利分校团队在 3T fMRI 扫描仪内搭建了一个 2×3 公里虚拟城市驾驶任务，让 6 名志愿者（研究生与博士后，含第一作者）各驾驶 6–7 小时，并以约 2 秒间隔记录 60,000 个 2–3 毫米体素的活动，同时检验 38 种导航理论。结果显示，除海马外，11 个主要皮层区域参与导航：前额叶 5 个、顶叶 3 个、视觉皮层 3 个，除其中 3 个外，多数区域此前未被明确定位；其中一个邻近额叶眼动区的前额叶区域几乎编码了导航中的各类信息。作者称导航网络高度分布式且存在冗余；当志愿者绕行其他车辆时，社会脑网络也被激活，提示大脑可能把其他车辆当作有意图的主体处理。该工作被作者描述为全脑导航模型，团队计划用 7T fMRI 增加被试并设计自由航行任务；其提出的人类健康基线可能用于神经退行性疾病的早期影像标志物和自动驾驶网络对照，但这些用途尚未验证。",
-      "key_points": [
-        "6 名志愿者在 3T fMRI 内驾驶 2×3 公里 VR 城市，各 6–7 小时",
-        "记录 60,000 个体素活动，同时检验 38 种导航理论",
-        "除海马外识别 11 个皮层区：前额叶 5、顶叶 3、视觉 3",
-        "其中除 3 个外，多数皮层区此前未被明确定位",
-        "驾驶中其他车辆激活社会脑网络，网络整体分布式且冗余"
-      ],
-      "caveat_zh": "样本仅 6 名研究生或博士后，作者称的全脑导航模型及诊疗、自动驾驶用途尚待外部验证。",
-      "overview_scoring": "llm",
-      "overview_model": "deepseek-flash",
-      "overview_version": 2,
-      "full_text_status": "full",
-      "full_text_source": "html",
-      "full_text_chars": 8244,
-      "selection_tier": "standard",
-      "cluster_size": 1,
-      "sources": [
-        {
-          "id": "neuroscience-news",
-          "name": "Neuroscience News",
-          "tier": "T2",
-          "title": "Full-Brain Model Maps Entire Human Navigation Network During Virtual Driving",
-          "url": "https://neurosciencenews.com/visual-brain-virutal-driving-neuroscience-32515",
-          "published_at": "2026-12-28T19:10:15Z"
-        }
-      ],
-      "cluster_item_ids": [
-        "i_5c096ceefaa15418"
-      ]
     }
   ],
   "clusters": [
@@ -1013,10 +852,40 @@
       "score": 8.9
     },
     {
-      "cluster_key": "tribe-v2-eeg-validation",
-      "representative_id": "i_69650c72037ba1a4",
+      "cluster_key": "beta-gating-speech-motor-cortex",
+      "representative_id": "i_db04ed6517a5edc3",
       "item_ids": [
-        "i_69650c72037ba1a4"
+        "i_db04ed6517a5edc3"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 8.0
+    },
+    {
+      "cluster_key": "computational-barcode-v1",
+      "representative_id": "i_8275d1c695908aee",
+      "item_ids": [
+        "i_8275d1c695908aee"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 8.0
+    },
+    {
+      "cluster_key": "instantsurfer-heterogeneous-mri",
+      "representative_id": "i_420117f25e240f85",
+      "item_ids": [
+        "i_420117f25e240f85"
+      ],
+      "size": 1,
+      "source_count": 1,
+      "score": 8.0
+    },
+    {
+      "cluster_key": "neuronflow-connectomics-segmentation",
+      "representative_id": "i_bedacbb7eb96c85c",
+      "item_ids": [
+        "i_bedacbb7eb96c85c"
       ],
       "size": 1,
       "source_count": 1,
@@ -1043,10 +912,10 @@
       "score": 7.5
     },
     {
-      "cluster_key": "cortical-travelling-waves",
-      "representative_id": "i_7770d5251d075e82",
+      "cluster_key": "contrastive-communication-subspace",
+      "representative_id": "i_ffb0a98bd48415eb",
       "item_ids": [
-        "i_7770d5251d075e82"
+        "i_ffb0a98bd48415eb"
       ],
       "size": 1,
       "source_count": 1,
@@ -1057,36 +926,6 @@
       "representative_id": "i_4c619c254ab121dc",
       "item_ids": [
         "i_4c619c254ab121dc"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "hippocampus-central-apnea",
-      "representative_id": "i_1f9cb6a0272768fa",
-      "item_ids": [
-        "i_1f9cb6a0272768fa"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "human-navigation-network",
-      "representative_id": "i_5c096ceefaa15418",
-      "item_ids": [
-        "i_5c096ceefaa15418"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "inhibitory-plasticity-place-fields",
-      "representative_id": "i_0e861c3150fa033d",
-      "item_ids": [
-        "i_0e861c3150fa033d"
       ],
       "size": 1,
       "source_count": 1,
@@ -1111,26 +950,6 @@
       "size": 1,
       "source_count": 1,
       "score": 7.0
-    },
-    {
-      "cluster_key": "pseudoword-sleep-consolidation",
-      "representative_id": "i_64b18b0f90d1c729",
-      "item_ids": [
-        "i_64b18b0f90d1c729"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
-    },
-    {
-      "cluster_key": "reusable-robotic-microdrive",
-      "representative_id": "i_97f9f657e7c738ea",
-      "item_ids": [
-        "i_97f9f657e7c738ea"
-      ],
-      "size": 1,
-      "source_count": 1,
-      "score": 7.0
     }
   ],
   "stats": {
@@ -1140,25 +959,25 @@
     "sources_ok": 17,
     "sources_failed": 2,
     "sources_skipped": 0,
-    "fetched_raw": 241,
-    "normalized": 206,
-    "after_window": 61,
-    "deduped": 61,
+    "fetched_raw": 248,
+    "normalized": 213,
+    "after_window": 58,
+    "deduped": 58,
     "removed_duplicates": 0,
-    "new_scored": 47,
-    "selected_new": 6,
+    "new_scored": 43,
+    "selected_new": 5,
     "daily_quota": {
       "minimum": 3,
       "maximum": 12,
-      "standard_new": 6,
+      "standard_new": 5,
       "backfill_new": 0,
       "capped": 0,
       "shortfall": 0
     },
-    "dropped_new": 41,
-    "selected_pool": 13,
-    "clusters": 13,
-    "items": 13,
+    "dropped_new": 38,
+    "selected_pool": 11,
+    "clusters": 11,
+    "items": 11,
     "scoring": "mixed",
     "errors": [
       "reddit-neuroscience: HTTPError: HTTP Error 404: Not Found",
@@ -1168,20 +987,21 @@
       "configured": true,
       "model": "deepseek-flash",
       "base_url": "https://api.deepseek.com/v1",
-      "errors": [
-        "batch 1/2: LLM content is not valid JSON: '{\"items\":[{\"id\":\"i_fa1b6b0c9632f3a3\",\"relevant\":true,\"score\":7,\"impact_score\":6,\"impact_reason\":\"面向自由活动小鼠的通用负重记录平台，解决头载限制，可被多个实验室复用，影响集中在在体记录方法层面\",\"category\":\"sleep_anesthesia\",\"item_type\":\"tool\",\"tit'"
-      ]
+      "errors": []
     },
     "overview": {
-      "llm": 13,
+      "llm": 11,
       "rule": 0,
       "errors": []
     },
     "fulltext": {
-      "fetched": 6,
-      "full": 6,
-      "abstract": 0,
-      "errors": []
+      "fetched": 5,
+      "full": 4,
+      "abstract": 1,
+      "errors": [
+        "biorxiv_pdf: HTTPError: HTTP Error 429: Too Many Requests",
+        "html: HTTPError: HTTP Error 429: Too Many Requests"
+      ]
     }
   }
 }
