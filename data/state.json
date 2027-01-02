@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:19:03Z",
+  "updated_at": "2027-01-02T02:19:13Z",
   "seen": {
     "fa8f2b08e2ef696d2158327dbb4baa851b0e6c9f": {
       "first_seen": "2026-12-28T13:34:33Z",
@@ -3025,7 +3025,7 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3039,7 +3039,7 @@
       "category": "ai_neuro",
       "score": 4.5,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3053,7 +3053,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3067,7 +3067,7 @@
       "category": "ai_neuro",
       "score": 4.5,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3081,7 +3081,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3123,7 +3123,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3165,7 +3165,7 @@
       "category": "ai_neuro",
       "score": 4.5,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3179,7 +3179,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -3193,7 +3193,7 @@
       "category": "ai_neuro",
       "score": 4.5,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4042,7 +4042,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4070,7 +4070,7 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4098,7 +4098,7 @@
       "category": "ai_neuro",
       "score": 4.0,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4112,7 +4112,7 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4126,7 +4126,7 @@
       "category": "ai_neuro",
       "score": 4.6,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4140,7 +4140,7 @@
       "category": "ai_neuro",
       "score": 5.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "low_score",
       "selection_tier": ""
@@ -4182,7 +4182,7 @@
       "category": "ai_neuro",
       "score": 5.8,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4210,7 +4210,7 @@
       "category": "ai_neuro",
       "score": 7.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "selected",
       "drop_reason": "",
       "selection_tier": "standard",
@@ -4282,7 +4282,7 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4296,7 +4296,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4310,7 +4310,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4324,7 +4324,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4338,7 +4338,7 @@
       "category": "ai_neuro",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "selected",
       "drop_reason": "",
       "selection_tier": "standard",
@@ -4410,7 +4410,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4424,7 +4424,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4438,7 +4438,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4452,7 +4452,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4466,7 +4466,7 @@
       "category": "ai_neuro",
       "score": 7.5,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4480,7 +4480,7 @@
       "category": "ai_neuro",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "selected",
       "drop_reason": "",
       "selection_tier": "standard",
@@ -4556,7 +4556,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4570,7 +4570,7 @@
       "category": "ai_neuro",
       "score": 6.3,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4584,7 +4584,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4598,7 +4598,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4612,7 +4612,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4626,7 +4626,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4640,7 +4640,7 @@
       "category": "ai_neuro",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "selected",
       "drop_reason": "",
       "selection_tier": "standard",
@@ -4714,7 +4714,7 @@
       "category": "ai_neuro",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4728,7 +4728,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4742,7 +4742,7 @@
       "category": "ai_neuro",
       "score": 6.9,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4756,7 +4756,7 @@
       "category": "ai_neuro",
       "score": 8.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "selected",
       "drop_reason": "",
       "selection_tier": "standard",
@@ -4827,7 +4827,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4841,7 +4841,7 @@
       "category": "ai_neuro",
       "score": 5.1,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4855,7 +4855,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4869,7 +4869,7 @@
       "category": "ai_neuro",
       "score": 5.7,
       "scoring": "rule",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "no_domain_match",
       "selection_tier": ""
@@ -4883,7 +4883,7 @@
       "category": "ai_neuro",
       "score": 6.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "low_score",
       "selection_tier": ""
@@ -4897,7 +4897,7 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
       "selection_tier": ""
@@ -4911,9 +4911,135 @@
       "category": "sleep_anesthesia",
       "score": 2.0,
       "scoring": "llm",
-      "last_seen": "2027-01-01T02:19:03Z",
+      "last_seen": "2027-01-02T02:19:13Z",
       "status": "dropped",
       "drop_reason": "off_topic",
+      "selection_tier": ""
+    },
+    "e4f45ab82befa31441e370432a681a95ee484701": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "e4f45ab82befa31441e370432a681a95ee484701",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "title": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
+      "published_at": "2027-01-01T20:59:10Z",
+      "category": "ai_neuro",
+      "score": 4.6,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "c3f9c16ccb3e5b3a6ac1e28ef9ffa33fb45ab950": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "c3f9c16ccb3e5b3a6ac1e28ef9ffa33fb45ab950",
+      "url": "https://hellomargin.app/",
+      "title": "Show HN: Margin, a Telegram Assistant",
+      "published_at": "2027-01-01T20:53:00Z",
+      "category": "ai_neuro",
+      "score": 4.6,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "c1ea68cef175dbfc36db9a3ad84271635abdc160": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "c1ea68cef175dbfc36db9a3ad84271635abdc160",
+      "url": "https://news.ycombinator.com/item?id=51150359",
+      "title": "Are LLMs aware that they're being trained using RL?",
+      "published_at": "2027-01-01T18:44:54Z",
+      "category": "ai_neuro",
+      "score": 5.2,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "18e5760d0437c1db4858e8b004c5e6281401a9ab": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "18e5760d0437c1db4858e8b004c5e6281401a9ab",
+      "url": "https://sybila.is/00",
+      "title": "From 11 to 787 tok/s on DeepSeek (4x MI250) with hand-written AMDGCN assembly",
+      "published_at": "2027-01-01T17:57:46Z",
+      "category": "ai_neuro",
+      "score": 4.0,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "cfedb9d556d209c8ecc1e85d27c76cb953de5229": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "cfedb9d556d209c8ecc1e85d27c76cb953de5229",
+      "url": "https://www.thoughtasylum.com/2026/12/27/keeping-tailscale-connected",
+      "title": "Keeping Tailscale Connected",
+      "published_at": "2027-01-01T17:51:29Z",
+      "category": "ai_neuro",
+      "score": 4.0,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "d7206d5ea35a7a407d591de321d592df1c4b9eed": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "d7206d5ea35a7a407d591de321d592df1c4b9eed",
+      "url": "https://dasatomic.com/ai/2027/01/01/nano-neural-chess.html",
+      "title": "Show HN: Nano neural chess – a 25 KB chess model with no search",
+      "published_at": "2027-01-01T15:22:39Z",
+      "category": "ai_neuro",
+      "score": 4.4,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "ee544ee98e61d0f2a5dffb3cf15b5034ee4d9c11": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "ee544ee98e61d0f2a5dffb3cf15b5034ee4d9c11",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "published_at": "2027-01-01T12:53:41Z",
+      "category": "ai_neuro",
+      "score": 5.1,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "a02094416057b24e9f66df3829004e65de9c77f2": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "a02094416057b24e9f66df3829004e65de9c77f2",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Jia_Towards_Practical_Real-Time_Neural_Video_Compression_CVPR_2025_paper.pdf",
+      "title": "Towards Practical Real-Time Neural Video Compression [pdf]",
+      "published_at": "2027-01-01T06:01:23Z",
+      "category": "ai_neuro",
+      "score": 4.0,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
+      "selection_tier": ""
+    },
+    "7c5f62f86071d3897405de2f414307a0e56c59c3": {
+      "first_seen": "2027-01-02T02:19:13Z",
+      "hash": "7c5f62f86071d3897405de2f414307a0e56c59c3",
+      "url": "https://metro-sim.unmesh.dev/",
+      "title": "Show HN: Drive Pune's metro trains in the browser with Opus 5.6 and Three.js",
+      "published_at": "2027-01-01T05:50:26Z",
+      "category": "ai_neuro",
+      "score": 4.6,
+      "scoring": "rule",
+      "last_seen": "2027-01-02T02:19:13Z",
+      "status": "dropped",
+      "drop_reason": "no_domain_match",
       "selection_tier": ""
     }
   },
